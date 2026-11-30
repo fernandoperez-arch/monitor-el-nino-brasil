@@ -1,0 +1,40 @@
+{
+ "data": "2026-11-30",
+ "gerado_em": "2026-11-30T09:46:39-03:00",
+ "oni": {
+  "t": "ASO",
+  "ano": 2026,
+  "v": 2.46
+ },
+ "nino34_semanal": {
+  "d": "2026-11-25",
+  "n12": 5.9,
+  "n3": 4.7,
+  "n34": 3.4,
+  "n4": 1.6,
+  "sst34": 30.1
+ },
+ "avisos": {
+  "total": 6,
+  "por_severidade": {
+   "Perigo": 1,
+   "Perigo Potencial": 5
+  },
+  "por_evento": {
+   "Tempestade": 5,
+   "Baixa Umidade": 1
+  }
+ },
+ "focos": {
+  "dia": "2026-11-29",
+  "ref": 1029,
+  "soma7": 9783
+ },
+ "reservatorios": {
+  "SE": 56.9,
+  "S": 81.7,
+  "NE": 58.6,
+  "N": 50.8,
+  "SIN": 58.6
+ }
+}

@@ -1,0 +1,28 @@
+{
+  "data": "2026-11-30",
+  "titulo": "El Niño segue no patamar mais alto da série semanal, com fogo em alta no Norte e tempestades no Centro-Sul",
+  "resumo": "O Pacífico equatorial continua excepcionalmente quente e os sinais no Brasil seguem o padrão clássico do fenômeno: seca e fogo ao norte, chuva forte ao sul.",
+  "pontos": [
+    {
+      "tema": "Oceano",
+      "texto": "A anomalia semanal na região Niño 3.4 está em +3,4 °C (semana de 25/11), acima do maior valor semanal anterior a este evento (+3,0 °C, em novembro de 2015). O índice trimestral ONI chegou a 2,46 em ago–out, perto do recorde trimestral de 2,59 (nov–jan de 2015-16), e ainda em alta."
+    },
+    {
+      "tema": "Fogo",
+      "texto": "Os focos detectados pelo satélite de referência somaram 9.783 nos últimos sete dias completos, 34% acima dos sete dias anteriores (7.303). Pará (3.694) e Maranhão (2.696) concentram 65% do total. O Boletim nº 05 previa queda em novembro, com a ressalva de que a pouca chuva poderia torná-la mais lenta; os dados da semana apontam no sentido da ressalva."
+    },
+    {
+      "tema": "Tempo severo",
+      "texto": "O INMET mantém seis avisos ativos. O mais grave é de Perigo para tempestade em Mato Grosso do Sul, Paraná, Santa Catarina e Rio Grande do Sul em 1º/12, cobrindo 750 municípios. No Nordeste, há aviso de baixa umidade em oito estados (609 municípios)."
+    },
+    {
+      "tema": "Reservatórios",
+      "texto": "A energia armazenada no subsistema Norte caiu de 61,8% para 50,8% em 30 dias. O Sul está em 81,7%. O Sudeste/Centro-Oeste, em 56,9%, está 15 pontos acima de um ano atrás."
+    }
+  ],
+  "acompanhar": [
+    "Próximo boletim do Painel El Niño (nº 06), esperado para os próximos dias",
+    "Evolução da tempestade prevista para o Sul em 1º/12",
+    "Se a alta de focos no Pará e no Maranhão persiste com a chegada de dezembro"
+  ]
+}

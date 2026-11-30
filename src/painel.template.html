@@ -1,0 +1,849 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Monitor El Niño Brasil — impactos e riscos em tempo real</title>
+<meta name="description" content="Painel público que acompanha o El Niño 2026-27 no Brasil: temperatura do Pacífico, avisos do INMET, focos de fogo do INPE, reservatórios do ONS e os impactos por região e setor, com fontes oficiais.">
+<meta property="og:title" content="Monitor El Niño Brasil">
+<meta property="og:description" content="Impactos e riscos do El Niño 2026-27 no Brasil, com dados oficiais atualizados todos os dias.">
+<meta property="og:type" content="website">
+<link rel="icon" type="image/png" href="__FAVICON__">
+<meta name="theme-color" content="#2e3030">
+<style>
+@font-face{font-family:"Plus Jakarta Sans";font-style:normal;font-weight:200 800;font-display:swap;src:url(__FONTE__) format("woff2")}
+:root{
+  color-scheme:light;
+  --fs:1;
+  --brand-ink:#2e3030;--brand-green:#1c8a14;
+  --logo-l:url(__LOGO_CLARO__);--logo-d:url(__LOGO_ESCURO__);--logo:var(--logo-l);
+  --page:#f4f7f8;--surface:#ffffff;--surface2:#eaf1f3;--ink:#2e3030;--ink2:#4a4d4f;--muted:#7c8487;
+  --grid:#e1e8ea;--axis:#c3cdd0;--border:rgba(46,48,48,.12);--shadow:0 1px 2px rgba(46,48,48,.05);
+  --s1:#1c8a14;--s2:#2a78d6;--s3:#eb6834;--s4:#6250d6;--s5:#eda100;
+  --water:#2a78d6;--fire:#eb6834;
+  --good:#0ca30c;--warning:#fab219;--serious:#ec835a;--critical:#d03b3b;
+  --seq-lo:#cde2fb;--seq-hi:#0d366b;--fire-lo:#fbe2d6;--fire-hi:#9a3410;
+  --div-neg:#d03b3b;--div-pos:#2a78d6;--div-mid:#eef1f2;--uf-base:#e6ecee;
+  --accent:#1c8a14;--on-accent:#ffffff;
+}
+@media (prefers-color-scheme:dark){
+  :root:where(:not([data-theme="light"])){
+  color-scheme:dark;
+  --page:#232525;--surface:#2e3030;--surface2:#393c3c;--ink:#f4f7f8;--ink2:#c9d1d3;--muted:#949c9f;
+  --grid:#3f4343;--axis:#555a5b;--border:rgba(255,255,255,.12);--shadow:none;
+  --s1:#35a82c;--s2:#3987e5;--s3:#d95926;--s4:#9085e9;--s5:#c98500;
+  --water:#3987e5;--fire:#d95926;
+  --seq-lo:#184f95;--seq-hi:#b7d3f6;--fire-lo:#5a2410;--fire-hi:#f6a680;
+  --div-neg:#e66767;--div-pos:#3987e5;--div-mid:#454848;--uf-base:#3a3d3d;
+  --accent:#48be3e;--on-accent:#10210f;--logo:var(--logo-d);
+  }
+}
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --page:#232525;--surface:#2e3030;--surface2:#393c3c;--ink:#f4f7f8;--ink2:#c9d1d3;--muted:#949c9f;
+  --grid:#3f4343;--axis:#555a5b;--border:rgba(255,255,255,.12);--shadow:none;
+  --s1:#35a82c;--s2:#3987e5;--s3:#d95926;--s4:#9085e9;--s5:#c98500;
+  --water:#3987e5;--fire:#d95926;
+  --seq-lo:#184f95;--seq-hi:#b7d3f6;--fire-lo:#5a2410;--fire-hi:#f6a680;
+  --div-neg:#e66767;--div-pos:#3987e5;--div-mid:#454848;--uf-base:#3a3d3d;
+  --accent:#48be3e;--on-accent:#10210f;--logo:var(--logo-d);
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--page);color:var(--ink);font:400 calc(14px*var(--fs))/1.5 "Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;letter-spacing:-.01em}
+h1,h2,h3,h4{font-weight:700;letter-spacing:-.03em;line-height:1.2}
+a{color:inherit;text-decoration-color:var(--axis);text-underline-offset:3px}
+a:hover{text-decoration-color:var(--accent)}
+button{font:inherit;color:inherit}
+h1,h2,h3,h4,p{margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+/* Cabeçalho */
+.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--page) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--border)}
+.top .wrap{display:flex;align-items:center;gap:14px;min-height:64px;flex-wrap:wrap;padding-top:8px;padding-bottom:8px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:700;letter-spacing:-.03em;margin-right:auto;text-decoration:none}
+.logo{display:block;flex:none;background:var(--logo) center/contain no-repeat;aspect-ratio:730/604;height:calc(44px*min(var(--fs),1.2))}
+.brand .sep{width:1px;height:28px;background:var(--axis)}
+.brand .nm{font-size:calc(16px*var(--fs));line-height:1.15}
+.brand .nm small{display:block;font-size:calc(11.5px*var(--fs));font-weight:500;color:var(--ink2);letter-spacing:-.01em}
+.nav{display:flex;gap:2px;flex-wrap:wrap}
+.nav a{padding:6px 10px;border-radius:8px;text-decoration:none;color:var(--ink2);font-size:calc(14px*var(--fs))}
+.nav a:hover{background:var(--surface2);color:var(--accent)}
+.iconbtn{border:1px solid var(--border);background:var(--surface);border-radius:10px;height:34px;min-width:34px;padding:0 9px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:6px;font-size:calc(13px*var(--fs));font-weight:500}
+.iconbtn:disabled{opacity:.4;cursor:default}
+.fsctl{display:inline-flex;align-items:center;border:1px solid var(--border);border-radius:10px;background:var(--surface);overflow:hidden}
+.fsctl button{border:0;background:transparent;height:32px;min-width:34px;padding:0 8px;cursor:pointer;font-weight:700;letter-spacing:-.02em}
+.fsctl button:hover:not(:disabled){background:var(--surface2)}
+.fsctl button:disabled{opacity:.35;cursor:default}
+.fsctl output{min-width:46px;text-align:center;font-size:calc(12.5px*var(--fs));font-variant-numeric:tabular-nums;color:var(--ink2);border-inline:1px solid var(--border);height:32px;line-height:32px}
+.iconbtn:hover{background:var(--surface2)}
+.live{display:inline-flex;align-items:center;gap:6px;font-size:calc(12.5px*var(--fs));color:var(--ink2);white-space:nowrap}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--muted);flex:none}
+.dot.on{background:var(--good);box-shadow:0 0 0 0 color-mix(in srgb,var(--good) 60%,transparent);animation:pulse 2.4s infinite}
+.dot.off{background:var(--warning)}
+@keyframes pulse{70%{box-shadow:0 0 0 7px transparent}100%{box-shadow:0 0 0 0 transparent}}
+@media (prefers-reduced-motion:reduce){.dot.on{animation:none}}
+
+/* Blocos */
+section{padding:26px 0 6px;scroll-margin-top:64px}
+.sec-h{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+.sec-h h2{font-size:calc(22px*var(--fs))}
+.sec-h h2::before{content:"";display:inline-block;width:4px;height:.85em;border-radius:2px;background:var(--accent);margin-right:10px;vertical-align:-.06em}
+.sec-h p{color:var(--ink2);font-size:calc(14px*var(--fs))}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:18px;box-shadow:var(--shadow);min-width:0}
+.card h3{font-size:calc(15px*var(--fs));font-weight:650;letter-spacing:-.005em}
+.card .sub{color:var(--ink2);font-size:calc(13px*var(--fs));margin-top:2px}
+.grid{display:grid;gap:14px}
+.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.g5{grid-template-columns:repeat(5,minmax(0,1fr))}
+.src{font-size:calc(12px*var(--fs));color:var(--muted);margin-top:10px}
+.src a{color:var(--ink2)}
+.stamp{display:inline-flex;align-items:center;gap:5px;font-size:calc(11.5px*var(--fs));color:var(--muted);white-space:nowrap}
+.stamp .dot{width:6px;height:6px}
+
+/* Destaque */
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:14px;padding-top:22px}
+.hero-main{padding:24px;background:var(--brand-ink);border-color:rgba(255,255,255,.14);--ink:#ffffff;--ink2:rgba(255,255,255,.80);--muted:rgba(255,255,255,.62);--grid:rgba(255,255,255,.16);--surface2:rgba(255,255,255,.10);--border:rgba(255,255,255,.20);color:var(--ink)}
+.hero-main .src a{color:var(--ink)}
+.pill{display:inline-flex;align-items:center;gap:6px;border-radius:999px;padding:4px 11px 4px 9px;font-size:calc(12.5px*var(--fs));font-weight:600;border:1px solid var(--border);background:var(--surface2)}
+.pill i{width:9px;height:9px;border-radius:50%;background:var(--critical);flex:none}
+.hero-num{font-size:calc(clamp(56px,8vw,84px)*var(--fs));font-weight:650;letter-spacing:-.04em;line-height:1;margin:16px 0 6px}
+.hero-num small{font-size:.36em;font-weight:600;letter-spacing:-.01em;color:#5fd255;margin-left:6px}
+.hero-cap{color:var(--ink2);font-size:calc(14px*var(--fs));max-width:44ch}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:20px;padding-top:16px;border-top:1px solid var(--grid)}
+.fact b{display:block;font-size:calc(20px*var(--fs));font-weight:650;letter-spacing:-.02em}
+.fact span{font-size:calc(12.5px*var(--fs));color:var(--ink2);display:block;line-height:1.35}
+.lead h3{font-size:calc(18px*var(--fs));line-height:1.3;letter-spacing:-.015em;margin:8px 0 6px;text-wrap:balance}
+.lead .resumo{color:var(--ink2);font-size:calc(14.5px*var(--fs))}
+.pontos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 18px;margin-top:14px;padding-top:14px;border-top:1px solid var(--grid)}
+.pontos h4{font-size:calc(12px*var(--fs));text-transform:uppercase;letter-spacing:.06em;color:var(--muted);font-weight:650;margin-bottom:3px}
+.pontos p{font-size:calc(13.5px*var(--fs));color:var(--ink);line-height:1.5}
+.watch{margin-top:14px;padding-top:12px;border-top:1px solid var(--grid);font-size:calc(13px*var(--fs));color:var(--ink2)}
+.watch ul{margin:4px 0 0;padding-left:18px}
+
+/* Indicadores */
+.kpi .lab{font-size:calc(13px*var(--fs));color:var(--ink2);display:flex;justify-content:space-between;gap:4px 8px;align-items:flex-start;flex-wrap:wrap}
+.kpi .val{font-size:calc(30px*var(--fs));font-weight:650;letter-spacing:-.03em;line-height:1.15;margin-top:6px}
+.kpi .val small{font-size:calc(14px*var(--fs));font-weight:500;color:var(--ink2);letter-spacing:0;margin-left:4px}
+.kpi .ctx{font-size:calc(13px*var(--fs));color:var(--ink2);margin-top:4px;min-height:38px}
+.delta{font-weight:600;white-space:nowrap}
+.sev{display:inline-flex;align-items:center;gap:5px;font-size:calc(12.5px*var(--fs));font-weight:600;white-space:nowrap}
+.sev i{width:10px;height:10px;border-radius:3px;flex:none}
+.sev1 i{background:var(--warning)}.sev2 i{background:var(--serious)}.sev3 i{background:var(--critical)}.sev0 i{background:var(--axis)}
+
+/* Gráficos */
+.chart{position:relative;margin-top:12px}
+.chart svg{display:block;width:100%;height:auto;overflow:visible}
+.chart text{font-size:calc(11px*var(--fs));fill:var(--muted);font-variant-numeric:tabular-nums}
+.chart .lbl{fill:var(--ink2);font-size:calc(11.5px*var(--fs))}
+.chart .lblb{fill:var(--ink);font-size:calc(12px*var(--fs));font-weight:600}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:10px;font-size:calc(12.5px*var(--fs));color:var(--ink2)}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.legend i{width:14px;height:3px;border-radius:2px;flex:none}
+.legend i.sq{width:10px;height:10px;border-radius:3px}
+details.tbl{margin-top:10px;font-size:calc(12.5px*var(--fs))}
+details.tbl summary{cursor:pointer;color:var(--ink2);width:fit-content}
+.tblwrap{max-height:260px;overflow:auto;margin-top:8px;border:1px solid var(--grid);border-radius:8px}
+table{border-collapse:collapse;width:100%;font-size:calc(12.5px*var(--fs));font-variant-numeric:tabular-nums}
+th,td{padding:5px 10px;text-align:right;border-bottom:1px solid var(--grid);white-space:nowrap}
+th:first-child,td:first-child{text-align:left}
+th{position:sticky;top:0;background:var(--surface2);font-weight:600;color:var(--ink2)}
+#tip{position:fixed;left:0;top:0;z-index:50;pointer-events:none;background:var(--ink);color:var(--page);border-radius:8px;padding:7px 10px;font-size:calc(12.5px*var(--fs));line-height:1.4;max-width:280px;opacity:0;transition:opacity .08s;box-shadow:0 6px 20px rgba(0,0,0,.18)}
+#tip b{font-weight:650}
+#tip .r{display:flex;justify-content:space-between;gap:14px;align-items:center}
+#tip .r i{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px}
+#tip .m{opacity:.7}
+
+/* Mapa */
+.mapgrid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:14px}
+.seg{display:inline-flex;flex-wrap:wrap;gap:4px;padding:3px;border-radius:10px;background:var(--surface2);border:1px solid var(--border)}
+.seg button{border:0;background:transparent;border-radius:7px;padding:6px 11px;font-size:calc(13px*var(--fs));cursor:pointer;color:var(--ink2)}
+.seg button[aria-pressed="true"]{background:var(--surface);color:var(--ink);font-weight:600;box-shadow:0 1px 2px rgba(0,0,0,.08), inset 0 -2px 0 var(--accent)}
+#mapa{margin-top:10px}
+#kepler{margin-top:10px;position:relative;height:min(620px,72vh);border-radius:10px;overflow:hidden;border:1px solid var(--border);font-size:12px;letter-spacing:0}
+.kbar{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:8px;font-size:calc(12.5px*var(--fs));color:var(--muted);min-height:34px}
+#mapa svg{display:block;width:100%;height:auto;max-height:640px}
+.uf{stroke:var(--surface);stroke-width:1.2;cursor:pointer;transition:opacity .1s}
+.uf:hover,.uf.sel{stroke:var(--ink);stroke-width:1.6}
+.uflabel{font-size:calc(9.5px*var(--fs));fill:var(--ink2);pointer-events:none;text-anchor:middle;font-weight:600;paint-order:stroke;stroke:var(--surface);stroke-width:2.5px;stroke-linejoin:round}
+.aviso{fill-opacity:.34;stroke-width:1.6;cursor:pointer}
+.aviso:hover{fill-opacity:.55}
+.foco{fill:var(--critical);fill-opacity:.75;stroke:var(--surface);stroke-width:.4;pointer-events:none}
+.cap{stroke:var(--surface);stroke-width:2;cursor:pointer}
+.maplegend{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;font-size:calc(12.5px*var(--fs));color:var(--ink2);margin-top:8px;min-height:22px}
+.maplegend .ramp{width:120px;height:10px;border-radius:5px}
+.ufpanel h3{font-size:calc(18px*var(--fs));letter-spacing:-.015em}
+.ufpanel .reg{color:var(--ink2);font-size:calc(13px*var(--fs))}
+.sig{display:grid;grid-template-columns:1fr auto;gap:2px 12px;padding:10px 0;border-bottom:1px solid var(--grid);align-items:baseline}
+.sig:last-of-type{border-bottom:0}
+.sig .k{font-size:calc(13px*var(--fs));color:var(--ink2)}
+.sig .v{font-weight:650;font-size:calc(15px*var(--fs));text-align:right;font-variant-numeric:tabular-nums}
+.sig .n{grid-column:1/-1;font-size:calc(12.5px*var(--fs));color:var(--muted);line-height:1.4}
+.hint{font-size:calc(12.5px*var(--fs));color:var(--muted);margin-top:8px}
+
+/* Regiões */
+.reg-card{display:flex;flex-direction:column;gap:8px}
+.reg-card h3{font-size:calc(16px*var(--fs))}
+.nivel{display:flex;gap:3px;align-items:center;font-size:calc(12px*var(--fs));color:var(--ink2)}
+.nivel i{width:16px;height:6px;border-radius:3px;background:var(--grid)}
+.nivel.n1 i:nth-child(-n+1){background:var(--warning)}
+.nivel.n2 i:nth-child(-n+2){background:var(--serious)}
+.nivel.n3 i:nth-child(-n+3){background:var(--critical)}
+.nivel span{margin-left:5px}
+.reg-card .am{font-weight:650;font-size:calc(14px*var(--fs))}
+.reg-card p{font-size:calc(13px*var(--fs));color:var(--ink2)}
+.reg-card ul{margin:0;padding-left:16px;font-size:calc(12.5px*var(--fs));color:var(--ink2);display:grid;gap:5px}
+.reg-card .lv{margin-top:auto;padding-top:8px;border-top:1px solid var(--grid);font-size:calc(12.5px*var(--fs));color:var(--ink2);display:grid;gap:3px}
+.reg-card .lv b{color:var(--ink);font-variant-numeric:tabular-nums}
+
+/* Listas */
+.avisos{display:grid;gap:10px;margin-top:12px}
+.av{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;padding:12px;border:1px solid var(--grid);border-radius:10px;background:var(--surface)}
+.av .bar{grid-row:1/4;width:4px;border-radius:2px}
+.av h4{font-size:calc(14.5px*var(--fs));font-weight:650;display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.av .meta{font-size:calc(12.5px*var(--fs));color:var(--ink2)}
+.av .txt{font-size:calc(13px*var(--fs));color:var(--ink2)}
+.hb{display:grid;grid-template-columns:minmax(64px,auto) 1fr auto;gap:6px 10px;align-items:center;font-size:calc(13px*var(--fs));margin-top:12px}
+.hb .nm{color:var(--ink2);white-space:nowrap}
+.hb .tr{height:10px;border-radius:0 4px 4px 0;background:var(--fire);min-width:2px}
+.hb .vl{font-variant-numeric:tabular-nums;font-weight:600;text-align:right}
+.res{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.res .val{font-size:calc(26px*var(--fs));font-weight:650;letter-spacing:-.03em;margin-top:4px}
+.res .val small{font-size:calc(13px*var(--fs));color:var(--ink2);font-weight:500;letter-spacing:0}
+.meter{height:8px;border-radius:4px;background:color-mix(in srgb,var(--water) 18%,var(--surface));overflow:hidden;margin:8px 0}
+.meter i{display:block;height:100%;border-radius:4px;background:var(--water)}
+.res .cmp{font-size:calc(12.5px*var(--fs));color:var(--ink2);display:grid;gap:2px}
+.tabs{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
+.tabs button{border:1px solid var(--border);background:var(--surface);border-radius:10px;padding:7px 14px;font-size:calc(13.5px*var(--fs));font-weight:500;cursor:pointer;color:var(--ink2)}
+.tabs button[aria-selected="true"]{background:var(--accent);color:var(--on-accent);border-color:var(--accent);font-weight:600}
+.itens{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.item{padding:13px 14px;border:1px solid var(--grid);border-radius:10px;font-size:calc(14px*var(--fs));line-height:1.45;background:var(--surface)}
+.item small{display:block;color:var(--muted);font-size:calc(12px*var(--fs));margin-top:6px}
+.bol{display:grid;gap:0}
+.bol a{display:grid;grid-template-columns:calc(86px*var(--fs)) 1fr;gap:12px;padding:11px 0;border-bottom:1px solid var(--grid);text-decoration:none}
+.bol a:last-child{border-bottom:0}
+.bol time{font-size:calc(12.5px*var(--fs));color:var(--muted);font-variant-numeric:tabular-nums;padding-top:1px}
+.bol b{font-weight:600;font-size:calc(14px*var(--fs));line-height:1.35;display:block}
+.bol span{font-size:calc(13px*var(--fs));color:var(--ink2);display:block;margin-top:2px}
+.bol a:hover b{text-decoration:underline;text-underline-offset:3px}
+.list{margin:10px 0 0;padding:0;list-style:none;display:grid;gap:8px;font-size:calc(14px*var(--fs))}
+.list li{padding-left:16px;position:relative;line-height:1.45}
+.list li::before{content:"";position:absolute;left:0;top:.62em;width:6px;height:6px;border-radius:50%;background:var(--axis)}
+.fontes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 24px}
+.fonte{display:grid;grid-template-columns:auto 1fr auto;gap:10px;align-items:center;padding:9px 0;border-bottom:1px solid var(--grid);font-size:calc(13.5px*var(--fs))}
+.fonte time{font-size:calc(12px*var(--fs));color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
+.refs{columns:2;column-gap:24px;margin:10px 0 0;padding-left:18px;font-size:calc(13.5px*var(--fs))}
+.refs li{break-inside:avoid;margin-bottom:6px}
+footer{margin-top:34px;padding:26px 0 40px;border-top:1px solid var(--border);color:var(--ink2);font-size:calc(13px*var(--fs))}
+footer .wrap{display:flex;gap:22px;align-items:center;flex-wrap:wrap}
+footer .logo{height:72px}
+footer .tx{flex:1;min-width:240px}
+footer p+p{margin-top:8px}
+.note{background:var(--surface2);border:1px solid var(--border);border-radius:10px;padding:10px 12px;font-size:calc(13px*var(--fs));color:var(--ink2);margin-top:12px}
+
+@media (max-width:1000px){
+  .hero,.mapgrid{grid-template-columns:minmax(0,1fr)}
+  .g4{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .g5{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .res{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .nav{display:none}
+}
+@media (max-width:640px){
+  .wrap{padding:0 14px}
+  .g2,.itens,.fontes,.pontos{grid-template-columns:minmax(0,1fr)}
+  .g5{grid-template-columns:minmax(0,1fr)}
+  .facts{grid-template-columns:minmax(0,1fr);gap:8px}
+  .refs{columns:1}
+  .card{padding:15px}
+  .live .txt{display:none}
+  .brand .nm small,.brand .sep{display:none}
+  .brand .nm{font-size:calc(14px*var(--fs))}
+  .stamp{white-space:normal}
+  .kpi .val{font-size:calc(26px*var(--fs))}
+  .sec-h{gap:4px 12px}
+}
+@media print{.top{position:static}.iconbtn,.seg,.tabs{display:none}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="https://www.gpesg.com.br/" target="_blank" rel="noopener" aria-label="Great People Sustainability &amp; ESG">
+      <span class="logo" role="img" aria-label="Great People Sustainability &amp; ESG"></span>
+      <span class="sep" aria-hidden="true"></span>
+      <span class="nm">Monitor El Niño Brasil<small>impactos e riscos em tempo real</small></span>
+    </a>
+    <nav class="nav" aria-label="Seções">
+      <a href="#oceano">Oceano</a><a href="#mapa-sec">Mapa</a><a href="#regioes">Regiões</a><a href="#avisos">Avisos</a><a href="#fogo">Fogo</a><a href="#agua">Reservatórios</a><a href="#setores">Setores</a><a href="#fontes">Fontes</a>
+    </nav>
+    <span class="live" id="liveStatus" title="Situação das consultas ao vivo"><i class="dot"></i><span class="txt">carregando</span></span>
+    <button class="iconbtn" id="btnNovo" hidden style="border-color:var(--accent);font-weight:600">Nova atualização · recarregar</button>
+    <div class="fsctl" role="group" aria-label="Tamanho da letra">
+      <button type="button" id="fsMenos" aria-label="Diminuir a letra" title="Diminuir a letra">A−</button>
+      <output id="fsVal" aria-live="polite">100%</output>
+      <button type="button" id="fsMais" aria-label="Aumentar a letra" title="Aumentar a letra">A+</button>
+    </div>
+    <button class="iconbtn" id="btnTema" aria-label="Alternar tema claro e escuro" title="Alternar tema">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
+    </button>
+  </div>
+</header>
+
+<main class="wrap">
+  <h1 class="sr">Monitor El Niño Brasil: impactos e riscos do El Niño 2026-27</h1>
+
+  <div class="hero">
+    <div class="card hero-main">
+      <span class="pill" id="pillClasse"><i></i><span></span></span>
+      <div class="hero-num" id="heroNum"></div>
+      <p class="hero-cap" id="heroCap"></p>
+      <div class="facts" id="heroFacts"></div>
+      <p class="src">Fonte: <a href="https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/" target="_blank" rel="noopener">NOAA/CPC</a>. Anomalia em relação à média de 1991–2020.</p>
+    </div>
+    <div class="card lead" id="leitura"></div>
+  </div>
+
+  <section aria-label="Indicadores do dia" style="padding-top:14px">
+    <div class="grid g4" id="kpis"></div>
+  </section>
+
+  <section id="oceano">
+    <div class="sec-h"><h2>O oceano</h2><p>Quão forte é este El Niño e como ele se compara aos maiores já medidos.</p></div>
+    <div class="grid g2">
+      <div class="card">
+        <h3>Este evento contra os grandes El Niños</h3>
+        <p class="sub">Índice Oceânico Niño (ONI), em °C, do início do ano de formação ao fim do ano seguinte</p>
+        <div class="chart" id="chEventos"></div>
+        <div class="legend" id="lgEventos"></div>
+        <details class="tbl"><summary>Ver dados em tabela</summary><div class="tblwrap" id="tbEventos"></div></details>
+        <p class="src">Fonte: NOAA/CPC, ONI (média móvel de três meses na região Niño 3.4). A partir de 2,0 °C o evento é classificado como muito forte.</p>
+      </div>
+      <div class="card">
+        <h3>Aquecimento semana a semana</h3>
+        <p class="sub">Anomalia da temperatura da superfície do mar por região do Pacífico equatorial, em °C</p>
+        <div class="chart" id="chSemanal"></div>
+        <div class="legend" id="lgSemanal"></div>
+        <details class="tbl"><summary>Ver dados em tabela</summary><div class="tblwrap" id="tbSemanal"></div></details>
+        <p class="src">Fonte: NOAA/CPC, OISST semanal. Niño 3.4 é a região de referência; Niño 1+2 fica junto à costa da América do Sul.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="mapa-sec">
+    <div class="sec-h"><h2>O Brasil agora</h2><p>Escolha uma camada e clique em um estado para ver todos os sinais dele.</p></div>
+    <div class="mapgrid">
+      <div class="card">
+        <div class="seg" role="group" aria-label="Camada do mapa" id="camadas"></div>
+        <div id="mapa"></div>
+        <div id="kepler" hidden></div>
+        <div class="kbar"><span id="kStatus"></span><button type="button" class="iconbtn" id="kBtn" hidden></button></div>
+        <div class="maplegend" id="mapLegenda"></div>
+        <p class="src" id="mapFonte"></p>
+      </div>
+      <div class="card ufpanel" id="ufPainel" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <section id="regioes">
+    <div class="sec-h"><h2>Impactos por região</h2><p>O mesmo fenômeno produz riscos opostos no país.</p></div>
+    <div class="grid g5" id="regCards"></div>
+    <p class="src" id="regFonte"></p>
+  </section>
+
+  <section id="avisos">
+    <div class="sec-h"><h2>Avisos meteorológicos ativos</h2><p>Emitidos pelo INMET para hoje e os próximos dias.</p><span class="stamp" id="stAvisos"></span></div>
+    <div class="avisos" id="listaAvisos"></div>
+    <p class="src">Fonte: <a href="https://alertas2.inmet.gov.br/" target="_blank" rel="noopener">INMET, Alert-AS</a>. O painel consulta o INMET a cada 10 minutos enquanto está aberto.</p>
+  </section>
+
+  <section id="fogo">
+    <div class="sec-h"><h2>Fogo</h2><p>Focos de calor detectados pelo satélite de referência do INPE.</p><span class="stamp" id="stFocos"></span></div>
+    <div class="grid g2">
+      <div class="card">
+        <h3>Focos por dia nos últimos 30 dias</h3>
+        <p class="sub" id="subFocos"></p>
+        <div class="chart" id="chFocos"></div>
+        <details class="tbl"><summary>Ver dados em tabela</summary><div class="tblwrap" id="tbFocos"></div></details>
+        <p class="src">Fonte: <a href="https://data.inpe.br/queimadas/bdqueimadas/" target="_blank" rel="noopener">INPE, Programa Queimadas</a>. Satélite de referência AQUA (tarde), o único usado nas séries comparáveis do INPE.</p>
+      </div>
+      <div class="card">
+        <h3>Onde o fogo se concentra</h3>
+        <p class="sub">Focos nos últimos sete dias completos</p>
+        <div class="seg" role="group" aria-label="Agrupar focos" id="segFocos" style="margin-top:10px"></div>
+        <div class="hb" id="hbFocos"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="agua">
+    <div class="sec-h"><h2>Reservatórios e energia</h2><p>Energia armazenada nas hidrelétricas, por subsistema do Sistema Interligado Nacional.</p><span class="stamp" id="stRes"></span></div>
+    <div class="card">
+      <div class="res" id="resCards"></div>
+      <p class="src">Fonte: <a href="https://dados.ons.org.br/dataset/ear-diario-por-subsistema" target="_blank" rel="noopener">ONS, Dados Abertos</a>. Percentual da capacidade máxima de armazenamento. Linha: últimos 12 meses.</p>
+    </div>
+  </section>
+
+  <section id="setores">
+    <div class="sec-h"><h2>Riscos por setor</h2><p>O que os órgãos oficiais apontam para cada área.</p></div>
+    <div class="tabs" role="tablist" id="tabsSetor"></div>
+    <div class="itens" id="itensSetor" role="tabpanel"></div>
+    <div class="grid g4" id="indBoletim" style="margin-top:14px"></div>
+  </section>
+
+  <section id="boletins">
+    <div class="sec-h"><h2>Boletins e orientações</h2></div>
+    <div class="grid g2">
+      <div class="card">
+        <h3>Painel El Niño 2026-2027</h3>
+        <p class="sub">Boletim mensal conjunto de INMET, INPE, ANA, Cemaden, SGB, SEDEC e Censipam</p>
+        <div class="bol" id="bolLista" style="margin-top:8px"></div>
+      </div>
+      <div class="grid" style="align-content:start">
+        <div class="card" id="cardOmm"></div>
+        <div class="card">
+          <h3>Como se preparar</h3>
+          <ul class="list" id="orientacoes"></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="fontes">
+    <div class="sec-h"><h2>Fontes e método</h2></div>
+    <div class="card">
+      <h3>Situação das fontes de dados</h3>
+      <p class="sub" id="subFontes"></p>
+      <div class="fontes" id="listaFontes" style="margin-top:8px"></div>
+      <div class="note">Os níveis de risco por região e os textos de impacto são uma síntese editorial dos boletins oficiais, com a fonte indicada em cada item. Este painel não substitui os avisos da Defesa Civil nem dos órgãos de monitoramento.</div>
+      <h3 style="margin-top:18px">Referências</h3>
+      <ol class="refs" id="refs"></ol>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a href="https://www.gpesg.com.br/" target="_blank" rel="noopener" aria-label="Great People Sustainability &amp; ESG"><span class="logo" role="img" aria-label="Great People Sustainability &amp; ESG"></span></a>
+    <div class="tx">
+      <p><b>Monitor El Niño Brasil</b> · Great People Sustainability &amp; ESG</p>
+      <p>Dados públicos de NOAA, INMET, INPE, ONS, Cemaden, ANA, MAPA, Ministério da Saúde, AdaptaBrasil/MCTI, IBGE e Open-Meteo.</p>
+      <p id="rodape"></p>
+    </div>
+  </div>
+</footer>
+<div id="tip" role="tooltip"></div>
+
+<script>/*__FLOATING_UI__*/</script>
+<script id="dados" type="application/json">/*__DADOS__*/</script>
+<script>
+(async function(){
+"use strict";
+/* Dados: o HTML traz um retrato embutido; se houver uma coleta mais nova publicada (de hora em hora), ela é usada. */
+const DADOS_URL = "__DADOS_URL__" || "dados.json", DADOS_REMOTOS = /^https?:/.test(DADOS_URL);
+const dadosValidos = d => d && d.atual && d.curadoria && d.analise && d.base && ["oni", "nino_semanal", "avisos", "focos", "reservatorios", "capitais", "fontes"].every(k => k in d.atual);
+const buscaDados = async () => { const r = await fetch(DADOS_URL + (DADOS_URL.includes("?") ? "&" : "?") + "t=" + Math.floor(Date.now() / 3e5), {cache: "no-store"}); if (!r.ok) throw new Error(r.status); const d = await r.json(); if (!dadosValidos(d)) throw new Error("formato"); return d; };
+let D = JSON.parse(document.getElementById("dados").textContent), buscaInicial = null;
+if (location.protocol.startsWith("http")) { buscaInicial = buscaDados().catch(() => null); const d = await Promise.race([buscaInicial, new Promise(ok => setTimeout(() => ok(null), 3000))]); if (d && d.atual.gerado_em > D.atual.gerado_em) D = d; }
+const A = D.atual, C = D.curadoria, AN = D.analise, MALHA = D.base.malha, EST = D.base.estresse.uf;
+const $ = (s, el) => (el || document).querySelector(s);
+const el = (tag, attrs, html) => { const e = document.createElement(tag); if (attrs) for (const k in attrs) e.setAttribute(k, attrs[k]); if (html != null) e.innerHTML = html; return e; };
+const esc = s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const nf = (v, d) => v == null || isNaN(v) ? "–" : Number(v).toLocaleString("pt-BR", {minimumFractionDigits: d || 0, maximumFractionDigits: d || 0});
+const sinal = (v, d) => (v > 0 ? "+" : v < 0 ? "−" : "") + nf(Math.abs(v), d);
+const MES = ["jan","fev","mar","abr","mai","jun","jul","ago","set","out","nov","dez"];
+const dataCurta = iso => { const [y, m, d] = iso.slice(0, 10).split("-"); return `${+d}/${MES[+m - 1]}`; };
+const dataLonga = iso => { const [y, m, d] = iso.slice(0, 10).split("-"); return `${+d} de ${MES[+m - 1]}. de ${y}`; };
+const hora = iso => iso ? iso.slice(11, 16) : "";
+const UF_NOME = {AC:"Acre",AL:"Alagoas",AP:"Amapá",AM:"Amazonas",BA:"Bahia",CE:"Ceará",DF:"Distrito Federal",ES:"Espírito Santo",GO:"Goiás",MA:"Maranhão",MT:"Mato Grosso",MS:"Mato Grosso do Sul",MG:"Minas Gerais",PA:"Pará",PB:"Paraíba",PR:"Paraná",PE:"Pernambuco",PI:"Piauí",RJ:"Rio de Janeiro",RN:"Rio Grande do Norte",RS:"Rio Grande do Sul",RO:"Rondônia",RR:"Roraima",SC:"Santa Catarina",SP:"São Paulo",SE:"Sergipe",TO:"Tocantins"};
+const UF_COD = {"11":"RO","12":"AC","13":"AM","14":"RR","15":"PA","16":"AP","17":"TO","21":"MA","22":"PI","23":"CE","24":"RN","25":"PB","26":"PE","27":"AL","28":"SE","29":"BA","31":"MG","32":"ES","33":"RJ","35":"SP","41":"PR","42":"SC","43":"RS","50":"MS","51":"MT","52":"GO","53":"DF"};
+const UF_REG = {}; MALHA.features.forEach(f => UF_REG[f.properties.uf] = f.properties.regiao);
+const SEV = {"Perigo Potencial":1,"Perigo":2,"Grande Perigo":3};
+const SEV_COR = ["var(--axis)","var(--warning)","var(--serious)","var(--critical)"];
+const SEV_TXT = ["Sem aviso","Perigo potencial","Perigo","Grande perigo"];
+const sevTag = n => `<span class="sev sev${n}"><i></i>${SEV_TXT[n]}</span>`;
+
+/* ---------- estado vivo ---------- */
+const vivo = {avisos: A.avisos, capitais: A.capitais, focosHoje: null, tAvisos: null, tCapitais: null, tFocos: null, okAvisos: null, okCapitais: null};
+
+/* ---------- dica flutuante ---------- */
+const tip = $("#tip");
+const FUI = window.FloatingUIDOM;
+function showTip(html, x, y){ tip.innerHTML = html; tip.style.opacity = 1;
+  if (FUI) { // posiciona com floating-ui: âncora virtual no cursor, vira e desliza para caber na tela
+    const ancora = {getBoundingClientRect: () => ({width: 0, height: 0, x, y, left: x, right: x, top: y, bottom: y})};
+    FUI.computePosition(ancora, tip, {placement: "right-start", strategy: "fixed", middleware: [FUI.offset(14), FUI.flip({padding: 8}), FUI.shift({padding: 8})]}).then(pos => { tip.style.left = pos.x + "px"; tip.style.top = pos.y + "px"; });
+    return; }
+  const r = tip.getBoundingClientRect(); let l = x + 14, t = y + 14; if (l + r.width > innerWidth - 8) l = x - r.width - 14; if (t + r.height > innerHeight - 8) t = y - r.height - 14; tip.style.left = Math.max(8, l) + "px"; tip.style.top = Math.max(8, t) + "px"; }
+function hideTip(){ tip.style.opacity = 0; }
+function bindTip(node, fn){ node.addEventListener("pointermove", e => showTip(fn(e), e.clientX, e.clientY)); node.addEventListener("pointerleave", hideTip); }
+
+/* ---------- tema ---------- */
+(function(){ const k = "enino-tema"; let t = null; try { t = localStorage.getItem(k); } catch(e){} if (t) document.documentElement.dataset.theme = t;
+  $("#btnTema").addEventListener("click", () => { const escuro = document.documentElement.dataset.theme ? document.documentElement.dataset.theme === "dark" : matchMedia("(prefers-color-scheme:dark)").matches; const n = escuro ? "light" : "dark"; document.documentElement.dataset.theme = n; try { localStorage.setItem(k, n); } catch(e){} }); })();
+
+/* ---------- tamanho da letra: 14 px = 100% ---------- */
+(function(){ const k = "enino-letra", P = [1, 1.15, 1.3, 1.45, 1.6]; let i = 0; try { i = Math.max(0, P.indexOf(+localStorage.getItem(k))); } catch(e){}
+  const ap = () => { document.documentElement.style.setProperty("--fs", P[i]); $("#fsVal").textContent = Math.round(P[i] * 100) + "%"; $("#fsMenos").disabled = i === 0; $("#fsMais").disabled = i === P.length - 1; try { localStorage.setItem(k, P[i]); } catch(e){} };
+  $("#fsMenos").addEventListener("click", () => { if (i > 0) { i--; ap(); } }); $("#fsMais").addEventListener("click", () => { if (i < P.length - 1) { i++; ap(); } }); ap(); })();
+
+/* ---------- SVG util ---------- */
+const NS = "http://www.w3.org/2000/svg";
+function svg(tag, attrs, parent){ const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); if (parent) parent.appendChild(e); return e; }
+function ticks(min, max, n){ const span = max - min, step0 = span / n, mag = Math.pow(10, Math.floor(Math.log10(step0))), r = step0 / mag; const step = (r >= 5 ? 5 : r >= 2 ? 2 : r >= 1 ? 1 : .5) * mag; const out = []; for (let v = Math.ceil(min / step) * step; v <= max + 1e-9; v += step) out.push(+v.toFixed(6)); return out; }
+
+/* Gráfico de linhas com mira e dica */
+function lineChart(host, o){
+  host.innerHTML = "";
+  const W = 560, H = o.h || 300, m = {t: 14, r: o.mr || 58, b: 26, l: 34};
+  const s = svg("svg", {viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": o.aria || ""}, host);
+  const n = o.n, all = o.series.flatMap(x => x.v.filter(v => v != null));
+  let y0 = Math.min(o.ymin != null ? o.ymin : 0, Math.min(...all)), y1 = Math.max(...all);
+  const tk = ticks(y0, y1 * 1.04, 5); y0 = Math.min(y0, tk[0]); y1 = Math.max(y1 * 1.04, tk[tk.length - 1]);
+  const X = i => m.l + (W - m.l - m.r) * (n > 1 ? i / (n - 1) : 0), Y = v => m.t + (H - m.t - m.b) * (1 - (v - y0) / (y1 - y0));
+  tk.forEach(v => { svg("line", {x1: m.l, x2: W - m.r, y1: Y(v), y2: Y(v), stroke: v === 0 ? "var(--axis)" : "var(--grid)", "stroke-width": 1}, s); svg("text", {x: m.l - 6, y: Y(v) + 3.5, "text-anchor": "end"}, s).textContent = nf(v, Math.abs(v) < 10 && v % 1 ? 1 : 0); });
+  (o.refs || []).forEach(r => { svg("line", {x1: m.l, x2: W - m.r, y1: Y(r.v), y2: Y(r.v), stroke: "var(--axis)", "stroke-width": 1}, s); const t = svg("text", {x: W - m.r + 6, y: Y(r.v) + 3.5, class: "lbl"}, s); t.textContent = r.t; });
+  o.xt.forEach(t => svg("text", {x: X(t.i), y: H - 8, "text-anchor": t.a || "middle"}, s).textContent = t.t);
+  o.series.forEach(se => {
+    let d = "", pen = false; se.v.forEach((v, i) => { if (v == null) { pen = false; return; } d += (pen ? "L" : "M") + X(i).toFixed(1) + " " + Y(v).toFixed(1); pen = true; });
+    svg("path", {d, fill: "none", stroke: se.c, "stroke-width": se.w || 2, "stroke-linejoin": "round", "stroke-linecap": "round", opacity: se.o || 1}, s);
+    if (se.end) { let li = se.v.length - 1; while (li > 0 && se.v[li] == null) li--; svg("circle", {cx: X(li), cy: Y(se.v[li]), r: 4.5, fill: se.c, stroke: "var(--surface)", "stroke-width": 2}, s); const t = svg("text", {x: X(li) + 9, y: Y(se.v[li]) + (se.dy || 4), class: "lblb"}, s); t.textContent = se.end; }
+  });
+  const mira = svg("line", {y1: m.t, y2: H - m.b, stroke: "var(--ink2)", "stroke-width": 1, opacity: 0}, s);
+  const pts = o.series.map(se => svg("circle", {r: 4, fill: se.c, stroke: "var(--surface)", "stroke-width": 2, opacity: 0}, s));
+  const hit = svg("rect", {x: m.l, y: m.t, width: W - m.l - m.r, height: H - m.t - m.b, fill: "transparent"}, s);
+  hit.addEventListener("pointermove", e => { const r = s.getBoundingClientRect(), px = (e.clientX - r.left) / r.width * W; const i = Math.max(0, Math.min(n - 1, Math.round((px - m.l) / (W - m.l - m.r) * (n - 1))));
+    mira.setAttribute("x1", X(i)); mira.setAttribute("x2", X(i)); mira.setAttribute("opacity", .5);
+    let rows = ""; o.series.forEach((se, k) => { const v = se.v[i]; if (v == null) { pts[k].setAttribute("opacity", 0); return; } pts[k].setAttribute("cx", X(i)); pts[k].setAttribute("cy", Y(v)); pts[k].setAttribute("opacity", 1); rows += `<div class="r"><span><i style="background:${se.c}"></i>${esc(se.name)}</span><b>${o.fmt(v)}</b></div>`; });
+    showTip(`<div class="m">${esc(o.xl(i))}</div>${rows}`, e.clientX, e.clientY); });
+  hit.addEventListener("pointerleave", () => { hideTip(); mira.setAttribute("opacity", 0); pts.forEach(p => p.setAttribute("opacity", 0)); });
+}
+function legenda(host, series){ host.innerHTML = series.map(s => `<span><i style="background:${s.c}"></i>${esc(s.name)}</span>`).join(""); }
+function tabela(host, cab, linhas){ host.innerHTML = `<table><thead><tr>${cab.map(c => `<th>${esc(c)}</th>`).join("")}</tr></thead><tbody>${linhas.map(l => `<tr>${l.map(c => `<td>${c == null ? "–" : esc(c)}</td>`).join("")}</tr>`).join("")}</tbody></table>`; }
+
+/* ---------- Destaque ---------- */
+function destaque(){
+  const w = A.nino_semanal.ultimo, o = A.oni.ultimo, rec = A.oni.recorde, rw = A.nino_semanal.recorde_n34;
+  $("#pillClasse span").textContent = A.oni.classe + " · em curso";
+  $("#heroNum").innerHTML = `${sinal(w.n34, 1)}<small>°C</small>`;
+  $("#heroCap").textContent = `Anomalia da temperatura do mar na região Niño 3.4, na semana de ${dataLonga(w.d)}. O maior valor semanal antes deste evento foi ${sinal(rw.v, 1)} °C, em ${MES[+rw.d.slice(5, 7) - 1]}. de ${rw.d.slice(0, 4)}.`;
+  $("#heroFacts").innerHTML =
+    `<div class="fact"><b>${nf(o.v, 2)}</b><span>ONI no trimestre ${triNome(o.t)} de ${triAno(o)}</span></div>` +
+    `<div class="fact"><b>${nf(rec.v, 2)}</b><span>recorde trimestral até aqui (${triNome(rec.t)} de ${triAno(rec)})</span></div>` +
+    `<div class="fact"><b>${sinal(w.n12, 1)} °C</b><span>Niño 1+2, junto à costa do Peru e do Equador</span></div>`;
+}
+const TRI = {DJF:"dez–fev",JFM:"jan–mar",FMA:"fev–abr",MAM:"mar–mai",AMJ:"abr–jun",MJJ:"mai–jul",JJA:"jun–ago",JAS:"jul–set",ASO:"ago–out",SON:"set–nov",OND:"out–dez",NDJ:"nov–jan"};
+const triNome = t => TRI[t] || t;
+const triAno = o => o.t === "NDJ" ? `${o.ano}-${String(o.ano + 1).slice(2)}` : o.ano;
+
+function leitura(){
+  $("#leitura").innerHTML =
+    `<span class="stamp"><i class="dot"></i>Leitura do dia · ${dataLonga(AN.data)}</span>` +
+    `<h3>${esc(AN.titulo)}</h3><p class="resumo">${esc(AN.resumo)}</p>` +
+    `<div class="pontos">${AN.pontos.map(p => `<div><h4>${esc(p.tema)}</h4><p>${esc(p.texto)}</p></div>`).join("")}</div>` +
+    (AN.acompanhar && AN.acompanhar.length ? `<div class="watch"><b>Para acompanhar</b><ul>${AN.acompanhar.map(x => `<li>${esc(x)}</li>`).join("")}</ul></div>` : "");
+}
+
+/* ---------- Indicadores ---------- */
+function carimbo(vivoOk, t, rotuloFixo){ return vivoOk ? `<span class="stamp"><i class="dot on"></i>ao vivo ${t}</span>` : `<span class="stamp"><i class="dot"></i>${rotuloFixo}</span>`; }
+function kpis(){
+  const av = vivo.avisos, f = A.focos, r = A.reservatorios, ind = C.indicadores_boletim[0];
+  const maxSev = Math.max(0, ...av.lista.map(a => SEV[a.severidade] || 0));
+  const munic = new Set(); let nUf = Object.keys(av.por_uf).length;
+  const varF = f.soma7_anterior ? (f.soma7 / f.soma7_anterior - 1) * 100 : null;
+  const sub = r.subsistemas, norte = sub.find(s => s.id.trim() === "N");
+  const coleta = `retrato de ${dataCurta(A.gerado_em)} ${hora(A.gerado_em)}`;
+  $("#kpis").innerHTML =
+    `<div class="card kpi"><div class="lab"><span>Avisos do INMET ativos</span>${carimbo(vivo.okAvisos, vivo.tAvisos, coleta)}</div><div class="val">${nf(av.total)}</div><div class="ctx">${av.total ? `em ${nUf} estados · mais grave: ${sevTag(maxSev)}` : "Nenhum aviso em vigor"}</div></div>` +
+    `<div class="card kpi"><div class="lab"><span>Focos de fogo em 7 dias</span><span class="stamp"><i class="dot"></i>até ${dataCurta(f.dia.d)}</span></div><div class="val">${nf(f.soma7)}</div><div class="ctx">${varF == null ? "" : `<span class="delta">${varF > 0 ? "▲" : "▼"} ${nf(Math.abs(varF))}%</span> em relação aos 7 dias anteriores · `}${nf(f.dia.ref)} no último dia</div></div>` +
+    `<div class="card kpi"><div class="lab"><span>Reservatórios do SIN</span><span class="stamp"><i class="dot"></i>${dataCurta(r.data)}</span></div><div class="val">${nf(r.sin_pct, 1)}<small>%</small></div><div class="ctx">média ponderada dos quatro subsistemas${norte && norte.pct_30d != null ? ` · Norte: ${nf(norte.pct, 1)}% (${sinal(norte.pct - norte.pct_30d, 1)} p.p. em 30 dias)` : ""}</div></div>` +
+    `<div class="card kpi"><div class="lab"><span>${esc(ind.rotulo)}</span><span class="stamp"><i class="dot"></i>boletim de ${dataCurta(ind.data)}</span></div><div class="val">${esc(ind.valor)}</div><div class="ctx">${esc(ind.contexto)} · ${esc(ind.fonte)}</div></div>`;
+}
+
+/* ---------- Oceano ---------- */
+function oceano(){
+  const ev = A.oni.eventos, cores = {"2026-27":"var(--s1)","2015-16":"var(--s2)","1997-98":"var(--s3)","1982-83":"var(--s4)","2023-24":"var(--s5)"} /* ordem validada: verde, azul, laranja, violeta, amarelo */;
+  const ordem = ["2026-27","2015-16","1997-98","1982-83","2023-24"], TR = ["JFM","FMA","MAM","AMJ","MJJ","JJA","JAS","ASO","SON","OND","NDJ","DJF"];
+  // Séries começam em JFM do ano 1 (o arquivo traz DJF como primeiro trimestre do ano)
+  const serie = k => { const v = ev[k].slice(1, 25); while (v.length < 24) v.push(null); return v; };
+  const series = ordem.map(k => ({name: "El Niño " + k, c: cores[k], v: serie(k), w: k === "2026-27" ? 3 : 1.75, o: k === "2026-27" ? 1 : .85, end: k === "2026-27" ? nf(A.oni.ultimo.v, 2) : null}));
+  const rot = i => `${triNome(TR[i % 12])} · ano ${i < 11 ? 1 : i < 23 ? 2 : 3}`;
+  lineChart($("#chEventos"), {series, n: 24, ymin: -1.5, mr: 74, aria: "ONI de cinco eventos de El Niño", fmt: v => nf(v, 2),
+    xl: rot, xt: [{i: 0, t: "jan–mar", a: "start"}, {i: 6, t: "jul–set"}, {i: 11, t: "dez–fev"}, {i: 17, t: "jun–ago"}, {i: 23, t: "dez–fev", a: "end"}],
+    refs: [{v: 2, t: "muito forte"}, {v: 1.5, t: "forte"}, {v: .5, t: "El Niño"}]});
+  legenda($("#lgEventos"), series);
+  tabela($("#tbEventos"), ["Trimestre"].concat(ordem), Array.from({length: 24}, (_, i) => [rot(i)].concat(series.map(s => s.v[i] == null ? null : nf(s.v[i], 2)))));
+
+  const S = A.nino_semanal.serie, defs = [["n34","Niño 3.4 (referência)","var(--s1)",3],["n12","Niño 1+2","var(--s2)",1.75],["n3","Niño 3","var(--s3)",1.75],["n4","Niño 4","var(--s4)",1.75]];
+  const ult = S[S.length - 1];
+  const ss = defs.map(d => ({name: d[1], c: d[2], w: d[3], v: S.map(x => x[d[0]]), end: sinal(ult[d[0]], 1), dy: 4}));
+  // evita rótulos finais sobrepostos
+  const ord = ss.map((s, i) => ({i, v: ult[defs[i][0]]})).sort((a, b) => b.v - a.v); for (let k = 1; k < ord.length; k++) if (ord[k - 1].v - ord[k].v < .35) ss[ord[k].i].end = null;
+  const xt = []; S.forEach((x, i) => { if (i && x.d.slice(5, 7) !== S[i - 1].d.slice(5, 7) && (+x.d.slice(5, 7)) % 3 === 1) xt.push({i, t: MES[+x.d.slice(5, 7) - 1] + "/" + x.d.slice(2, 4)}); });
+  lineChart($("#chSemanal"), {series: ss, n: S.length, ymin: -1, mr: 46, aria: "Anomalia semanal por região Niño", fmt: v => sinal(v, 1) + " °C", xl: i => "semana de " + dataLonga(S[i].d), xt});
+  legenda($("#lgSemanal"), ss);
+  tabela($("#tbSemanal"), ["Semana","Niño 3.4","Niño 1+2","Niño 3","Niño 4"], S.slice().reverse().map(x => [dataCurta(x.d) + "/" + x.d.slice(2, 4), sinal(x.n34, 1), sinal(x.n12, 1), sinal(x.n3, 1), sinal(x.n4, 1)]));
+}
+
+/* ---------- Mapa ---------- */
+const MAP = {W: 640, H: 640, camada: "avisos", uf: null};
+(function(){ let a = 1e9, b = -1e9, c = 1e9, d = -1e9; const walk = co => { if (typeof co[0] === "number") { if (co[0] > -34.7) return; a = Math.min(a, co[0]); b = Math.max(b, co[0]); c = Math.min(c, co[1]); d = Math.max(d, co[1]); } else co.forEach(walk); };
+  MALHA.features.forEach(f => walk(f.geometry.coordinates)); b = -34.7; const kx = Math.cos(14 * Math.PI / 180), pad = 14; const sc = Math.min((MAP.W - 2 * pad) / ((b - a) * kx), (MAP.H - 2 * pad) / (d - c));
+  MAP.H = Math.round((d - c) * sc + 2 * pad); MAP.px = lon => pad + (lon - a) * kx * sc; MAP.py = lat => pad + (d - lat) * sc; })();
+function geoPath(g){ const ring = r => "M" + r.map(p => MAP.px(p[0]).toFixed(1) + " " + MAP.py(p[1]).toFixed(1)).join("L") + "Z"; const polys = g.type === "Polygon" ? [g.coordinates] : g.type === "MultiPolygon" ? g.coordinates : []; return polys.map(p => p.map(ring).join("")).join(""); }
+function centro(g){ const polys = g.type === "Polygon" ? [g.coordinates] : g.coordinates; let best = null, ba = -1; polys.forEach(p => { const r = p[0]; let x0 = 1e9, x1 = -1e9, y0 = 1e9, y1 = -1e9; r.forEach(q => { x0 = Math.min(x0, q[0]); x1 = Math.max(x1, q[0]); y0 = Math.min(y0, q[1]); y1 = Math.max(y1, q[1]); }); const ar = (x1 - x0) * (y1 - y0); if (ar > ba) { ba = ar; let sx = 0, sy = 0; r.forEach(q => { sx += q[0]; sy += q[1]; }); best = [sx / r.length, sy / r.length]; } }); return best; }
+const mix = (lo, hi, t) => `color-mix(in oklab, ${hi} ${Math.round(t * 100)}%, ${lo})`;
+const CAMADAS = [
+  {id: "avisos", nome: "Avisos"}, {id: "fogo", nome: "Fogo"}, {id: "chuva", nome: "Tendência de chuva"}, {id: "tempo", nome: "Chuva nas capitais"}, {id: "hidrico", nome: "Estresse hídrico"}];
+function mapa(){
+  const host = $("#mapa"); host.innerHTML = "";
+  const s = svg("svg", {viewBox: `0 0 ${MAP.W} ${MAP.H}`, role: "img", "aria-label": "Mapa do Brasil por estado"}, host);
+  const cam = MAP.camada, f7 = A.focos.por_uf_7d, maxF = Math.max(1, ...Object.values(f7)), reg = C.previsao_sazonal.regioes;
+  const capUF = {}; vivo.capitais.forEach(c => capUF[c.uf] = c); const maxCh = Math.max(40, ...vivo.capitais.map(c => c.chuva_7d_previstos));
+  const fill = uf => {
+    if (cam === "fogo") { const v = f7[uf] || 0; return v ? mix("var(--fire-lo)", "var(--fire-hi)", Math.sqrt(v / maxF)) : "var(--uf-base)"; }
+    if (cam === "chuva") { const v = reg[UF_REG[uf]].chuva; return v === 0 ? "var(--div-mid)" : mix("var(--div-mid)", v < 0 ? "var(--div-neg)" : "var(--div-pos)", Math.abs(v) / 2 * .85); }
+    if (cam === "hidrico") return mix("var(--seq-lo)", "var(--seq-hi)", (EST[uf] ? EST[uf].pct_alto : 0) / 100);
+    return "var(--uf-base)"; };
+  const gUF = svg("g", {}, s), gOver = svg("g", {}, s), gLab = svg("g", {}, s);
+  MALHA.features.forEach(f => { const uf = f.properties.uf; const p = svg("path", {d: geoPath(f.geometry), class: "uf" + (MAP.uf === uf ? " sel" : ""), fill: fill(uf), tabindex: 0, role: "button", "aria-label": UF_NOME[uf]}, gUF);
+    p.addEventListener("click", () => selUF(uf)); p.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); selUF(uf); } });
+    bindTip(p, () => tipUF(uf));
+    const c = centro(f.geometry); if (!["DF","SE","AL","RN","PB","ES","RJ"].includes(uf)) svg("text", {x: MAP.px(c[0]), y: MAP.py(c[1]) + 3, class: "uflabel"}, gLab).textContent = uf; });
+  if (cam === "avisos") vivo.avisos.lista.slice().reverse().forEach(a => { if (!a.poligono) return; const n = SEV[a.severidade] || 0; const p = svg("path", {d: geoPath(a.poligono), class: "aviso", fill: SEV_COR[n], stroke: SEV_COR[n]}, gOver);
+    bindTip(p, () => `<b>${esc(a.evento)}</b> · ${SEV_TXT[n]}<br><span class="m">${esc(periodo(a))}<br>${nf(a.n_municipios)} municípios</span>`); p.addEventListener("click", () => { document.getElementById("av" + a.id)?.scrollIntoView({behavior: "smooth", block: "center"}); }); });
+  if (cam === "fogo") { const pts = vivo.focosHoje && vivo.focosHoje.pontos.length ? vivo.focosHoje.pontos : A.focos.pontos; pts.forEach(p => svg("circle", {cx: MAP.px(p[1]).toFixed(1), cy: MAP.py(p[0]).toFixed(1), r: Math.min(4.2, 1.5 + Math.sqrt(p[2] || 0) / 9).toFixed(1), class: "foco"}, gOver)); }
+  if (cam === "tempo") vivo.capitais.forEach(c => { const k = svg("circle", {cx: MAP.px(c.lon), cy: MAP.py(c.lat), r: (6 + 9 * Math.sqrt(Math.min(1, c.chuva_7d_previstos / maxCh))).toFixed(1), class: "cap", fill: mix("var(--seq-lo)", "var(--seq-hi)", Math.min(1, c.chuva_7d_previstos / maxCh))}, gOver); bindTip(k, () => `<b>${esc(c.cidade)}</b><div class="r"><span>Agora</span><b>${nf(c.temp, 1)} °C</b></div><div class="r"><span>Chuva prevista, 7 dias</span><b>${nf(c.chuva_7d_previstos)} mm</b></div><div class="r"><span>Chuva, últimos 7 dias</span><b>${nf(c.chuva_7d_passados)} mm</b></div><div class="r"><span>Máxima prevista</span><b>${nf(c.tmax_7d_previstos, 1)} °C</b></div>`); k.addEventListener("click", () => selUF(c.uf)); });
+  legendaMapa();
+}
+function periodo(a){ const d = s => `${+s.slice(8, 10)}/${MES[+s.slice(5, 7) - 1]} ${s.slice(11, 16)}`; return a.inicio.slice(0, 10) === a.fim.slice(0, 10) ? `${d(a.inicio)} às ${a.fim.slice(11, 16)}` : `${d(a.inicio)} a ${d(a.fim)}`; }
+function legendaMapa(){
+  const L = $("#mapLegenda"), F = $("#mapFonte"), c = MAP.camada, ramp = (a, b) => `<i class="ramp" style="background:linear-gradient(90deg,${a},${b})"></i>`;
+  if (c === "avisos") { L.innerHTML = [1, 2, 3].map(sevTag).join("") + `<span>Áreas sob aviso do INMET</span>`; F.innerHTML = `Fonte: INMET, Alert-AS. ${vivo.okAvisos ? "Consulta ao vivo às " + vivo.tAvisos : "Retrato de " + dataCurta(A.gerado_em) + " " + hora(A.gerado_em)}.`; }
+  else if (c === "fogo") { const hoje = vivo.focosHoje && vivo.focosHoje.pontos.length; L.innerHTML = `<span>menos</span>${ramp("var(--fire-lo)", "var(--fire-hi)")}<span>mais focos em 7 dias</span><span class="sev"><i style="background:var(--critical);border-radius:50%"></i>foco ${hoje ? "de hoje (parcial)" : "de " + dataCurta(A.focos.dia.d)}</span>`; F.innerHTML = "Fonte: INPE, Programa Queimadas, satélite de referência AQUA (tarde)."; }
+  else if (c === "chuva") { L.innerHTML = `<span>abaixo da média</span><i class="ramp" style="background:linear-gradient(90deg,var(--div-neg),var(--div-mid),var(--div-pos))"></i><span>acima da média</span>`; F.innerHTML = `Tendência de chuva para ${esc(C.previsao_sazonal.periodo)}, por região. ${esc(C.previsao_sazonal.aviso)} Fonte: <a href="${esc(C.previsao_sazonal.url)}" target="_blank" rel="noopener">${esc(C.previsao_sazonal.fonte)}</a>.`; }
+  else if (c === "tempo") { L.innerHTML = `<span>0 mm</span>${ramp("var(--seq-lo)", "var(--seq-hi)")}<span>${nf(Math.max(40, ...vivo.capitais.map(x => x.chuva_7d_previstos)))} mm previstos em 7 dias · círculo maior, mais chuva</span>`; F.innerHTML = `Previsão para a capital de cada estado; não representa o estado inteiro. Fonte: Open-Meteo. ${vivo.okCapitais ? "Consulta ao vivo às " + vivo.tCapitais : "Retrato de " + dataCurta(A.gerado_em)}.`; }
+  else { L.innerHTML = `<span>0%</span>${ramp("var(--seq-lo)", "var(--seq-hi)")}<span>100% dos municípios em risco alto ou muito alto</span>`; F.innerHTML = "Vulnerabilidade estrutural, não é medida do momento. Fonte: AdaptaBrasil/MCTI, risco de estresse hídrico, ano-base 2020."; }
+}
+function tipUF(uf){ const av = vivo.avisos.por_uf[uf], c = MAP.camada; let l = "";
+  if (c === "avisos") l = av ? `${av.n} aviso${av.n > 1 ? "s" : ""} · ${SEV_TXT[av.sev]}` : "Sem aviso ativo";
+  else if (c === "fogo") l = `${nf(A.focos.por_uf_7d[uf] || 0)} focos em 7 dias`;
+  else if (c === "chuva") l = C.previsao_sazonal.regioes[UF_REG[uf]].chuva_txt;
+  else if (c === "tempo") { const k = vivo.capitais.find(x => x.uf === uf); l = k ? `${k.cidade}: ${nf(k.chuva_7d_previstos)} mm em 7 dias` : ""; }
+  else l = EST[uf] ? `${nf(EST[uf].pct_alto)}% dos municípios em risco alto` : "";
+  return `<b>${UF_NOME[uf]}</b><br><span class="m">${esc(l)}</span>`; }
+function selUF(uf){ MAP.uf = uf; document.querySelectorAll(".uf").forEach((p, i) => p.classList.toggle("sel", MALHA.features[i].properties.uf === uf)); painelUF(); }
+function painelUF(){
+  const P = $("#ufPainel"), uf = MAP.uf;
+  if (!uf) { const rk = Object.entries(A.focos.por_uf_7d).sort((a, b) => b[1] - a[1]).slice(0, 3), av = Object.entries(vivo.avisos.por_uf).sort((a, b) => b[1].sev - a[1].sev || b[1].n - a[1].n).slice(0, 4);
+    P.innerHTML = `<h3>Brasil</h3><p class="reg">Selecione um estado no mapa para ver o detalhe.</p>` +
+      `<div class="sig"><span class="k">Estados com aviso do INMET</span><span class="v">${Object.keys(vivo.avisos.por_uf).length} de 27</span><span class="n">${av.length ? "Mais graves: " + av.map(x => `${x[0]} (${SEV_TXT[x[1].sev].toLowerCase()})`).join(", ") : "Nenhum aviso em vigor"}</span></div>` +
+      `<div class="sig"><span class="k">Focos de fogo em 7 dias</span><span class="v">${nf(A.focos.soma7)}</span><span class="n">Maiores: ${rk.map(x => `${x[0]} (${nf(x[1])})`).join(", ")}</span></div>` +
+      `<div class="sig"><span class="k">Tendência de chuva, ${esc(C.previsao_sazonal.periodo)}</span><span class="v"></span><span class="n">Acima da média no Sul e em partes do Sudeste e do Centro-Oeste; abaixo em grande parte do Norte e em áreas do Nordeste.</span></div>` +
+      `<div class="sig"><span class="k">Reservatórios do SIN</span><span class="v">${nf(A.reservatorios.sin_pct, 1)}%</span><span class="n">${A.reservatorios.subsistemas.map(s => `${s.nome}: ${nf(s.pct, 1)}%`).join(" · ")}</span></div>`;
+    return; }
+  const reg = UF_REG[uf], av = vivo.avisos.por_uf[uf], lista = vivo.avisos.lista.filter(a => a.ufs.includes(uf)), k = vivo.capitais.find(x => x.uf === uf), e = EST[uf], pr = C.previsao_sazonal.regioes[reg], rg = C.regioes.find(r => r.nome === reg);
+  const f7 = A.focos.por_uf_7d[uf] || 0, pos = Object.entries(A.focos.por_uf_7d).sort((a, b) => b[1] - a[1]).findIndex(x => x[0] === uf) + 1;
+  P.innerHTML = `<h3>${UF_NOME[uf]}</h3><p class="reg">Região ${reg} · <a href="#" id="voltaBR">ver Brasil</a></p>` +
+    `<div class="sig"><span class="k">Avisos do INMET</span><span class="v">${av ? sevTag(av.sev) : "Nenhum"}</span><span class="n">${lista.length ? lista.map(a => `${esc(a.evento)} (${esc(periodo(a))})`).join("; ") : "Sem aviso meteorológico em vigor para o estado."}</span></div>` +
+    `<div class="sig"><span class="k">Focos de fogo em 7 dias</span><span class="v">${nf(f7)}</span><span class="n">${f7 ? `${pos}º entre os estados · ${nf(100 * f7 / A.focos.soma7, 1)}% do total do país` : "Nenhum foco pelo satélite de referência."}</span></div>` +
+    `<div class="sig"><span class="k">Tendência de chuva, ${esc(C.previsao_sazonal.periodo)}</span><span class="v"></span><span class="n">${esc(pr.chuva_txt)} na região ${reg}. Temperatura: ${esc(pr.temp_txt.toLowerCase())}.</span></div>` +
+    (k ? `<div class="sig"><span class="k">${esc(k.cidade)}, agora</span><span class="v">${nf(k.temp, 1)} °C</span><span class="n">Umidade ${nf(k.umid)}% · chuva prevista em 7 dias: ${nf(k.chuva_7d_previstos)} mm · últimos 7 dias: ${nf(k.chuva_7d_passados)} mm · máxima prevista: ${nf(k.tmax_7d_previstos, 1)} °C</span></div>` : "") +
+    (e ? `<div class="sig"><span class="k">Estresse hídrico estrutural</span><span class="v">${nf(e.pct_alto)}%</span><span class="n">dos ${nf(e.municipios)} municípios em risco alto ou muito alto (AdaptaBrasil, 2020)</span></div>` : "") +
+    (rg ? `<div class="note"><b>${esc(rg.ameaca)}.</b> ${esc(rg.resumo)}</div>` : "");
+  $("#voltaBR").addEventListener("click", ev => { ev.preventDefault(); MAP.uf = null; document.querySelectorAll(".uf.sel").forEach(p => p.classList.remove("sel")); painelUF(); });
+}
+function camadas(){ const h = $("#camadas"); h.innerHTML = CAMADAS.map(c => `<button type="button" data-c="${c.id}" aria-pressed="${c.id === MAP.camada}">${c.nome}</button>`).join(""); h.addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; MAP.camada = b.dataset.c; h.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x === b)); mapa(); keplerCamada(); }); }
+
+/* ---------- Mapa interativo: kepler.gl (carregado sob demanda do CDN) ---------- */
+const KEP = {estado: "ocioso", store: null, visivel: false, versao: "3.3.0-alpha.30"};
+window.__kep = KEP;
+const kStatus = t => { $("#kStatus").textContent = t; };
+function carregaScript(src){ return new Promise((ok, erro) => { const sc = document.createElement("script"); sc.src = src; sc.crossOrigin = "anonymous"; sc.onload = ok; sc.onerror = () => erro(new Error("falha ao carregar " + src)); document.head.appendChild(sc); }); }
+async function carregarKepler(){
+  if (KEP.estado !== "ocioso") return; KEP.estado = "carregando"; $("#kBtn").hidden = true; kStatus("Carregando o mapa interativo (kepler.gl)…");
+  try {
+    document.head.appendChild(el("link", {rel: "stylesheet", href: "https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css"}));
+    // React 19 não tem build UMD: os módulos vêm do esm.sh por es-module-shims e viram globais para o UMD do kepler.gl
+    window.esmsInitOptions = {shimMode: true};
+    await carregaScript("https://unpkg.com/es-module-shims@2.8.1/dist/es-module-shims.js");
+    importShim.addImportMap({imports: {
+      "react": "https://esm.sh/react@19.1.0", "react/jsx-runtime": "https://esm.sh/react@19.1.0/jsx-runtime",
+      "react-dom": "https://esm.sh/react-dom@19.1.0?external=react", "react-dom/client": "https://esm.sh/react-dom@19.1.0/client?external=react",
+      "redux": "https://esm.sh/redux@5.0.1", "react-redux": "https://esm.sh/react-redux@9.3.0?external=react,react-dom,redux",
+      "styled-components": "https://esm.sh/styled-components@6.1.19?external=react,react-dom"}});
+    const [R, RD, RDC, RX, RR, SC] = await Promise.all(["react", "react-dom", "react-dom/client", "redux", "react-redux", "styled-components"].map(m => importShim(m)));
+    window.React = R.default || R; window.ReactDOM = Object.assign({}, RD.default || RD, RDC); window.Redux = RX.default || RX; window.ReactRedux = RR.default || RR; window.styled = Object.assign(SC.default, SC);
+    await carregaScript(`https://unpkg.com/kepler.gl@${KEP.versao}/umd/keplergl.min.js`);
+    montarKepler();
+  } catch(e) { KEP.estado = "falhou"; console.warn("kepler.gl:", e); kStatus("Não foi possível carregar o mapa interativo. O mapa simples continua disponível."); }
+}
+function keplerDados(){
+  const reg = C.previsao_sazonal.regioes, K = window.KeplerGl;
+  const ufs = {type: "FeatureCollection", features: MALHA.features.map(f => { const uf = f.properties.uf, av = vivo.avisos.por_uf[uf], r = reg[UF_REG[uf]];
+    return {type: "Feature", geometry: f.geometry, properties: {uf, estado: UF_NOME[uf], regiao: UF_REG[uf], focos_7d: A.focos.por_uf_7d[uf] || 0, avisos_inmet: av ? av.n : 0, severidade: av ? SEV_TXT[av.sev] : "Sem aviso", tendencia_chuva: r.chuva, tendencia_txt: r.chuva_txt, estresse_hidrico_pct: EST[uf] ? EST[uf].pct_alto : 0}}; })};
+  const avs = {type: "FeatureCollection", features: vivo.avisos.lista.filter(a => a.poligono).map(a => ({type: "Feature", geometry: a.poligono, properties: {evento: a.evento, severidade: a.severidade, nivel: SEV[a.severidade] || 0, periodo: periodo(a), municipios: a.n_municipios, estados: a.ufs.join(", ")}}))};
+  const pts = (vivo.focosHoje && vivo.focosHoje.pontos.length ? vivo.focosHoje.pontos : A.focos.pontos).map(p => ({lat: p[0], lon: p[1], frp: p[2] || 0, municipio: p[3] || "", uf: p[4] || ""}));
+  const caps = vivo.capitais.map(c => ({cidade: c.cidade, uf: c.uf, lat: c.lat, lon: c.lon, temperatura_c: c.temp, chuva_prevista_7d_mm: c.chuva_7d_previstos, chuva_ultimos_7d_mm: c.chuva_7d_passados, maxima_prevista_c: c.tmax_7d_previstos}));
+  const ds = [{info: {id: "ufs", label: "Estados"}, data: K.processGeojson(ufs)}, {info: {id: "capitais", label: "Capitais"}, data: K.processRowObject(caps)}];
+  [1, 2, 3].forEach(n => { const fs = avs.features.filter(f => f.properties.nivel === n); if (fs.length) ds.push({info: {id: "avisos" + n, label: "Aviso: " + SEV_TXT[n].toLowerCase()}, data: K.processGeojson({type: "FeatureCollection", features: fs})}); });
+  if (pts.length) ds.push({info: {id: "focos", label: "Focos de fogo"}, data: K.processRowObject(pts)});
+  return ds;
+}
+function montarKepler(){
+  const K = window.KeplerGl, host = $("#kepler"), escuro = document.documentElement.dataset.theme ? document.documentElement.dataset.theme === "dark" : matchMedia("(prefers-color-scheme:dark)").matches;
+  const reducers = Redux.combineReducers({keplerGl: K.keplerGlReducer.initialState({uiState: {readOnly: true, currentModal: null, locale: "pt"}, mapStyle: {styleType: escuro ? "dark-matter" : "positron"}})}); window.__kepEstilo = escuro ? "dark-matter" : "positron";
+  const store = KEP.store = Redux.createStore(reducers, {}, Redux.compose(Redux.applyMiddleware(...K.enhanceReduxMiddleware([]))));
+  host.hidden = false; $("#mapa").hidden = true; KEP.visivel = true;
+  function App(){ const st = React.useState({w: host.clientWidth, h: host.clientHeight}), d = st[0], setD = st[1];
+    React.useEffect(() => { const ro = new ResizeObserver(() => setD({w: host.clientWidth, h: host.clientHeight})); ro.observe(host); return () => ro.disconnect(); }, []);
+    return React.createElement(K.KeplerGl, {id: "map", mapboxApiAccessToken: "", width: d.w, height: d.h, theme: escuro ? undefined : "light", appName: "Monitor El Niño Brasil"}); }
+  ReactDOM.createRoot(host).render(React.createElement(ReactRedux.Provider, {store}, React.createElement(App)));
+  setTimeout(() => { const ds = keplerDados(); store.dispatch(K.addDataToMap({datasets: ds, options: {centerMap: false, readOnly: true}, config: keplerConfig(ds)})); KEP.estado = "pronto"; kStatus("Mapa interativo kepler.gl: arraste, aproxime e clique nos elementos."); const b = $("#kBtn"); b.hidden = false; b.textContent = "Ver mapa simples"; }, 500);
+  let ultimo = null; store.subscribe(() => { try { const c = store.getState().keplerGl.map.visState.clicked, uf = c && c.object && c.object.properties && c.object.properties.uf; if (uf && uf !== ultimo) { ultimo = uf; selUF(uf); } if (!c) ultimo = null; } catch(e){} });
+}
+const K_VIS = {avisos: ["uf-base", "avisos1", "avisos2", "avisos3"], fogo: ["uf-fogo", "focos"], chuva: ["uf-chuva"], tempo: ["uf-base", "capitais"], hidrico: ["uf-hidrico"]};
+function keplerConfig(ds){
+  const tem = id => ds.some(d => d.info.id === id), tipo = (id, campo) => { const d = ds.find(x => x.info.id === id), f = d && d.data.fields.find(x => x.name === campo); return f ? f.type : "real"; };
+  const vis = id => K_VIS[MAP.camada].includes(id), faixa = (nome, tipoF, cores) => ({name: nome, type: tipoF, category: "Custom", colors: cores});
+  const AZUIS = ["#cde2fb", "#9ec5f4", "#6da7ec", "#3987e5", "#1c5cab", "#0d366b"], FOGO = ["#fbe2d6", "#f6bfa5", "#ef9670", "#e36f42", "#c24e22", "#9a3410"], DIV = ["#d03b3b", "#e69a96", "#cfd6d9", "#94bbe8", "#2a78d6"];
+  const canais = (campo, t, escala) => ({colorField: campo ? {name: campo, type: t} : null, colorScale: escala || "quantile", strokeColorField: null, strokeColorScale: "quantile", sizeField: null, sizeScale: "linear", heightField: null, heightScale: "linear", radiusField: null, radiusScale: "linear"});
+  const poligono = (id, dataId, rotulo, cor, o) => ({id, type: "geojson", config: {dataId, columnMode: "geojson", label: rotulo, color: cor, columns: {geojson: "_geojson"}, isVisible: vis(id), visConfig: Object.assign({opacity: .85, strokeOpacity: .9, thickness: .6, strokeColor: [255, 255, 255], colorRange: faixa("azuis", "sequential", AZUIS), strokeColorRange: faixa("azuis", "sequential", AZUIS), radius: 10, sizeRange: [0, 10], radiusRange: [0, 50], heightRange: [0, 500], elevationScale: 1, stroked: true, filled: true, enable3d: false, wireframe: false}, o.vc || {}), hidden: false, textLabel: []}, visualChannels: canais(o.campo, o.campo ? tipo(dataId, o.campo) : null, o.escala)});
+  const ponto = (id, dataId, rotulo, cor, o) => ({id, type: "point", config: {dataId, label: rotulo, color: cor, columns: {lat: "lat", lng: "lon"}, isVisible: vis(id), visConfig: Object.assign({radius: 10, fixedRadius: false, opacity: .8, outline: false, thickness: 2, strokeColor: [255, 255, 255], colorRange: faixa("azuis", "sequential", AZUIS), strokeColorRange: faixa("azuis", "sequential", AZUIS), radiusRange: [0, 50], filled: true}, o.vc || {}), hidden: false, textLabel: []}, visualChannels: {colorField: o.campo ? {name: o.campo, type: tipo(dataId, o.campo)} : null, colorScale: o.escala || "quantile", strokeColorField: null, strokeColorScale: "quantile", sizeField: o.tamanho ? {name: o.tamanho, type: tipo(dataId, o.tamanho)} : null, sizeScale: "sqrt"}});
+  const layers = [];
+  if (tem("focos")) layers.push(ponto("focos", "focos", "Focos de fogo", [208, 59, 59], {vc: {radius: 7, opacity: .75}}));
+  layers.push(ponto("capitais", "capitais", "Chuva prevista em 7 dias (capitais)", [42, 120, 214], {campo: "chuva_prevista_7d_mm", escala: "quantize", tamanho: "chuva_prevista_7d_mm", vc: {radius: 30, opacity: .95, outline: true, thickness: 1, strokeColor: [46, 48, 48], radiusRange: [8, 40]}}));
+  [[3, [208, 59, 59]], [2, [236, 131, 90]], [1, [250, 178, 25]]].forEach(x => { if (tem("avisos" + x[0])) layers.push(poligono("avisos" + x[0], "avisos" + x[0], "Aviso: " + SEV_TXT[x[0]].toLowerCase(), x[1], {vc: {opacity: .42, strokeColor: x[1], thickness: 1.2}})); });
+  layers.push(poligono("uf-fogo", "ufs", "Focos em 7 dias por estado", [235, 104, 52], {campo: "focos_7d", escala: "quantile", vc: {colorRange: faixa("fogo", "sequential", FOGO)}}));
+  layers.push(poligono("uf-chuva", "ufs", "Tendência de chuva (nov–jan)", [42, 120, 214], {campo: "tendencia_chuva", escala: "quantize", vc: {colorRange: faixa("chuva", "diverging", DIV)}}));
+  layers.push(poligono("uf-hidrico", "ufs", "Municípios em risco alto de estresse hídrico (%)", [42, 120, 214], {campo: "estresse_hidrico_pct", escala: "quantize"}));
+  layers.push(poligono("uf-base", "ufs", "Estados", [222, 230, 233], {vc: {opacity: .55, strokeColor: [150, 160, 164]}}));
+  const campos = {ufs: ["estado", "regiao", "severidade", "avisos_inmet", "focos_7d", "tendencia_txt", "estresse_hidrico_pct"], capitais: ["cidade", "temperatura_c", "chuva_prevista_7d_mm", "chuva_ultimos_7d_mm", "maxima_prevista_c"], focos: ["municipio", "uf", "frp"]};
+  [1, 2, 3].forEach(n => campos["avisos" + n] = ["evento", "severidade", "periodo", "municipios", "estados"]);
+  const fieldsToShow = {}; ds.forEach(d => fieldsToShow[d.info.id] = (campos[d.info.id] || []).map(name => ({name, format: null})));
+  return {version: "v1", config: {visState: {filters: [], layers, interactionConfig: {tooltip: {fieldsToShow, compareMode: false, compareType: "absolute", enabled: true}, brush: {size: .5, enabled: false}, geocoder: {enabled: false}, coordinate: {enabled: false}}, layerBlending: "normal", splitMaps: []},
+    mapState: {bearing: 0, dragRotate: false, latitude: -14.6, longitude: -53.2, pitch: 0, zoom: 3.35, isSplit: false},
+    mapStyle: {styleType: window.__kepEstilo || "positron"}}};
+}
+function keplerCamada(){ if (KEP.estado !== "pronto") return; const K = window.KeplerGl, ls = KEP.store.getState().keplerGl.map.visState.layers, on = K_VIS[MAP.camada]; ls.forEach(l => { const v = on.includes(l.id); if (l.config.isVisible !== v) KEP.store.dispatch(K.layerConfigChange(l, {isVisible: v})); }); }
+function alternarMapa(){ if (KEP.estado === "ocioso" || KEP.estado === "falhou") { KEP.estado = "ocioso"; return carregarKepler(); } if (KEP.estado !== "pronto") return; KEP.visivel = !KEP.visivel; $("#kepler").hidden = !KEP.visivel; $("#mapa").hidden = KEP.visivel; $("#kBtn").textContent = KEP.visivel ? "Ver mapa simples" : "Ver mapa interativo (kepler.gl)"; }
+function iniciarKepler(){ const b = $("#kBtn"); b.addEventListener("click", alternarMapa);
+  const leve = (navigator.connection && navigator.connection.saveData) || innerWidth < 760;
+  if (leve) { b.hidden = false; b.textContent = "Abrir mapa interativo (kepler.gl)"; kStatus("O mapa interativo baixa cerca de 4 MB."); return; }
+  const io = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)) { io.disconnect(); carregarKepler(); } }, {rootMargin: "300px"}); io.observe($("#mapa-sec")); }
+
+/* ---------- Regiões ---------- */
+function regioes(){
+  const NIV = ["", "Atenção", "Alerta", "Alerta alto"];
+  $("#regCards").innerHTML = C.regioes.map(r => { const ufs = Object.keys(UF_REG).filter(u => UF_REG[u] === r.nome); const nav = ufs.filter(u => vivo.avisos.por_uf[u]).length; const fg = ufs.reduce((s, u) => s + (A.focos.por_uf_7d[u] || 0), 0);
+    return `<article class="card reg-card"><h3>${esc(r.nome)}</h3><div class="nivel n${r.nivel}" title="Síntese editorial dos boletins oficiais"><i></i><i></i><i></i><span>${NIV[r.nivel]}</span></div><div class="am">${esc(r.ameaca)}</div><p>${esc(r.resumo)}</p><ul>${r.sinais.map(s => `<li>${esc(s)}</li>`).join("")}</ul><div class="lv"><span>Estados com aviso do INMET: <b>${nav} de ${ufs.length}</b></span><span>Focos em 7 dias: <b>${nf(fg)}</b></span></div></article>`; }).join("");
+  $("#regFonte").innerHTML = `Síntese editorial de ${dataLonga(C.atualizado_em)}, a partir do <a href="${esc(C.previsao_sazonal.url)}" target="_blank" rel="noopener">Boletim nº 05 do Painel El Niño</a>, do MAPA, da Conab e do Ministério da Saúde. As duas últimas linhas de cada cartão vêm dos dados do dia.`;
+}
+
+/* ---------- Avisos ---------- */
+function avisos(){
+  const L = vivo.avisos.lista;
+  $("#stAvisos").innerHTML = vivo.okAvisos ? `<i class="dot on"></i>ao vivo ${vivo.tAvisos}` : `<i class="dot"></i>retrato de ${dataCurta(A.gerado_em)} ${hora(A.gerado_em)}`;
+  $("#listaAvisos").innerHTML = L.length ? L.map(a => { const n = SEV[a.severidade] || 0; return `<article class="av" id="av${a.id}"><i class="bar" style="background:${SEV_COR[n]}"></i><h4>${esc(a.evento)} ${sevTag(n)}</h4><div class="meta">${esc(periodo(a))} · ${nf(a.n_municipios)} municípios · ${a.ufs.join(", ")}</div><div class="txt">${esc((a.riscos || []).join(" "))} <a href="${esc(a.link)}" target="_blank" rel="noopener">Ver no INMET</a></div></article>`; }).join("") : `<div class="note">Nenhum aviso meteorológico em vigor neste momento.</div>`;
+}
+
+/* ---------- Fogo ---------- */
+function fogo(){
+  const S = A.focos.serie.slice(), hoje = vivo.focosHoje; const host = $("#chFocos"); host.innerHTML = "";
+  if (hoje && S.length && S[S.length - 1].d === hoje.d) S[S.length - 1] = {d: hoje.d, ref: hoje.ref, parcial: true}; else if (S.length && S[S.length - 1].d > A.focos.dia.d) S[S.length - 1].parcial = true;
+  const W = 560, H = 260, m = {t: 14, r: 10, b: 26, l: 40}, s = svg("svg", {viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": "Focos por dia"}, host);
+  const max = Math.max(...S.map(x => x.ref), 1), tk = ticks(0, max * 1.05, 4), y1 = Math.max(max * 1.05, tk[tk.length - 1]), bw = (W - m.l - m.r) / S.length, Y = v => m.t + (H - m.t - m.b) * (1 - v / y1);
+  tk.forEach(v => { svg("line", {x1: m.l, x2: W - m.r, y1: Y(v), y2: Y(v), stroke: v ? "var(--grid)" : "var(--axis)", "stroke-width": 1}, s); svg("text", {x: m.l - 6, y: Y(v) + 3.5, "text-anchor": "end"}, s).textContent = nf(v); });
+  S.forEach((x, i) => { const w = Math.min(24, bw - 2), cx = m.l + bw * i + bw / 2, h = Math.max(0, Y(0) - Y(x.ref)), r = Math.min(4, w / 2, h);
+    const d = `M${cx - w / 2} ${Y(0)}V${Y(x.ref) + r}q0 ${-r} ${r} ${-r}H${cx + w / 2 - r}q${r} 0 ${r} ${r}V${Y(0)}Z`;
+    svg("path", {d, fill: "var(--fire)", opacity: x.parcial ? .4 : 1}, s);
+    const hit = svg("rect", {x: m.l + bw * i, y: m.t, width: bw, height: H - m.t - m.b, fill: "transparent"}, s);
+    bindTip(hit, () => `<div class="m">${dataLonga(x.d)}${x.parcial ? " · parcial" : ""}</div><div class="r"><span>Focos</span><b>${nf(x.ref)}</b></div>`);
+    if (i % 7 === 0 || i === S.length - 1) svg("text", {x: cx, y: H - 8, "text-anchor": i === S.length - 1 ? "end" : "middle"}, s).textContent = dataCurta(x.d); });
+  const mx = S.filter(x => !x.parcial).reduce((a, b) => b.ref > a.ref ? b : a, S[0]), im = S.indexOf(mx);
+  svg("text", {x: m.l + bw * im + bw / 2, y: Y(mx.ref) - 6, "text-anchor": "middle", class: "lblb"}, s).textContent = nf(mx.ref);
+  const v = A.focos.soma7_anterior ? (A.focos.soma7 / A.focos.soma7_anterior - 1) * 100 : null;
+  $("#subFocos").textContent = `${nf(A.focos.soma7)} focos nos últimos sete dias completos` + (v == null ? "" : `, ${v > 0 ? "alta" : "queda"} de ${nf(Math.abs(v))}% sobre os sete anteriores`) + ". A barra mais clara é o dia de hoje, ainda parcial.";
+  tabela($("#tbFocos"), ["Dia", "Focos"], S.slice().reverse().map(x => [dataLonga(x.d) + (x.parcial ? " (parcial)" : ""), nf(x.ref)]));
+  $("#stFocos").innerHTML = hoje ? `<i class="dot on"></i>hoje, até ${vivo.tFocos}: ${nf(hoje.ref)} focos` : `<i class="dot"></i>último dia completo: ${dataCurta(A.focos.dia.d)}`;
+  barrasFogo();
+}
+let focoGrupo = "uf";
+function barrasFogo(){
+  const src = focoGrupo === "uf" ? A.focos.por_uf_7d : A.focos.por_bioma_7d, rows = Object.entries(src).filter(x => x[0]).sort((a, b) => b[1] - a[1]).slice(0, 10), max = rows.length ? rows[0][1] : 1;
+  $("#hbFocos").innerHTML = rows.map(r => `<span class="nm">${esc(focoGrupo === "uf" ? UF_NOME[r[0]] || r[0] : r[0])}</span><span><i class="tr" style="display:block;width:${(100 * r[1] / max).toFixed(1)}%"></i></span><span class="vl">${nf(r[1])}</span>`).join("");
+}
+function segFogo(){ const h = $("#segFocos"); h.innerHTML = `<button type="button" data-g="uf" aria-pressed="true">Por estado</button><button type="button" data-g="bioma" aria-pressed="false">Por bioma</button>`; h.addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; focoGrupo = b.dataset.g; h.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x === b)); barrasFogo(); }); }
+
+/* ---------- Reservatórios ---------- */
+function reservatorios(){
+  const R = A.reservatorios; $("#stRes").innerHTML = `<i class="dot"></i>dados de ${dataLonga(R.data)}`;
+  $("#resCards").innerHTML = R.subsistemas.map((s, i) => `<div><h3>${esc(s.nome === "Sudeste" ? "Sudeste/Centro-Oeste" : s.nome)}</h3><div class="val">${nf(s.pct, 1)}<small>%</small></div><div class="meter" role="img" aria-label="${nf(s.pct, 1)}% da capacidade"><i style="width:${s.pct}%"></i></div><div class="chart" id="spk${i}" style="margin-top:6px"></div><div class="cmp">${s.pct_30d != null ? `<span>${sinal(s.pct - s.pct_30d, 1)} p.p. em 30 dias</span>` : ""}${s.pct_1ano != null ? `<span>${sinal(s.pct - s.pct_1ano, 1)} p.p. sobre um ano atrás (${nf(s.pct_1ano, 1)}%)</span>` : ""}</div></div>`).join("");
+  R.subsistemas.forEach((sub, i) => { const host = $("#spk" + i), W = 260, H = 70, P = sub.serie, s = svg("svg", {viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": "Evolução em 12 meses"}, host), X = k => 2 + (W - 12) * k / (P.length - 1), Y = v => 6 + (H - 12) * (1 - v / 100);
+    [0, 50, 100].forEach(v => svg("line", {x1: 2, x2: W - 10, y1: Y(v), y2: Y(v), stroke: "var(--grid)", "stroke-width": 1}, s));
+    svg("path", {d: "M" + P.map((p, k) => X(k).toFixed(1) + " " + Y(p.pct).toFixed(1)).join("L") + `L${X(P.length - 1)} ${Y(0)}L${X(0)} ${Y(0)}Z`, fill: "var(--water)", opacity: .1}, s);
+    svg("path", {d: "M" + P.map((p, k) => X(k).toFixed(1) + " " + Y(p.pct).toFixed(1)).join("L"), fill: "none", stroke: "var(--water)", "stroke-width": 2, "stroke-linejoin": "round"}, s);
+    svg("circle", {cx: X(P.length - 1), cy: Y(P[P.length - 1].pct), r: 4, fill: "var(--water)", stroke: "var(--surface)", "stroke-width": 2}, s);
+    const mira = svg("line", {y1: 4, y2: H - 4, stroke: "var(--ink2)", "stroke-width": 1, opacity: 0}, s), hit = svg("rect", {x: 0, y: 0, width: W, height: H, fill: "transparent"}, s);
+    hit.addEventListener("pointermove", e => { const r = s.getBoundingClientRect(), k = Math.max(0, Math.min(P.length - 1, Math.round(((e.clientX - r.left) / r.width * W - 2) / (W - 12) * (P.length - 1)))); mira.setAttribute("x1", X(k)); mira.setAttribute("x2", X(k)); mira.setAttribute("opacity", .5); showTip(`<div class="m">${dataLonga(P[k].d)}</div><div class="r"><span>${esc(sub.nome)}</span><b>${nf(P[k].pct, 1)}%</b></div>`, e.clientX, e.clientY); });
+    hit.addEventListener("pointerleave", () => { hideTip(); mira.setAttribute("opacity", 0); }); });
+}
+
+/* ---------- Setores, boletins, fontes ---------- */
+function setores(){
+  const T = $("#tabsSetor"), I = $("#itensSetor"); let at = 0;
+  const draw = () => { T.innerHTML = C.setores.map((s, i) => `<button type="button" role="tab" aria-selected="${i === at}" data-i="${i}">${esc(s.setor)}</button>`).join(""); I.innerHTML = C.setores[at].itens.map(x => `<div class="item">${esc(x.t)}<small>${esc(x.f)}</small></div>`).join(""); };
+  T.addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; at = +b.dataset.i; draw(); }); draw();
+  $("#indBoletim").innerHTML = C.indicadores_boletim.map(x => `<div class="card kpi"><div class="lab"><span>${esc(x.rotulo)}</span></div><div class="val">${esc(x.valor)}</div><div class="ctx">${esc(x.contexto)}<br><span style="color:var(--muted);font-size:12px">${esc(x.fonte)} · ${dataCurta(x.data)}/${x.data.slice(0, 4)}</span></div></div>`).join("");
+}
+function boletins(){
+  $("#bolLista").innerHTML = (A.boletins || []).slice(0, 6).map(b => `<a href="${esc(b.url)}" target="_blank" rel="noopener"><time datetime="${esc(b.data)}">${b.data ? dataCurta(b.data) + "/" + b.data.slice(0, 4) : ""}</time><span><b>${esc(b.titulo)}</b><span>${esc(b.resumo)}</span></span></a>`).join("");
+  const o = C.omm; $("#cardOmm").innerHTML = `<h3><a href="${esc(o.url)}" target="_blank" rel="noopener">${esc(o.titulo)}</a></h3><p class="sub">Organização Meteorológica Mundial · ${dataLonga(o.data)}</p><ul class="list">${o.pontos.map(p => `<li>${esc(p)}</li>`).join("")}</ul>`;
+  $("#orientacoes").innerHTML = C.orientacoes.map(x => `<li><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.t)}</a></li>`).join("");
+}
+function fontes(){
+  $("#subFontes").textContent = (DADOS_REMOTOS ? "Coleta automática de hora em hora; a leitura do dia é escrita às 11h (horário de Brasília)." : "Coleta automática diária às 11h (horário de Brasília).") + " Avisos, tempo nas capitais e focos de hoje também são consultados ao vivo pelo seu navegador.";
+  $("#listaFontes").innerHTML = Object.values(A.fontes).map(f => `<div class="fonte"><i class="dot ${f.ok ? "on" : "off"}" style="animation:none" title="${f.ok ? "Coleta concluída" : "Falha na última coleta; exibindo o dado anterior"}"></i><a href="${esc(f.url)}" target="_blank" rel="noopener">${esc(f.nome)}</a><time>${f.coletado_em ? dataCurta(f.coletado_em) + " " + hora(f.coletado_em) : "sem coleta"}${f.ok ? "" : " · falhou"}</time></div>`).join("");
+  $("#refs").innerHTML = C.referencias.map(r => `<li><a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.nome)}</a></li>`).join("");
+  $("#rodape").textContent = `Dados coletados em ${dataLonga(A.gerado_em)}, às ${hora(A.gerado_em)} (horário de Brasília). Análise do dia: ${dataLonga(AN.data)}.`;
+}
+
+/* ---------- Consultas ao vivo ---------- */
+const agoraHM = () => new Date().toLocaleTimeString("pt-BR", {hour: "2-digit", minute: "2-digit"});
+function statusVivo(){ const n = [vivo.okAvisos, vivo.okCapitais, vivo.focosHoje ? true : null].filter(x => x === true).length, falhou = [vivo.okAvisos, vivo.okCapitais].some(x => x === false); const d = $("#liveStatus .dot"), t = $("#liveStatus .txt"); d.className = "dot " + (n ? "on" : falhou ? "off" : ""); t.textContent = n ? `ao vivo · ${agoraHM()}` : falhou ? `retrato de ${dataCurta(A.gerado_em)} ${hora(A.gerado_em)}` : "carregando"; }
+async function getJSON(url, ms){ const c = new AbortController(), t = setTimeout(() => c.abort(), ms || 20000); try { const r = await fetch(url, {signal: c.signal, cache: "no-store"}); if (!r.ok) throw new Error(r.status); return await r.json(); } finally { clearTimeout(t); } }
+function normAvisos(b){ const lista = [], por_uf = {};
+  ["hoje", "futuro"].forEach(q => (b[q] || []).forEach(a => { const geos = (a.geocodes || "").split(",").map(s => s.trim()).filter(Boolean), ufs = [...new Set(geos.map(g => UF_COD[g.slice(0, 2)]).filter(Boolean))].sort(); let pol = null; try { pol = JSON.parse(a.poligono); } catch(e){}
+    lista.push({id: a.id, quando: q, evento: a.descricao || "", severidade: a.severidade || "", inicio: a.inicio || "", fim: a.fim || "", riscos: a.riscos || [], ufs, n_municipios: geos.length, poligono: pol, link: "https://avisos.inmet.gov.br/" + a.id});
+    ufs.forEach(u => { const o = por_uf[u] || (por_uf[u] = {n: 0, sev: 0}); o.n++; o.sev = Math.max(o.sev, SEV[a.severidade] || 0); }); }));
+  lista.sort((x, y) => (SEV[y.severidade] || 0) - (SEV[x.severidade] || 0) || x.inicio.localeCompare(y.inicio)); return {total: lista.length, por_uf, lista}; }
+async function vivoAvisos(){ try { const b = await getJSON("https://apiprevmet3.inmet.gov.br/avisos/ativos"); if (!b || !("hoje" in b)) throw new Error("formato"); vivo.avisos = normAvisos(b); vivo.okAvisos = true; vivo.tAvisos = agoraHM(); } catch(e){ vivo.okAvisos = false; } kpis(); avisos(); regioes(); if (MAP.camada === "avisos") mapa(); else legendaMapa(); painelUF(); statusVivo(); }
+async function vivoCapitais(){ const base = A.capitais; try { const out = [];
+    for (let i = 0; i < base.length; i += 9) { const lote = base.slice(i, i + 9), url = `https://api.open-meteo.com/v1/forecast?latitude=${lote.map(c => c.lat).join(",")}&longitude=${lote.map(c => c.lon).join(",")}&current=temperature_2m,relative_humidity_2m&daily=precipitation_sum,temperature_2m_max&timezone=America%2FSao_Paulo&past_days=7&forecast_days=7`;
+      let d = null; for (const mdl of ["", "&models=ecmwf_ifs025", "&models=gfs_seamless"]) { try { d = await getJSON(url + mdl); if (Array.isArray(d) && d.length === lote.length) break; d = null; } catch(e){ d = null; } } if (!d) throw new Error("open-meteo");
+      d.forEach((x, k) => { const ch = x.daily.precipitation_sum.map(v => v || 0), tm = x.daily.temperature_2m_max.slice(7).filter(v => v != null), sum = a => Math.round(a.reduce((s, v) => s + v, 0) * 10) / 10; out.push(Object.assign({}, lote[k], {temp: x.current.temperature_2m, umid: x.current.relative_humidity_2m, chuva_7d_passados: sum(ch.slice(0, 7)), chuva_7d_previstos: sum(ch.slice(7)), tmax_7d_previstos: tm.length ? Math.max(...tm) : null})); }); }
+    vivo.capitais = out; vivo.okCapitais = true; vivo.tCapitais = agoraHM(); } catch(e){ vivo.okCapitais = false; } if (MAP.camada === "tempo") mapa(); else legendaMapa(); painelUF(); statusVivo(); }
+async function vivoFocos(){ try { const now = new Date(Date.now() - 3 * 3600e3), ymd = now.toISOString().slice(0, 10), c = new AbortController(), t = setTimeout(() => c.abort(), 45000);
+    const r = await fetch(`https://dataserver-coids.inpe.br/queimadas/queimadas/focos/csv/diario/Brasil/focos_diario_br_${ymd.replace(/-/g, "")}.csv`, {signal: c.signal, cache: "no-store"}); clearTimeout(t); if (!r.ok) throw new Error(r.status);
+    const linhas = (await r.text()).split("\n"), cab = linhas[0].split(","), ix = n => cab.indexOf(n), iS = ix("satelite"), iLa = ix("lat"), iLo = ix("lon"), iF = ix("frp"); const pontos = [];
+    for (let i = 1; i < linhas.length; i++) { const p = linhas[i].split(","); if (p[iS] !== "AQUA_M-T") continue; const la = +p[iLa], lo = +p[iLo]; if (isFinite(la) && isFinite(lo)) pontos.push([la, lo, +p[iF] || 0]); }
+    vivo.focosHoje = {d: ymd, ref: pontos.length, pontos}; vivo.tFocos = agoraHM(); fogo(); if (MAP.camada === "fogo") mapa(); statusVivo(); } catch(e){} }
+
+function avisaNova(d){ if (d && d.atual.gerado_em > A.gerado_em) { const b = $("#btnNovo"); b.hidden = false; b.title = "Dados de " + dataCurta(d.atual.gerado_em) + " " + hora(d.atual.gerado_em); } }
+async function novaColeta(){ try { avisaNova(await buscaDados()); } catch(e){} }
+$("#btnNovo").addEventListener("click", () => location.reload());
+
+/* ---------- Início ---------- */
+destaque(); leitura(); kpis(); oceano(); camadas(); mapa(); painelUF(); regioes(); avisos(); segFogo(); fogo(); reservatorios(); setores(); boletins(); fontes(); statusVivo();
+vivoAvisos(); vivoCapitais(); iniciarKepler();
+const poupar = navigator.connection && navigator.connection.saveData;
+if (!poupar) setTimeout(vivoFocos, 2500);
+if (buscaInicial) buscaInicial.then(avisaNova);
+if (location.protocol.startsWith("http")) setInterval(novaColeta, 10 * 60e3);
+setInterval(vivoAvisos, 10 * 60e3); setInterval(vivoCapitais, 15 * 60e3); if (!poupar) setInterval(vivoFocos, 30 * 60e3);
+})();
+</script>
+</body>
+</html>

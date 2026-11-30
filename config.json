@@ -1,0 +1,4 @@
+{
+  "_nota": "dados_url: endereço público do dados.json atualizado de hora em hora (GitHub Pages). Vazio = usa o dados.json publicado junto com o site.",
+  "dados_url": "https://fernandoperez-arch.github.io/monitor-el-nino-brasil/dados.json"
+}

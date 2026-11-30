@@ -1,0 +1,24 @@
+# Publica a pasta site/ como está (o HTML já vem montado; não há etapa de build).
+[build]
+  publish = "site"
+  # Só republica quando o painel em si muda (modelo, marca, configuração).
+  # Coletas e análises diárias não gastam publicação: o painel busca os dados sozinho.
+  # Saída 0 = pular a publicação. Na primeira vez (referências iguais) publica sempre.
+  ignore = "[ \"$CACHED_COMMIT_REF\" != \"$COMMIT_REF\" ] && git diff --quiet \"$CACHED_COMMIT_REF\" \"$COMMIT_REF\" -- src netlify.toml config.json scripts/montar.py"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    X-Frame-Options = "SAMEORIGIN"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+
+[[headers]]
+  for = "/index.html"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"
+
+[[headers]]
+  for = "/dados.json"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"

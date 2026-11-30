@@ -1,0 +1,7 @@
+.DS_Store
+__pycache__/
+*.pyc
+.netlify/
+# PDFs de referência são de terceiros e pesados: ficam só na máquina local
+Referencias/*.pdf
+_pub/

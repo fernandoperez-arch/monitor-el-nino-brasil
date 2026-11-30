@@ -1,0 +1,295 @@
+{
+ "fonte": "AdaptaBrasil MCTI — Risco de estresse hídrico (indicador 2), ano-base 2020",
+ "url": "https://sistema.adaptabrasil.mcti.gov.br/",
+ "uf": {
+  "PR": {
+   "municipios": 399,
+   "faixas": {
+    "Médio": 183,
+    "Baixo": 188,
+    "Muito baixo": 10,
+    "Alto": 18
+   },
+   "pct_alto": 4.5,
+   "media": 0.404
+  },
+  "SP": {
+   "municipios": 645,
+   "faixas": {
+    "Médio": 355,
+    "Baixo": 130,
+    "Alto": 148,
+    "Muito baixo": 12
+   },
+   "pct_alto": 22.9,
+   "media": 0.49
+  },
+  "AC": {
+   "municipios": 22,
+   "faixas": {
+    "Baixo": 9,
+    "Médio": 6,
+    "Alto": 5,
+    "Muito baixo": 2
+   },
+   "pct_alto": 22.7,
+   "media": 0.42
+  },
+  "AL": {
+   "municipios": 102,
+   "faixas": {
+    "Alto": 95,
+    "Muito alto": 1,
+    "Médio": 6
+   },
+   "pct_alto": 94.1,
+   "media": 0.694
+  },
+  "AM": {
+   "municipios": 62,
+   "faixas": {
+    "Baixo": 34,
+    "Muito baixo": 14,
+    "Médio": 14
+   },
+   "pct_alto": 0.0,
+   "media": 0.296
+  },
+  "AP": {
+   "municipios": 16,
+   "faixas": {
+    "Muito baixo": 4,
+    "Médio": 6,
+    "Baixo": 5,
+    "Alto": 1
+   },
+   "pct_alto": 6.2,
+   "media": 0.347
+  },
+  "BA": {
+   "municipios": 417,
+   "faixas": {
+    "Médio": 160,
+    "Alto": 209,
+    "Baixo": 42,
+    "Muito baixo": 5,
+    "Muito alto": 1
+   },
+   "pct_alto": 50.4,
+   "media": 0.568
+  },
+  "CE": {
+   "municipios": 184,
+   "faixas": {
+    "Alto": 159,
+    "Médio": 19,
+    "Muito alto": 5,
+    "Baixo": 1
+   },
+   "pct_alto": 89.1,
+   "media": 0.684
+  },
+  "DF": {
+   "municipios": 1,
+   "faixas": {
+    "Alto": 1
+   },
+   "pct_alto": 100.0,
+   "media": 0.67
+  },
+  "ES": {
+   "municipios": 78,
+   "faixas": {
+    "Alto": 37,
+    "Médio": 39,
+    "Baixo": 2
+   },
+   "pct_alto": 47.4,
+   "media": 0.576
+  },
+  "GO": {
+   "municipios": 246,
+   "faixas": {
+    "Alto": 21,
+    "Baixo": 83,
+    "Médio": 82,
+    "Muito baixo": 60
+   },
+   "pct_alto": 8.5,
+   "media": 0.345
+  },
+  "MA": {
+   "municipios": 217,
+   "faixas": {
+    "Baixo": 38,
+    "Médio": 87,
+    "Alto": 86,
+    "Muito alto": 1,
+    "Muito baixo": 5
+   },
+   "pct_alto": 40.1,
+   "media": 0.527
+  },
+  "MG": {
+   "municipios": 853,
+   "faixas": {
+    "Baixo": 225,
+    "Médio": 457,
+    "Alto": 148,
+    "Muito baixo": 23
+   },
+   "pct_alto": 17.4,
+   "media": 0.465
+  },
+  "MS": {
+   "municipios": 79,
+   "faixas": {
+    "Baixo": 29,
+    "Médio": 33,
+    "Muito baixo": 11,
+    "Alto": 6
+   },
+   "pct_alto": 7.6,
+   "media": 0.373
+  },
+  "MT": {
+   "municipios": 141,
+   "faixas": {
+    "Baixo": 58,
+    "Médio": 39,
+    "Muito baixo": 32,
+    "Alto": 12
+   },
+   "pct_alto": 8.5,
+   "media": 0.329
+  },
+  "PA": {
+   "municipios": 144,
+   "faixas": {
+    "Médio": 64,
+    "Baixo": 26,
+    "Alto": 45,
+    "Muito baixo": 9
+   },
+   "pct_alto": 31.2,
+   "media": 0.49
+  },
+  "PB": {
+   "municipios": 223,
+   "faixas": {
+    "Médio": 39,
+    "Alto": 182,
+    "Muito alto": 2
+   },
+   "pct_alto": 82.5,
+   "media": 0.68
+  },
+  "PE": {
+   "municipios": 185,
+   "faixas": {
+    "Alto": 159,
+    "Médio": 21,
+    "Muito alto": 3,
+    "Muito baixo": 2
+   },
+   "pct_alto": 87.6,
+   "media": 0.698
+  },
+  "PI": {
+   "municipios": 224,
+   "faixas": {
+    "Médio": 116,
+    "Alto": 62,
+    "Baixo": 41,
+    "Muito baixo": 4,
+    "Muito alto": 1
+   },
+   "pct_alto": 28.1,
+   "media": 0.514
+  },
+  "RJ": {
+   "municipios": 92,
+   "faixas": {
+    "Alto": 29,
+    "Médio": 58,
+    "Muito baixo": 1,
+    "Baixo": 4
+   },
+   "pct_alto": 31.5,
+   "media": 0.532
+  },
+  "RN": {
+   "municipios": 167,
+   "faixas": {
+    "Alto": 136,
+    "Médio": 30,
+    "Muito alto": 1
+   },
+   "pct_alto": 82.0,
+   "media": 0.672
+  },
+  "RO": {
+   "municipios": 52,
+   "faixas": {
+    "Alto": 7,
+    "Baixo": 19,
+    "Médio": 21,
+    "Muito baixo": 5
+   },
+   "pct_alto": 13.5,
+   "media": 0.403
+  },
+  "RR": {
+   "municipios": 15,
+   "faixas": {
+    "Médio": 7,
+    "Baixo": 7,
+    "Alto": 1
+   },
+   "pct_alto": 6.7,
+   "media": 0.421
+  },
+  "RS": {
+   "municipios": 497,
+   "faixas": {
+    "Médio": 261,
+    "Baixo": 193,
+    "Muito baixo": 23,
+    "Alto": 20
+   },
+   "pct_alto": 4.0,
+   "media": 0.41
+  },
+  "SC": {
+   "municipios": 295,
+   "faixas": {
+    "Baixo": 103,
+    "Médio": 159,
+    "Alto": 22,
+    "Muito baixo": 11
+   },
+   "pct_alto": 7.5,
+   "media": 0.424
+  },
+  "SE": {
+   "municipios": 75,
+   "faixas": {
+    "Alto": 71,
+    "Médio": 4
+   },
+   "pct_alto": 94.7,
+   "media": 0.72
+  },
+  "TO": {
+   "municipios": 139,
+   "faixas": {
+    "Muito baixo": 73,
+    "Baixo": 52,
+    "Médio": 10,
+    "Alto": 4
+   },
+   "pct_alto": 2.9,
+   "media": 0.204
+  }
+ }
+}
