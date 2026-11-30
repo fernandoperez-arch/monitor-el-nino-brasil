@@ -34,6 +34,7 @@ DADOS = RAIZ / "dados"
 HIST = DADOS / "historico"
 BRT = timezone(timedelta(hours=-3))
 UA = "Mozilla/5.0 (compatible; monitor-el-nino-brasil/1.0)"
+UA_NAVEGADOR = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36"
 
 URLS = {
     "oni": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
@@ -94,12 +95,13 @@ def baixar(url: str, timeout: int = 60) -> bytes:
             return resp.read()
     except urllib.error.HTTPError:
         raise
-    except (urllib.error.URLError, ssl.SSLError) as e:
-        # Cadeias de certificado incompletas (ex.: gov.br): o curl valida com o
-        # repositório do sistema operacional. A verificação continua ligada.
-        if "CERTIFICATE_VERIFY_FAILED" in str(e) and shutil.which("curl"):
-            r = subprocess.run(["curl", "-sSL", "--fail", "-m", str(timeout), "-A", UA, url],
-                               capture_output=True, timeout=timeout + 10)
+    except (urllib.error.URLError, ssl.SSLError, ConnectionError, TimeoutError) as e:
+        # Alguns servidores (ex.: gov.br) recusam a conexão do Python por cadeia de
+        # certificado incompleta ou por filtro de rede. O curl usa o repositório de
+        # certificados do sistema e costuma passar. A verificação continua ligada.
+        if shutil.which("curl"):
+            r = subprocess.run(["curl", "-sSL", "--fail", "--retry", "2", "-m", str(timeout), "-A", UA_NAVEGADOR, url],
+                               capture_output=True, timeout=3 * timeout + 20)
             if r.returncode == 0:
                 return r.stdout
             raise RuntimeError(f"curl falhou ({r.returncode}): {r.stderr.decode('utf-8', 'replace')[:120]}") from e
