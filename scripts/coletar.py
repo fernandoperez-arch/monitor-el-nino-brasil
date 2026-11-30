@@ -43,6 +43,7 @@ URLS = {
     "reservatorios_ons": "https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/ear_subsistema_di/EAR_DIARIO_SUBSISTEMA_{ano}.csv",
     "boletins_cemaden": "https://www.gov.br/cemaden/pt-br/assuntos/monitoramento/el-nino/RSS",
     "capitais_openmeteo": "https://api.open-meteo.com/v1/forecast",
+    "pacifico_png": "https://coralreefwatch.noaa.gov/data_current/5km/v3.1_op/daily/png/ct5km_ssta_v3.1_pacific_current.png",
 }
 
 UF_POR_CODIGO = {
@@ -377,6 +378,28 @@ def coletar_capitais() -> list:
     return saida
 
 
+# ------------------------------------------ Mapa do Pacífico (NOAA Coral Reef Watch)
+
+def coletar_pacifico(anterior: dict) -> dict:
+    """Baixa a imagem diária de anomalia de temperatura do mar no Pacífico.
+
+    A imagem muda uma vez por dia; para não sobrecarregar a NOAA, só baixa de
+    novo se a cópia local tiver mais de 6 horas.
+    """
+    destino = DADOS / "pacifico.png"
+    ant = anterior or {}
+    if destino.exists() and ant.get("baixado_em"):
+        idade = datetime.now(BRT) - datetime.fromisoformat(ant["baixado_em"])
+        if idade < timedelta(hours=6):
+            return ant
+    bruto = baixar(URLS["pacifico_png"], timeout=120)
+    if bruto[:8] != b"\x89PNG\r\n\x1a\n":
+        raise RuntimeError("a resposta não é uma imagem PNG")
+    destino.write_bytes(bruto)
+    return {"arquivo": "pacifico.png", "baixado_em": agora(), "bytes": len(bruto), "url": URLS["pacifico_png"],
+            "credito": "NOAA Coral Reef Watch, anomalia diária de temperatura da superfície do mar (5 km, v3.1)"}
+
+
 # --------------------------------------------------------------- Orquestração
 
 def main() -> int:
@@ -402,6 +425,8 @@ def main() -> int:
         ("boletins", "Cemaden — Painel El Niño 2026-2027", "https://www.gov.br/cemaden/pt-br/assuntos/monitoramento/el-nino",
          coletar_boletins),
         ("capitais", "Open-Meteo — Tempo nas capitais", "https://open-meteo.com/", coletar_capitais),
+        ("pacifico", "NOAA Coral Reef Watch — Mapa de anomalia do Pacífico", "https://coralreefwatch.noaa.gov/product/5km/index_5km_ssta.php",
+         lambda: coletar_pacifico(anterior.get("pacifico"))),
     ]
     falhas = 0
     for chave, nome, url, fn in tarefas:

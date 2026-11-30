@@ -8,11 +8,31 @@
     "data": "2026-10-29",
     "aviso": "Tendência por região, como descrita no boletim. Não é previsão por estado.",
     "regioes": {
-      "Norte": {"chuva": -2, "chuva_txt": "Abaixo da média em grande parte", "temp_txt": "Acima do normal, sobretudo aqui"},
-      "Nordeste": {"chuva": -1, "chuva_txt": "Abaixo da média em áreas", "temp_txt": "Acima do normal"},
-      "Centro-Oeste": {"chuva": 0, "chuva_txt": "Mista: acima em partes, abaixo em outras", "temp_txt": "Acima do normal"},
-      "Sudeste": {"chuva": 1, "chuva_txt": "Acima da média em partes", "temp_txt": "Acima do normal"},
-      "Sul": {"chuva": 2, "chuva_txt": "Acima da média", "temp_txt": "Abaixo do normal no RS"}
+      "Norte": {
+        "chuva": -2,
+        "chuva_txt": "Abaixo da média em grande parte",
+        "temp_txt": "Acima do normal, sobretudo aqui"
+      },
+      "Nordeste": {
+        "chuva": -1,
+        "chuva_txt": "Abaixo da média em áreas",
+        "temp_txt": "Acima do normal"
+      },
+      "Centro-Oeste": {
+        "chuva": 0,
+        "chuva_txt": "Mista: acima em partes, abaixo em outras",
+        "temp_txt": "Acima do normal"
+      },
+      "Sudeste": {
+        "chuva": 1,
+        "chuva_txt": "Acima da média em partes",
+        "temp_txt": "Acima do normal"
+      },
+      "Sul": {
+        "chuva": 2,
+        "chuva_txt": "Acima da média",
+        "temp_txt": "Abaixo do normal no RS"
+      }
     }
   },
   "regioes": [
@@ -81,61 +101,160 @@
     {
       "setor": "Agropecuária",
       "itens": [
-        {"t": "Sul com excesso de chuva: dificuldade de colheita e secagem, risco de micotoxinas; favorece milho e pastagens.", "f": "Painel El Niño nº 05; MAPA"},
-        {"t": "Norte e Nordeste: sequeiro, forragem e água para rebanhos em risco; plantio atrasado no MATOPIBA.", "f": "Painel El Niño nº 05"},
-        {"t": "380 municípios com algum nível de alerta de seca na agricultura familiar.", "f": "Cemaden, out/2026"},
-        {"t": "Estratégia do MAPA em três eixos: prevenção, mitigação operacional e transferência de risco (ZARC, Proagro e PSR).", "f": "MAPA, El Niño Agro"},
-        {"t": "Soja com índice de vegetação acima da média histórica em todas as regiões monitoradas, apesar da chuva irregular.", "f": "Conab, Boletim de Monitoramento Agrícola, nov/2026"}
+        {
+          "t": "Sul com excesso de chuva: dificuldade de colheita e secagem, risco de micotoxinas; favorece milho e pastagens.",
+          "f": "Painel El Niño nº 05; MAPA"
+        },
+        {
+          "t": "Norte e Nordeste: sequeiro, forragem e água para rebanhos em risco; plantio atrasado no MATOPIBA.",
+          "f": "Painel El Niño nº 05"
+        },
+        {
+          "t": "380 municípios com algum nível de alerta de seca na agricultura familiar.",
+          "f": "Cemaden, out/2026"
+        },
+        {
+          "t": "Estratégia do MAPA em três eixos: prevenção, mitigação operacional e transferência de risco (ZARC, Proagro e PSR).",
+          "f": "MAPA, El Niño Agro"
+        },
+        {
+          "t": "Soja com índice de vegetação acima da média histórica em todas as regiões monitoradas, apesar da chuva irregular.",
+          "f": "Conab, Boletim de Monitoramento Agrícola, nov/2026"
+        }
       ]
     },
     {
       "setor": "Água e energia",
       "itens": [
-        {"t": "Reservatórios do SIN em 65,9% em 23/10, segundo maior volume para a data desde 2015.", "f": "Painel El Niño nº 05"},
-        {"t": "Nordeste: reservatório equivalente em 45,4% e 103 açudes abaixo de 20%.", "f": "ANA, via Painel El Niño nº 05"},
-        {"t": "Amazônia: rios Branco e Negro em níveis baixos, com previsão de chuva abaixo da média.", "f": "SGB/ANA, via Painel El Niño nº 05"},
-        {"t": "Acompanhe ao lado a energia armazenada por subsistema, atualizada diariamente pelo ONS.", "f": "ONS Dados Abertos"}
+        {
+          "t": "Reservatórios do SIN em 65,9% em 23/10, segundo maior volume para a data desde 2015.",
+          "f": "Painel El Niño nº 05"
+        },
+        {
+          "t": "Nordeste: reservatório equivalente em 45,4% e 103 açudes abaixo de 20%.",
+          "f": "ANA, via Painel El Niño nº 05"
+        },
+        {
+          "t": "Amazônia: rios Branco e Negro em níveis baixos, com previsão de chuva abaixo da média.",
+          "f": "SGB/ANA, via Painel El Niño nº 05"
+        },
+        {
+          "t": "Acompanhe ao lado a energia armazenada por subsistema, atualizada diariamente pelo ONS.",
+          "f": "ONS Dados Abertos"
+        }
       ]
     },
     {
       "setor": "Saúde",
       "itens": [
-        {"t": "Alerta para aumento de arboviroses na temporada 2026/27 por causa do El Niño.", "f": "Ministério da Saúde, Nota Informativa nº 10/2026-CGARB"},
-        {"t": "Modelo do InfoDengue estima cerca de 1,7 milhão de casos suspeitos de dengue em 2027 (intervalo de 1,0 a 5,6 milhões).", "f": "InfoDengue/Fiocruz, via Nota nº 10/2026"},
-        {"t": "Seca e armazenamento de água em casa aumentam criadouros; chuva e calor aceleram a transmissão.", "f": "Ministério da Saúde"},
-        {"t": "Planos de contingência nacionais para chuvas intensas e para seca e estiagem orientam a resposta do SUS.", "f": "Ministério da Saúde, SVSA"}
+        {
+          "t": "Alerta para aumento de arboviroses na temporada 2026/27 por causa do El Niño.",
+          "f": "Ministério da Saúde, Nota Informativa nº 10/2026-CGARB"
+        },
+        {
+          "t": "Modelo do InfoDengue estima cerca de 1,7 milhão de casos suspeitos de dengue em 2027 (intervalo de 1,0 a 5,6 milhões).",
+          "f": "InfoDengue/Fiocruz, via Nota nº 10/2026"
+        },
+        {
+          "t": "Seca e armazenamento de água em casa aumentam criadouros; chuva e calor aceleram a transmissão.",
+          "f": "Ministério da Saúde"
+        },
+        {
+          "t": "Planos de contingência nacionais para chuvas intensas e para seca e estiagem orientam a resposta do SUS.",
+          "f": "Ministério da Saúde, SVSA"
+        }
       ]
     },
     {
       "setor": "Fogo",
       "itens": [
-        {"t": "Amazônia Legal: pico de eventos de fogo em setembro (12.659); outubro somou 11.662 até o dia 23.", "f": "Painel El Niño nº 05"},
-        {"t": "Previsão do trimestre: 307 municípios em Alerta Alto e 464 em Alerta de risco de fogo.", "f": "Cemaden, out/2026"},
-        {"t": "Tendência de redução em novembro, mas a chuva abaixo da média pode tornar a queda mais lenta.", "f": "Painel El Niño nº 05"}
+        {
+          "t": "Amazônia Legal: pico de eventos de fogo em setembro (12.659); outubro somou 11.662 até o dia 23.",
+          "f": "Painel El Niño nº 05"
+        },
+        {
+          "t": "Previsão do trimestre: 307 municípios em Alerta Alto e 464 em Alerta de risco de fogo.",
+          "f": "Cemaden, out/2026"
+        },
+        {
+          "t": "Tendência de redução em novembro, mas a chuva abaixo da média pode tornar a queda mais lenta.",
+          "f": "Painel El Niño nº 05"
+        }
       ]
     },
     {
       "setor": "Territórios e proteção social",
       "itens": [
-        {"t": "Assentamentos rurais em Seca Extrema passaram de 115 para 138.", "f": "Cemaden, out/2026"},
-        {"t": "70 polos de saúde indígena em Seca Severa, principalmente em Roraima e no Amazonas.", "f": "Painel El Niño nº 05"},
-        {"t": "12% dos CRAS analisados (273 de 2.277, em 806 municípios) estão dentro de áreas de risco de inundação ou deslizamento.", "f": "Ferreira et al., Revista Brasileira de Ciências Ambientais"},
-        {"t": "Sala de Situação do El Niño, coordenada pela Casa Civil, reúne 24 ministérios e órgãos federais.", "f": "MAPA"}
+        {
+          "t": "Assentamentos rurais em Seca Extrema passaram de 115 para 138.",
+          "f": "Cemaden, out/2026"
+        },
+        {
+          "t": "70 polos de saúde indígena em Seca Severa, principalmente em Roraima e no Amazonas.",
+          "f": "Painel El Niño nº 05"
+        },
+        {
+          "t": "12% dos CRAS analisados (273 de 2.277, em 806 municípios) estão dentro de áreas de risco de inundação ou deslizamento.",
+          "f": "Ferreira et al., Revista Brasileira de Ciências Ambientais"
+        },
+        {
+          "t": "Sala de Situação do El Niño, coordenada pela Casa Civil, reúne 24 ministérios e órgãos federais.",
+          "f": "MAPA"
+        }
       ]
     }
   ],
   "indicadores_boletim": [
-    {"rotulo": "Municípios em Seca Extrema", "valor": "68", "contexto": "eram 4 em agosto", "fonte": "IIS-3 Cemaden, dados parciais de outubro", "data": "2026-10-29"},
-    {"rotulo": "Municípios em Seca Severa", "valor": "232", "contexto": "eram 153 em agosto", "fonte": "IIS-3 Cemaden, dados parciais de outubro", "data": "2026-10-29"},
-    {"rotulo": "Municípios em Alerta Alto de fogo", "valor": "307", "contexto": "mais 464 em Alerta, para nov–jan", "fonte": "Cemaden", "data": "2026-10-29"},
-    {"rotulo": "Açudes abaixo de 20%", "valor": "103", "contexto": "monitorados pela ANA no Nordeste", "fonte": "ANA", "data": "2026-10-23"}
+    {
+      "rotulo": "Municípios em Seca Extrema",
+      "valor": "68",
+      "contexto": "eram 4 em agosto",
+      "fonte": "IIS-3 Cemaden, dados parciais de outubro",
+      "data": "2026-10-29"
+    },
+    {
+      "rotulo": "Municípios em Seca Severa",
+      "valor": "232",
+      "contexto": "eram 153 em agosto",
+      "fonte": "IIS-3 Cemaden, dados parciais de outubro",
+      "data": "2026-10-29"
+    },
+    {
+      "rotulo": "Municípios em Alerta Alto de fogo",
+      "valor": "307",
+      "contexto": "mais 464 em Alerta, para nov–jan",
+      "fonte": "Cemaden",
+      "data": "2026-10-29"
+    },
+    {
+      "rotulo": "Açudes abaixo de 20%",
+      "valor": "103",
+      "contexto": "monitorados pela ANA no Nordeste",
+      "fonte": "ANA",
+      "data": "2026-10-23"
+    }
   ],
   "orientacoes": [
-    {"t": "Receba alertas da Defesa Civil: envie o CEP por SMS para 40199", "url": "https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/defesa-civil-alerta"},
-    {"t": "WhatsApp da Defesa Civil: (61) 2034-4611", "url": "https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/defesa-civil-alerta"},
-    {"t": "Telegram: @defesacivilbrbot", "url": "https://t.me/defesacivilbrbot"},
-    {"t": "Conheça os riscos locais, as rotas de fuga e o plano de contingência do seu município", "url": "https://www.gov.br/cemaden/pt-br/assuntos/monitoramento/el-nino"},
-    {"t": "Produtor rural: siga o ZARC e consulte o Zarc Plantio Certo", "url": "https://www.gov.br/agricultura/pt-br/campanhas/el-nino-agro/el-nino-agro/"}
+    {
+      "t": "Receba alertas da Defesa Civil: envie o CEP por SMS para 40199",
+      "url": "https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/defesa-civil-alerta"
+    },
+    {
+      "t": "WhatsApp da Defesa Civil: (61) 2034-4611",
+      "url": "https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/defesa-civil-alerta"
+    },
+    {
+      "t": "Telegram: @defesacivilbrbot",
+      "url": "https://t.me/defesacivilbrbot"
+    },
+    {
+      "t": "Conheça os riscos locais, as rotas de fuga e o plano de contingência do seu município",
+      "url": "https://www.gov.br/cemaden/pt-br/assuntos/monitoramento/el-nino"
+    },
+    {
+      "t": "Produtor rural: siga o ZARC e consulte o Zarc Plantio Certo",
+      "url": "https://www.gov.br/agricultura/pt-br/campanhas/el-nino-agro/el-nino-agro/"
+    }
   ],
   "omm": {
     "titulo": "OMM: El Niño deve se tornar muito forte e elevar o risco de extremos até 2027",
@@ -149,21 +268,198 @@
     ]
   },
   "referencias": [
-    {"nome": "OMM — El Niño/La Niña Update (comunicado de 03/09/2026)", "url": "https://wmo.int/news/media-centre/el-nino-set-become-very-strong-raising-risks-of-extreme-weather-2027"},
-    {"nome": "OMM — Biblioteca (publicação 69917)", "url": "https://library.wmo.int/idurl/4/69917"},
-    {"nome": "Cemaden — Painel El Niño 2026-2027", "url": "https://www.gov.br/cemaden/pt-br/assuntos/monitoramento/el-nino"},
-    {"nome": "CPTEC/INPE — Boletim El Niño 2026-2027", "url": "https://www.cptec.inpe.br/?idBoletim=510"},
-    {"nome": "CPTEC/INPE — Clima", "url": "https://clima.cptec.inpe.br/"},
-    {"nome": "CPTEC/INPE — Previsão de tempo em XML", "url": "https://servicos.cptec.inpe.br/XML/"},
-    {"nome": "INMET — Prognóstico climático de verão 2026-27", "url": "https://portal.inmet.gov.br/uploads/notastecnicas/Prognostico_Verao_2026-2.pdf"},
-    {"nome": "INMET — Avisos meteorológicos (Alert-AS)", "url": "https://alertas2.inmet.gov.br/"},
-    {"nome": "MAPA — El Niño Agro", "url": "https://www.gov.br/agricultura/pt-br/campanhas/el-nino-agro/el-nino-agro/"},
-    {"nome": "INPE — BDQueimadas", "url": "https://data.inpe.br/queimadas/bdqueimadas/"},
-    {"nome": "ONS — Dados Abertos (energia armazenada)", "url": "https://dados.ons.org.br/dataset/ear-diario-por-subsistema"},
-    {"nome": "ANA — Monitor de Secas", "url": "https://monitordesecas.ana.gov.br/"},
-    {"nome": "SGB — Sistema de Alerta de Eventos Críticos (SACE)", "url": "https://sace.sgb.gov.br/"},
-    {"nome": "Defesa Civil — S2iD", "url": "https://s2id.mi.gov.br/"},
-    {"nome": "AdaptaBrasil MCTI — risco de estresse hídrico", "url": "https://sistema.adaptabrasil.mcti.gov.br/"},
-    {"nome": "NOAA/CPC — Índices ENOS", "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/"}
-  ]
+    {
+      "nome": "OMM — El Niño/La Niña Update (comunicado de 03/09/2026)",
+      "url": "https://wmo.int/news/media-centre/el-nino-set-become-very-strong-raising-risks-of-extreme-weather-2027"
+    },
+    {
+      "nome": "OMM — Biblioteca (publicação 69917)",
+      "url": "https://library.wmo.int/idurl/4/69917"
+    },
+    {
+      "nome": "Cemaden — Painel El Niño 2026-2027",
+      "url": "https://www.gov.br/cemaden/pt-br/assuntos/monitoramento/el-nino"
+    },
+    {
+      "nome": "CPTEC/INPE — Boletim El Niño 2026-2027",
+      "url": "https://www.cptec.inpe.br/?idBoletim=510"
+    },
+    {
+      "nome": "CPTEC/INPE — Clima",
+      "url": "https://clima.cptec.inpe.br/"
+    },
+    {
+      "nome": "CPTEC/INPE — Previsão de tempo em XML",
+      "url": "https://servicos.cptec.inpe.br/XML/"
+    },
+    {
+      "nome": "INMET — Prognóstico climático de verão 2026-27",
+      "url": "https://portal.inmet.gov.br/uploads/notastecnicas/Prognostico_Verao_2026-2.pdf"
+    },
+    {
+      "nome": "INMET — Avisos meteorológicos (Alert-AS)",
+      "url": "https://alertas2.inmet.gov.br/"
+    },
+    {
+      "nome": "MAPA — El Niño Agro",
+      "url": "https://www.gov.br/agricultura/pt-br/campanhas/el-nino-agro/el-nino-agro/"
+    },
+    {
+      "nome": "INPE — BDQueimadas",
+      "url": "https://data.inpe.br/queimadas/bdqueimadas/"
+    },
+    {
+      "nome": "ONS — Dados Abertos (energia armazenada)",
+      "url": "https://dados.ons.org.br/dataset/ear-diario-por-subsistema"
+    },
+    {
+      "nome": "ANA — Monitor de Secas",
+      "url": "https://monitordesecas.ana.gov.br/"
+    },
+    {
+      "nome": "SGB — Sistema de Alerta de Eventos Críticos (SACE)",
+      "url": "https://sace.sgb.gov.br/"
+    },
+    {
+      "nome": "Defesa Civil — S2iD",
+      "url": "https://s2id.mi.gov.br/"
+    },
+    {
+      "nome": "AdaptaBrasil MCTI — risco de estresse hídrico",
+      "url": "https://sistema.adaptabrasil.mcti.gov.br/"
+    },
+    {
+      "nome": "NOAA/CPC — Índices ENOS",
+      "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/"
+    }
+  ],
+  "mapa_setores": {
+    "_nota": "Classificação dos estados conforme citados nos documentos oficiais. Estado sem categoria = sem menção específica na fonte. Revisar a cada boletim novo.",
+    "agro": {
+      "rotulo": "Agropecuária",
+      "aviso": "Estados classificados pelo que os documentos dizem da região ou do estado; não é avaliação de safra por município.",
+      "fonte": "Painel El Niño nº 05 (29/10/2026) e Conab, Boletim de Monitoramento Agrícola (nov/2026)",
+      "categorias": [
+        {
+          "id": "seca",
+          "rotulo": "Falta de chuva e calor",
+          "cor": "#eb6834",
+          "nota": "Dificuldade para lavouras de sequeiro, menos forragem e água para rebanhos (Painel El Niño nº 05, para Norte e Nordeste)."
+        },
+        {
+          "id": "plantio",
+          "rotulo": "Atraso de plantio (MATOPIBA)",
+          "cor": "#eda100",
+          "nota": "Falta de chuva e calor podem atrasar o plantio no MATOPIBA (Painel El Niño nº 05)."
+        },
+        {
+          "id": "excesso",
+          "rotulo": "Excesso de chuva e umidade",
+          "cor": "#2a78d6",
+          "nota": "Umidade dificulta colheita do trigo e semeadura da soja; favorece milho e pastagens. Danos pontuais por chuva intensa e granizo (Painel El Niño nº 05; Conab, nov/2026)."
+        },
+        {
+          "id": "irregular",
+          "rotulo": "Chuva mal distribuída",
+          "cor": "#6250d6",
+          "nota": "Semeadura da soja escalonada por precipitações mal distribuídas; excesso de chuva no sudoeste do estado (Conab, nov/2026)."
+        },
+        {
+          "id": "boas",
+          "rotulo": "Lavouras em boas condições",
+          "cor": "#1baf7a",
+          "nota": "Soja em boas condições ou com semeadura concluída, segundo o monitoramento de novembro (Conab, nov/2026)."
+        }
+      ],
+      "ufs": {
+        "AC": "seca",
+        "AM": "seca",
+        "AP": "seca",
+        "PA": "seca",
+        "RO": "seca",
+        "RR": "seca",
+        "TO": "plantio",
+        "AL": "seca",
+        "BA": "plantio",
+        "CE": "seca",
+        "MA": "plantio",
+        "PB": "seca",
+        "PE": "seca",
+        "PI": "plantio",
+        "RN": "seca",
+        "SE": "seca",
+        "PR": "excesso",
+        "SC": "excesso",
+        "RS": "excesso",
+        "MS": "irregular",
+        "MT": "boas",
+        "GO": "boas",
+        "MG": "boas",
+        "SP": "boas"
+      }
+    },
+    "saude": {
+      "rotulo": "Saúde",
+      "aviso": "Previsão de modelo para a temporada de dengue 2026/27 em comparação com 2025; não é contagem de casos.",
+      "fonte": "Ministério da Saúde, Nota Informativa nº 10/2026-CGARB, com modelagem do InfoDengue/Fiocruz",
+      "categorias": [
+        {
+          "id": "maior",
+          "rotulo": "Dengue: temporada pode ser mais intensa que 2025",
+          "cor": "#eb6834",
+          "nota": "O modelo do InfoDengue indica temporada 2026/27 possivelmente mais intensa que a de 2025 neste estado (Nota Informativa nº 10/2026)."
+        },
+        {
+          "id": "menor",
+          "rotulo": "Dengue: igual ou menor que 2025",
+          "cor": "#94bbe8",
+          "nota": "Para os estados das regiões Norte e Sul, o modelo espera notificações iguais ou menores que as de 2025 (Nota Informativa nº 10/2026)."
+        }
+      ],
+      "ufs": {
+        "AC": "menor",
+        "AM": "menor",
+        "AP": "menor",
+        "PA": "menor",
+        "RO": "menor",
+        "RR": "menor",
+        "TO": "menor",
+        "PR": "menor",
+        "SC": "menor",
+        "RS": "menor",
+        "PB": "maior",
+        "CE": "maior",
+        "BA": "maior",
+        "MG": "maior",
+        "DF": "maior"
+      }
+    },
+    "territorios": {
+      "rotulo": "Territórios e proteção social",
+      "aviso": "Estados citados nominalmente no boletim; a seca também avança em outras áreas do Norte e do Nordeste.",
+      "fonte": "Painel El Niño nº 05 (29/10/2026), com dados do IIS-3/Cemaden",
+      "categorias": [
+        {
+          "id": "excepcional",
+          "rotulo": "Seca intensificada, com áreas em Seca Excepcional",
+          "cor": "#b02a2a",
+          "nota": "A intensificação da seca se concentra neste estado, com áreas pontuais em Seca Excepcional, a classe mais grave do índice (Painel El Niño nº 05)."
+        },
+        {
+          "id": "indigena",
+          "rotulo": "Aumento da seca; polos de saúde indígena em Seca Severa",
+          "cor": "#eb6834",
+          "nota": "Aumento expressivo da seca; 70 polos de saúde indígena em Seca Severa, principalmente em Roraima e no Amazonas, com cerca de 86 mil pessoas potencialmente afetadas (Painel El Niño nº 05)."
+        }
+      ],
+      "ufs": {
+        "AL": "excepcional",
+        "BA": "excepcional",
+        "SE": "excepcional",
+        "PE": "excepcional",
+        "RR": "indigena",
+        "AM": "indigena"
+      }
+    }
+  }
 }

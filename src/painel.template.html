@@ -135,6 +135,17 @@ section{padding:26px 0 6px;scroll-margin-top:64px}
 .sev1 i{background:var(--warning)}.sev2 i{background:var(--serious)}.sev3 i{background:var(--critical)}.sev0 i{background:var(--axis)}
 
 /* Gráficos */
+.pac{position:relative;margin-top:12px;background:#fff;border-radius:10px;overflow:hidden;border:1px solid var(--border)}
+.pac img{display:block;width:100%;height:auto}
+.pac.semimg{aspect-ratio:1491/909;background:linear-gradient(var(--surface2),var(--surface2))}
+.pac .eq{position:absolute;left:3.82%;right:3.7%;top:47.99%;border-top:1px dashed var(--axis)}
+.bx{position:absolute;border:2px solid #fff;box-shadow:0 0 0 1.5px rgba(0,0,0,.7),inset 0 0 0 1.5px rgba(0,0,0,.7);cursor:help}
+.bx.ref{border-width:3.5px}
+.pac.semimg .bx{border-color:var(--critical);box-shadow:none}
+.lb{position:absolute;transform:translate(-50%,0);background:#fff;color:#2e3030;font-size:calc(12px*min(var(--fs),1.3));font-weight:600;line-height:1.2;padding:3px 8px;border-radius:7px;box-shadow:0 0 0 1px rgba(0,0,0,.25),0 2px 6px rgba(0,0,0,.25);white-space:nowrap;pointer-events:none;letter-spacing:-.01em}
+.lb b{font-weight:700}
+.lb.dir{transform:translate(-100%,0)}
+@media (max-width:760px){.lb{display:none}}
 .chart{position:relative;margin-top:12px}
 .chart svg{display:block;width:100%;height:auto;overflow:visible}
 .chart text{font-size:calc(11px*var(--fs));fill:var(--muted);font-variant-numeric:tabular-nums}
@@ -162,6 +173,10 @@ th{position:sticky;top:0;background:var(--surface2);font-weight:600;color:var(--
 .seg{display:inline-flex;flex-wrap:wrap;gap:4px;padding:3px;border-radius:10px;background:var(--surface2);border:1px solid var(--border)}
 .seg button{border:0;background:transparent;border-radius:7px;padding:6px 11px;font-size:calc(13px*var(--fs));cursor:pointer;color:var(--ink2)}
 .seg button[aria-pressed="true"]{background:var(--surface);color:var(--ink);font-weight:600;box-shadow:0 1px 2px rgba(0,0,0,.08), inset 0 -2px 0 var(--accent)}
+.cams{display:grid;gap:8px}
+.cgrp{display:flex;align-items:center;gap:6px 10px;flex-wrap:wrap}
+.clab{font-size:calc(11.5px*var(--fs));color:var(--muted);text-transform:uppercase;letter-spacing:.05em;font-weight:600;min-width:calc(112px*var(--fs))}
+.tabs .vermapa{margin-left:auto;border-color:var(--accent);color:var(--accent);font-weight:600}
 #mapa{margin-top:10px}
 #kepler{margin-top:10px;position:relative;height:min(620px,72vh);border-radius:10px;overflow:hidden;border:1px solid var(--border);font-size:12px;letter-spacing:0}
 .kbar{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:8px;font-size:calc(12.5px*var(--fs));color:var(--muted);min-height:34px}
@@ -311,7 +326,14 @@ footer p+p{margin-top:8px}
   </section>
 
   <section id="oceano">
-    <div class="sec-h"><h2>O oceano</h2><p>Quão forte é este El Niño e como ele se compara aos maiores já medidos.</p></div>
+    <div class="sec-h"><h2>O oceano</h2><p>Onde o El Niño está, quão forte é e como se compara aos maiores já medidos.</p></div>
+    <div class="card" id="cardPac" style="margin-bottom:14px">
+      <h3>Onde o El Niño está</h3>
+      <p class="sub">Temperatura da superfície do Pacífico em relação ao normal. A faixa escura ao longo do Equador, da costa da América do Sul até o meio do oceano, é o El Niño. As caixas são as regiões usadas para medi-lo.</p>
+      <div class="pac" id="pac"></div>
+      <div class="legend" id="lgPac"></div>
+      <p class="src" id="srcPac"></p>
+    </div>
     <div class="grid g2">
       <div class="card">
         <h3>Este evento contra os grandes El Niños</h3>
@@ -336,7 +358,7 @@ footer p+p{margin-top:8px}
     <div class="sec-h"><h2>O Brasil agora</h2><p>Escolha uma camada e clique em um estado para ver todos os sinais dele.</p></div>
     <div class="mapgrid">
       <div class="card">
-        <div class="seg" role="group" aria-label="Camada do mapa" id="camadas"></div>
+        <div class="cams" id="camadas"></div>
         <div id="mapa"></div>
         <div id="kepler" hidden></div>
         <div class="kbar"><span id="kStatus"></span><button type="button" class="iconbtn" id="kBtn" hidden></button></div>
@@ -587,6 +609,27 @@ function oceano(){
   tabela($("#tbSemanal"), ["Semana","Niño 3.4","Niño 1+2","Niño 3","Niño 4"], S.slice().reverse().map(x => [dataCurta(x.d) + "/" + x.d.slice(2, 4), sinal(x.n34, 1), sinal(x.n12, 1), sinal(x.n3, 1), sinal(x.n4, 1)]));
 }
 
+/* ---------- Pacífico: imagem diária da NOAA com as regiões Niño por cima ---------- */
+function pacifico(){
+  const host = $("#pac"), w = A.nino_semanal.ultimo, P = A.pacifico;
+  // Georreferência da imagem da NOAA (100°E–80°W, 45°N–45°S), em fração da largura e da altura
+  const X = lon => (42 + ((lon < 0 ? lon + 360 : lon) - 100) * 5.65) / 1100 * 100, Y = lat => (322 - lat * 5.63) / 671 * 100;
+  const R = [
+    {id: "n4", nome: "Niño 4", onde: "Pacífico central-oeste", l0: 160, l1: -150, a0: 5, a1: -5, lb: {x: X(172), acima: true}},
+    {id: "n3", nome: "Niño 3", onde: "Pacífico leste", l0: -150, l1: -90, a0: 5, a1: -5, lb: {x: X(-104), acima: true}},
+    {id: "n12", nome: "Niño 1+2", onde: "junto à costa do Peru e do Equador", l0: -90, l1: -80, a0: 0, a1: -10, lb: {x: X(-80), dir: true}},
+    {id: "n34", nome: "Niño 3.4", onde: "Pacífico central, região de referência", l0: -170, l1: -120, a0: 5, a1: -5, ref: true, lb: {x: X(-145)}}];
+  const base = DADOS_REMOTOS ? DADOS_URL.replace(/dados\.json.*$/, "") : "", src = P ? base + "pacifico.png?d=" + (P.baixado_em || "").slice(0, 13) : null;
+  host.innerHTML = (src ? `<img src="${esc(src)}" alt="Mapa da NOAA com a anomalia de temperatura da superfície do mar no Pacífico: faixa de água muito mais quente que o normal ao longo do Equador, da costa da América do Sul até o Pacífico central" loading="lazy" width="1491" height="909">` : "") +
+    R.map(r => `<div class="bx${r.ref ? " ref" : ""}" data-r="${r.id}" style="left:${X(r.l0).toFixed(2)}%;width:${(X(r.l1) - X(r.l0)).toFixed(2)}%;top:${Y(r.a0).toFixed(2)}%;height:${(Y(r.a1) - Y(r.a0)).toFixed(2)}%" tabindex="0" role="img" aria-label="${r.nome}: ${sinal(w[r.id], 1)} graus"></div>`).join("") +
+    R.map(r => `<div class="lb${r.lb.dir ? " dir" : ""}" style="left:${r.lb.x.toFixed(2)}%;top:calc(${(r.lb.acima ? Y(r.a0) : Y(r.a1)).toFixed(2)}% ${r.lb.acima ? "- 1.9em - 8px" : "+ 8px"})">${r.nome} <b>${sinal(w[r.id], 1)} °C</b></div>`).join("");
+  const semImagem = () => { host.classList.add("semimg"); const i = $("img", host); if (i) i.remove(); host.insertAdjacentHTML("afterbegin", `<div class="eq"></div>`); $("#srcPac").textContent = "A imagem da NOAA não está disponível agora; as caixas mostram a posição das regiões Niño e os valores abaixo, a anomalia média de cada uma. Fonte: NOAA/CPC."; };
+  const img = $("img", host); if (img) img.addEventListener("error", semImagem); else semImagem();
+  host.querySelectorAll(".bx").forEach(b => { const r = R.find(x => x.id === b.dataset.r); bindTip(b, () => `<b>${r.nome}</b> · ${esc(r.onde)}<div class="r"><span>Anomalia na semana de ${dataCurta(w.d)}</span><b>${sinal(w[r.id], 1)} °C</b></div><span class="m">${Math.abs(r.a0)}°${r.a0 >= 0 ? "N" : "S"} a ${Math.abs(r.a1)}°S · ${Math.abs(r.l0)}°${r.l0 > 0 ? "L" : "O"} a ${Math.abs(r.l1)}°O</span>`); });
+  $("#lgPac").innerHTML = R.slice().sort((a, b) => (a.l0 < 0 ? a.l0 + 360 : a.l0) - (b.l0 < 0 ? b.l0 + 360 : b.l0)).map(r => `<span><b style="color:var(--ink)">${r.nome}${r.ref ? " (referência)" : ""}</b>&nbsp;${sinal(w[r.id], 1)} °C · ${esc(r.onde)}</span>`).join("");
+  if (src) $("#srcPac").innerHTML = `Imagem: <a href="https://coralreefwatch.noaa.gov/product/5km/index_5km_ssta.php" target="_blank" rel="noopener">NOAA Coral Reef Watch</a>, anomalia diária de temperatura da superfície do mar (a data está no topo da imagem; a escala de cores, embaixo). Valores das caixas: NOAA/CPC, média da semana de ${dataLonga(w.d)}.`;
+}
+
 /* ---------- Mapa ---------- */
 const MAP = {W: 640, H: 640, camada: "avisos", uf: null};
 (function(){ let a = 1e9, b = -1e9, c = 1e9, d = -1e9; const walk = co => { if (typeof co[0] === "number") { if (co[0] > -34.7) return; a = Math.min(a, co[0]); b = Math.max(b, co[0]); c = Math.min(c, co[1]); d = Math.max(d, co[1]); } else co.forEach(walk); };
@@ -597,6 +640,15 @@ function centro(g){ const polys = g.type === "Polygon" ? [g.coordinates] : g.coo
 const mix = (lo, hi, t) => `color-mix(in oklab, ${hi} ${Math.round(t * 100)}%, ${lo})`;
 const CAMADAS = [
   {id: "avisos", nome: "Avisos"}, {id: "fogo", nome: "Fogo"}, {id: "chuva", nome: "Tendência de chuva"}, {id: "tempo", nome: "Chuva nas capitais"}, {id: "hidrico", nome: "Estresse hídrico"}];
+/* Camadas por setor: classificação dos estados conforme os documentos oficiais (curadoria) e reservatórios do ONS */
+const CAMADAS_SETOR = [{id: "s-agro", nome: "Agropecuária"}, {id: "s-energia", nome: "Água e energia"}, {id: "s-saude", nome: "Saúde"}, {id: "s-territorios", nome: "Territórios"}];
+const SETOR_CAMADA = {"Agropecuária": "s-agro", "Água e energia": "s-energia", "Saúde": "s-saude", "Fogo": "fogo", "Territórios e proteção social": "s-territorios"};
+const MS = C.mapa_setores || {};
+const SUBSIS = {SE: ["SP", "RJ", "MG", "ES", "GO", "DF", "MT", "MS", "AC", "RO"], S: ["PR", "SC", "RS"], NE: ["BA", "SE", "AL", "PE", "PB", "RN", "CE", "PI"], N: ["PA", "TO", "MA", "AP", "AM", "RR"]};
+const UF_SUB = {}; Object.keys(SUBSIS).forEach(k => SUBSIS[k].forEach(u => UF_SUB[u] = k));
+const setorUF = (sid, uf) => { const m = MS[sid], cid = m && m.ufs[uf]; return cid ? m.categorias.find(k => k.id === cid) : null; };
+const resUF = uf => A.reservatorios.subsistemas.find(x => x.id.trim() === UF_SUB[uf]);
+const nomeSub = r => r.nome === "Sudeste" ? "Sudeste/Centro-Oeste" : r.nome;
 function mapa(){
   const host = $("#mapa"); host.innerHTML = "";
   const s = svg("svg", {viewBox: `0 0 ${MAP.W} ${MAP.H}`, role: "img", "aria-label": "Mapa do Brasil por estado"}, host);
@@ -606,6 +658,8 @@ function mapa(){
     if (cam === "fogo") { const v = f7[uf] || 0; return v ? mix("var(--fire-lo)", "var(--fire-hi)", Math.sqrt(v / maxF)) : "var(--uf-base)"; }
     if (cam === "chuva") { const v = reg[UF_REG[uf]].chuva; return v === 0 ? "var(--div-mid)" : mix("var(--div-mid)", v < 0 ? "var(--div-neg)" : "var(--div-pos)", Math.abs(v) / 2 * .85); }
     if (cam === "hidrico") return mix("var(--seq-lo)", "var(--seq-hi)", (EST[uf] ? EST[uf].pct_alto : 0) / 100);
+    if (cam === "s-energia") { const r = resUF(uf); return r ? mix("var(--seq-lo)", "var(--seq-hi)", r.pct / 100) : "var(--uf-base)"; }
+    if (cam.startsWith("s-")) { const k = setorUF(cam.slice(2), uf); return k ? k.cor : "var(--uf-base)"; }
     return "var(--uf-base)"; };
   const gUF = svg("g", {}, s), gOver = svg("g", {}, s), gLab = svg("g", {}, s);
   MALHA.features.forEach(f => { const uf = f.properties.uf; const p = svg("path", {d: geoPath(f.geometry), class: "uf" + (MAP.uf === uf ? " sel" : ""), fill: fill(uf), tabindex: 0, role: "button", "aria-label": UF_NOME[uf]}, gUF);
@@ -625,6 +679,8 @@ function legendaMapa(){
   else if (c === "fogo") { const hoje = vivo.focosHoje && vivo.focosHoje.pontos.length; L.innerHTML = `<span>menos</span>${ramp("var(--fire-lo)", "var(--fire-hi)")}<span>mais focos em 7 dias</span><span class="sev"><i style="background:var(--critical);border-radius:50%"></i>foco ${hoje ? "de hoje (parcial)" : "de " + dataCurta(A.focos.dia.d)}</span>`; F.innerHTML = "Fonte: INPE, Programa Queimadas, satélite de referência AQUA (tarde)."; }
   else if (c === "chuva") { L.innerHTML = `<span>abaixo da média</span><i class="ramp" style="background:linear-gradient(90deg,var(--div-neg),var(--div-mid),var(--div-pos))"></i><span>acima da média</span>`; F.innerHTML = `Tendência de chuva para ${esc(C.previsao_sazonal.periodo)}, por região. ${esc(C.previsao_sazonal.aviso)} Fonte: <a href="${esc(C.previsao_sazonal.url)}" target="_blank" rel="noopener">${esc(C.previsao_sazonal.fonte)}</a>.`; }
   else if (c === "tempo") { L.innerHTML = `<span>0 mm</span>${ramp("var(--seq-lo)", "var(--seq-hi)")}<span>${nf(Math.max(40, ...vivo.capitais.map(x => x.chuva_7d_previstos)))} mm previstos em 7 dias · círculo maior, mais chuva</span>`; F.innerHTML = `Previsão para a capital de cada estado; não representa o estado inteiro. Fonte: Open-Meteo. ${vivo.okCapitais ? "Consulta ao vivo às " + vivo.tCapitais : "Retrato de " + dataCurta(A.gerado_em)}.`; }
+  else if (c === "s-energia") { L.innerHTML = `<span>0%</span>${ramp("var(--seq-lo)", "var(--seq-hi)")}<span>100% da capacidade de armazenamento do subsistema</span>`; F.innerHTML = `Energia armazenada nas hidrelétricas; estados agrupados pelo subsistema do ONS que os atende. Dados de ${dataCurta(A.reservatorios.data)}. Fonte: ONS, Dados Abertos.`; }
+  else if (c.startsWith("s-")) { const m = MS[c.slice(2)]; L.innerHTML = m.categorias.map(k => `<span class="sev"><i style="background:${k.cor}"></i>${esc(k.rotulo)}</span>`).join("") + `<span class="sev"><i style="background:var(--uf-base)"></i>Sem menção específica</span>`; F.innerHTML = `${esc(m.aviso)} Fonte: ${esc(m.fonte)}.`; }
   else { L.innerHTML = `<span>0%</span>${ramp("var(--seq-lo)", "var(--seq-hi)")}<span>100% dos municípios em risco alto ou muito alto</span>`; F.innerHTML = "Vulnerabilidade estrutural, não é medida do momento. Fonte: AdaptaBrasil/MCTI, risco de estresse hídrico, ano-base 2020."; }
 }
 function tipUF(uf){ const av = vivo.avisos.por_uf[uf], c = MAP.camada; let l = "";
@@ -632,6 +688,8 @@ function tipUF(uf){ const av = vivo.avisos.por_uf[uf], c = MAP.camada; let l = "
   else if (c === "fogo") l = `${nf(A.focos.por_uf_7d[uf] || 0)} focos em 7 dias`;
   else if (c === "chuva") l = C.previsao_sazonal.regioes[UF_REG[uf]].chuva_txt;
   else if (c === "tempo") { const k = vivo.capitais.find(x => x.uf === uf); l = k ? `${k.cidade}: ${nf(k.chuva_7d_previstos)} mm em 7 dias` : ""; }
+  else if (c === "s-energia") { const r = resUF(uf); l = r ? `Subsistema ${nomeSub(r)}: ${nf(r.pct, 1)}% armazenado` : ""; }
+  else if (c.startsWith("s-")) { const k = setorUF(c.slice(2), uf); l = k ? k.rotulo : "Sem menção específica"; }
   else l = EST[uf] ? `${nf(EST[uf].pct_alto)}% dos municípios em risco alto` : "";
   return `<b>${UF_NOME[uf]}</b><br><span class="m">${esc(l)}</span>`; }
 function selUF(uf){ MAP.uf = uf; document.querySelectorAll(".uf").forEach((p, i) => p.classList.toggle("sel", MALHA.features[i].properties.uf === uf)); painelUF(); }
@@ -652,10 +710,14 @@ function painelUF(){
     `<div class="sig"><span class="k">Tendência de chuva, ${esc(C.previsao_sazonal.periodo)}</span><span class="v"></span><span class="n">${esc(pr.chuva_txt)} na região ${reg}. Temperatura: ${esc(pr.temp_txt.toLowerCase())}.</span></div>` +
     (k ? `<div class="sig"><span class="k">${esc(k.cidade)}, agora</span><span class="v">${nf(k.temp, 1)} °C</span><span class="n">Umidade ${nf(k.umid)}% · chuva prevista em 7 dias: ${nf(k.chuva_7d_previstos)} mm · últimos 7 dias: ${nf(k.chuva_7d_passados)} mm · máxima prevista: ${nf(k.tmax_7d_previstos, 1)} °C</span></div>` : "") +
     (e ? `<div class="sig"><span class="k">Estresse hídrico estrutural</span><span class="v">${nf(e.pct_alto)}%</span><span class="n">dos ${nf(e.municipios)} municípios em risco alto ou muito alto (AdaptaBrasil, 2020)</span></div>` : "") +
+    CAMADAS_SETOR.map(cs => { if (cs.id === "s-energia") { const r = resUF(uf); return r ? `<div class="sig"><span class="k">Água e energia</span><span class="v">${nf(r.pct, 1)}%</span><span class="n">Energia armazenada no subsistema ${esc(nomeSub(r))} (ONS, ${dataCurta(r.data)})</span></div>` : ""; }
+      const k = setorUF(cs.id.slice(2), uf); return k ? `<div class="sig"><span class="k">${esc(MS[cs.id.slice(2)].rotulo)}</span><span class="v"></span><span class="n"><b style="color:var(--ink)">${esc(k.rotulo)}.</b> ${esc(k.nota)}</span></div>` : ""; }).join("") +
     (rg ? `<div class="note"><b>${esc(rg.ameaca)}.</b> ${esc(rg.resumo)}</div>` : "");
   $("#voltaBR").addEventListener("click", ev => { ev.preventDefault(); MAP.uf = null; document.querySelectorAll(".uf.sel").forEach(p => p.classList.remove("sel")); painelUF(); });
 }
-function camadas(){ const h = $("#camadas"); h.innerHTML = CAMADAS.map(c => `<button type="button" data-c="${c.id}" aria-pressed="${c.id === MAP.camada}">${c.nome}</button>`).join(""); h.addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; MAP.camada = b.dataset.c; h.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x === b)); mapa(); keplerCamada(); }); }
+function camadas(){ const h = $("#camadas"), grp = (rot, arr) => `<div class="cgrp"><span class="clab">${rot}</span><div class="seg" role="group" aria-label="${rot}">${arr.map(c => `<button type="button" data-c="${c.id}" aria-pressed="${c.id === MAP.camada}">${c.nome}</button>`).join("")}</div></div>`;
+  h.innerHTML = grp("Situação agora", CAMADAS) + grp("Riscos por setor", CAMADAS_SETOR); h.addEventListener("click", e => { const b = e.target.closest("button"); if (b) setCamada(b.dataset.c); }); }
+function setCamada(id){ MAP.camada = id; document.querySelectorAll("#camadas button").forEach(x => x.setAttribute("aria-pressed", x.dataset.c === id)); mapa(); keplerCamada(); }
 
 /* ---------- Mapa interativo: kepler.gl (carregado sob demanda do CDN) ---------- */
 const KEP = {estado: "ocioso", store: null, visivel: false, versao: "3.3.0-alpha.30"};
@@ -680,10 +742,16 @@ async function carregarKepler(){
     montarKepler();
   } catch(e) { KEP.estado = "falhou"; console.warn("kepler.gl:", e); kStatus("Não foi possível carregar o mapa interativo. O mapa simples continua disponível."); }
 }
+/* Códigos inteiros consecutivos por categoria presente, para o kepler colorir sem depender da ordem alfabética */
+const KSET = {};
+Object.keys(MS).filter(k => MS[k] && MS[k].categorias).forEach(sid => { const m = MS[sid], usados = m.categorias.filter(k => Object.values(m.ufs).includes(k.id)), semMencao = Object.keys(UF_NOME).some(u => !m.ufs[u]);
+  KSET[sid] = {cod: {}, cores: (semMencao ? ["#dfe5e7"] : []).concat(usados.map(k => k.cor))}; usados.forEach((k, i) => KSET[sid].cod[k.id] = i + 1); });
+function kSetores(uf){ const o = {}, r = resUF(uf); o.subsistema = r ? nomeSub(r) : ""; o.reservatorio_pct = r ? r.pct : 0;
+  Object.keys(KSET).forEach(sid => { const k = setorUF(sid, uf); o[sid + "_cod"] = k ? KSET[sid].cod[k.id] : 0; o[sid + "_txt"] = k ? k.rotulo : "Sem menção específica"; }); return o; }
 function keplerDados(){
   const reg = C.previsao_sazonal.regioes, K = window.KeplerGl;
   const ufs = {type: "FeatureCollection", features: MALHA.features.map(f => { const uf = f.properties.uf, av = vivo.avisos.por_uf[uf], r = reg[UF_REG[uf]];
-    return {type: "Feature", geometry: f.geometry, properties: {uf, estado: UF_NOME[uf], regiao: UF_REG[uf], focos_7d: A.focos.por_uf_7d[uf] || 0, avisos_inmet: av ? av.n : 0, severidade: av ? SEV_TXT[av.sev] : "Sem aviso", tendencia_chuva: r.chuva, tendencia_txt: r.chuva_txt, estresse_hidrico_pct: EST[uf] ? EST[uf].pct_alto : 0}}; })};
+    return {type: "Feature", geometry: f.geometry, properties: {uf, estado: UF_NOME[uf], regiao: UF_REG[uf], focos_7d: A.focos.por_uf_7d[uf] || 0, avisos_inmet: av ? av.n : 0, severidade: av ? SEV_TXT[av.sev] : "Sem aviso", tendencia_chuva: r.chuva, tendencia_txt: r.chuva_txt, estresse_hidrico_pct: EST[uf] ? EST[uf].pct_alto : 0, ...kSetores(uf)}}; })};
   const avs = {type: "FeatureCollection", features: vivo.avisos.lista.filter(a => a.poligono).map(a => ({type: "Feature", geometry: a.poligono, properties: {evento: a.evento, severidade: a.severidade, nivel: SEV[a.severidade] || 0, periodo: periodo(a), municipios: a.n_municipios, estados: a.ufs.join(", ")}}))};
   const pts = (vivo.focosHoje && vivo.focosHoje.pontos.length ? vivo.focosHoje.pontos : A.focos.pontos).map(p => ({lat: p[0], lon: p[1], frp: p[2] || 0, municipio: p[3] || "", uf: p[4] || ""}));
   const caps = vivo.capitais.map(c => ({cidade: c.cidade, uf: c.uf, lat: c.lat, lon: c.lon, temperatura_c: c.temp, chuva_prevista_7d_mm: c.chuva_7d_previstos, chuva_ultimos_7d_mm: c.chuva_7d_passados, maxima_prevista_c: c.tmax_7d_previstos}));
@@ -704,10 +772,11 @@ function montarKepler(){
   setTimeout(() => { const ds = keplerDados(); store.dispatch(K.addDataToMap({datasets: ds, options: {centerMap: false, readOnly: true}, config: keplerConfig(ds)})); KEP.estado = "pronto"; kStatus("Mapa interativo kepler.gl: arraste, aproxime e clique nos elementos."); const b = $("#kBtn"); b.hidden = false; b.textContent = "Ver mapa simples"; }, 500);
   let ultimo = null; store.subscribe(() => { try { const c = store.getState().keplerGl.map.visState.clicked, uf = c && c.object && c.object.properties && c.object.properties.uf; if (uf && uf !== ultimo) { ultimo = uf; selUF(uf); } if (!c) ultimo = null; } catch(e){} });
 }
-const K_VIS = {avisos: ["uf-base", "avisos1", "avisos2", "avisos3"], fogo: ["uf-fogo", "focos"], chuva: ["uf-chuva"], tempo: ["uf-base", "capitais"], hidrico: ["uf-hidrico"]};
+const K_VIS = {avisos: ["uf-base", "avisos1", "avisos2", "avisos3"], fogo: ["uf-fogo", "focos"], chuva: ["uf-chuva"], tempo: ["uf-base", "capitais"], hidrico: ["uf-hidrico"], "s-energia": ["uf-s-energia"]};
+Object.keys(MS).filter(k => MS[k] && MS[k].categorias).forEach(sid => K_VIS["s-" + sid] = ["uf-s-" + sid]);
 function keplerConfig(ds){
   const tem = id => ds.some(d => d.info.id === id), tipo = (id, campo) => { const d = ds.find(x => x.info.id === id), f = d && d.data.fields.find(x => x.name === campo); return f ? f.type : "real"; };
-  const vis = id => K_VIS[MAP.camada].includes(id), faixa = (nome, tipoF, cores) => ({name: nome, type: tipoF, category: "Custom", colors: cores});
+  const vis = id => (K_VIS[MAP.camada] || ["uf-base"]).includes(id), faixa = (nome, tipoF, cores) => ({name: nome, type: tipoF, category: "Custom", colors: cores});
   const AZUIS = ["#cde2fb", "#9ec5f4", "#6da7ec", "#3987e5", "#1c5cab", "#0d366b"], FOGO = ["#fbe2d6", "#f6bfa5", "#ef9670", "#e36f42", "#c24e22", "#9a3410"], DIV = ["#d03b3b", "#e69a96", "#cfd6d9", "#94bbe8", "#2a78d6"];
   const canais = (campo, t, escala) => ({colorField: campo ? {name: campo, type: t} : null, colorScale: escala || "quantile", strokeColorField: null, strokeColorScale: "quantile", sizeField: null, sizeScale: "linear", heightField: null, heightScale: "linear", radiusField: null, radiusScale: "linear"});
   const poligono = (id, dataId, rotulo, cor, o) => ({id, type: "geojson", config: {dataId, columnMode: "geojson", label: rotulo, color: cor, columns: {geojson: "_geojson"}, isVisible: vis(id), visConfig: Object.assign({opacity: .85, strokeOpacity: .9, thickness: .6, strokeColor: [255, 255, 255], colorRange: faixa("azuis", "sequential", AZUIS), strokeColorRange: faixa("azuis", "sequential", AZUIS), radius: 10, sizeRange: [0, 10], radiusRange: [0, 50], heightRange: [0, 500], elevationScale: 1, stroked: true, filled: true, enable3d: false, wireframe: false}, o.vc || {}), hidden: false, textLabel: []}, visualChannels: canais(o.campo, o.campo ? tipo(dataId, o.campo) : null, o.escala)});
@@ -719,15 +788,17 @@ function keplerConfig(ds){
   layers.push(poligono("uf-fogo", "ufs", "Focos em 7 dias por estado", [235, 104, 52], {campo: "focos_7d", escala: "quantile", vc: {colorRange: faixa("fogo", "sequential", FOGO)}}));
   layers.push(poligono("uf-chuva", "ufs", "Tendência de chuva (nov–jan)", [42, 120, 214], {campo: "tendencia_chuva", escala: "quantize", vc: {colorRange: faixa("chuva", "diverging", DIV)}}));
   layers.push(poligono("uf-hidrico", "ufs", "Municípios em risco alto de estresse hídrico (%)", [42, 120, 214], {campo: "estresse_hidrico_pct", escala: "quantize"}));
+  layers.push(poligono("uf-s-energia", "ufs", "Energia armazenada no subsistema (%)", [42, 120, 214], {campo: "reservatorio_pct", escala: "quantize"}));
+  Object.keys(KSET).forEach(sid => layers.push(poligono("uf-s-" + sid, "ufs", "Setor: " + MS[sid].rotulo, [42, 120, 214], {campo: sid + "_cod", escala: "quantize", vc: {colorRange: faixa("setor-" + sid, "qualitative", KSET[sid].cores)}})));
   layers.push(poligono("uf-base", "ufs", "Estados", [222, 230, 233], {vc: {opacity: .55, strokeColor: [150, 160, 164]}}));
-  const campos = {ufs: ["estado", "regiao", "severidade", "avisos_inmet", "focos_7d", "tendencia_txt", "estresse_hidrico_pct"], capitais: ["cidade", "temperatura_c", "chuva_prevista_7d_mm", "chuva_ultimos_7d_mm", "maxima_prevista_c"], focos: ["municipio", "uf", "frp"]};
+  const campos = {ufs: ["estado", "regiao", "severidade", "avisos_inmet", "focos_7d", "tendencia_txt", "estresse_hidrico_pct", "subsistema", "reservatorio_pct"].concat(Object.keys(KSET).map(k => k + "_txt")), capitais: ["cidade", "temperatura_c", "chuva_prevista_7d_mm", "chuva_ultimos_7d_mm", "maxima_prevista_c"], focos: ["municipio", "uf", "frp"]};
   [1, 2, 3].forEach(n => campos["avisos" + n] = ["evento", "severidade", "periodo", "municipios", "estados"]);
   const fieldsToShow = {}; ds.forEach(d => fieldsToShow[d.info.id] = (campos[d.info.id] || []).map(name => ({name, format: null})));
   return {version: "v1", config: {visState: {filters: [], layers, interactionConfig: {tooltip: {fieldsToShow, compareMode: false, compareType: "absolute", enabled: true}, brush: {size: .5, enabled: false}, geocoder: {enabled: false}, coordinate: {enabled: false}}, layerBlending: "normal", splitMaps: []},
     mapState: {bearing: 0, dragRotate: false, latitude: -14.6, longitude: -53.2, pitch: 0, zoom: 3.35, isSplit: false},
     mapStyle: {styleType: window.__kepEstilo || "positron"}}};
 }
-function keplerCamada(){ if (KEP.estado !== "pronto") return; const K = window.KeplerGl, ls = KEP.store.getState().keplerGl.map.visState.layers, on = K_VIS[MAP.camada]; ls.forEach(l => { const v = on.includes(l.id); if (l.config.isVisible !== v) KEP.store.dispatch(K.layerConfigChange(l, {isVisible: v})); }); }
+function keplerCamada(){ if (KEP.estado !== "pronto") return; const K = window.KeplerGl, ls = KEP.store.getState().keplerGl.map.visState.layers, on = K_VIS[MAP.camada] || ["uf-base"]; ls.forEach(l => { const v = on.includes(l.id); if (l.config.isVisible !== v) KEP.store.dispatch(K.layerConfigChange(l, {isVisible: v})); }); }
 function alternarMapa(){ if (KEP.estado === "ocioso" || KEP.estado === "falhou") { KEP.estado = "ocioso"; return carregarKepler(); } if (KEP.estado !== "pronto") return; KEP.visivel = !KEP.visivel; $("#kepler").hidden = !KEP.visivel; $("#mapa").hidden = KEP.visivel; $("#kBtn").textContent = KEP.visivel ? "Ver mapa simples" : "Ver mapa interativo (kepler.gl)"; }
 function iniciarKepler(){ const b = $("#kBtn"); b.addEventListener("click", alternarMapa);
   const leve = (navigator.connection && navigator.connection.saveData) || innerWidth < 760;
@@ -794,8 +865,8 @@ function reservatorios(){
 /* ---------- Setores, boletins, fontes ---------- */
 function setores(){
   const T = $("#tabsSetor"), I = $("#itensSetor"); let at = 0;
-  const draw = () => { T.innerHTML = C.setores.map((s, i) => `<button type="button" role="tab" aria-selected="${i === at}" data-i="${i}">${esc(s.setor)}</button>`).join(""); I.innerHTML = C.setores[at].itens.map(x => `<div class="item">${esc(x.t)}<small>${esc(x.f)}</small></div>`).join(""); };
-  T.addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; at = +b.dataset.i; draw(); }); draw();
+  const draw = () => { T.innerHTML = C.setores.map((s, i) => `<button type="button" role="tab" aria-selected="${i === at}" data-i="${i}">${esc(s.setor)}</button>`).join("") + (SETOR_CAMADA[C.setores[at].setor] ? `<button type="button" class="vermapa" data-mapa="${SETOR_CAMADA[C.setores[at].setor]}">Ver no mapa ↑</button>` : ""); I.innerHTML = C.setores[at].itens.map(x => `<div class="item">${esc(x.t)}<small>${esc(x.f)}</small></div>`).join(""); };
+  T.addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; if (b.dataset.mapa) { setCamada(b.dataset.mapa); $("#mapa-sec").scrollIntoView({behavior: "smooth"}); return; } at = +b.dataset.i; draw(); }); draw();
   $("#indBoletim").innerHTML = C.indicadores_boletim.map(x => `<div class="card kpi"><div class="lab"><span>${esc(x.rotulo)}</span></div><div class="val">${esc(x.valor)}</div><div class="ctx">${esc(x.contexto)}<br><span style="color:var(--muted);font-size:12px">${esc(x.fonte)} · ${dataCurta(x.data)}/${x.data.slice(0, 4)}</span></div></div>`).join("");
 }
 function boletins(){
@@ -836,7 +907,7 @@ async function novaColeta(){ try { avisaNova(await buscaDados()); } catch(e){} }
 $("#btnNovo").addEventListener("click", () => location.reload());
 
 /* ---------- Início ---------- */
-destaque(); leitura(); kpis(); oceano(); camadas(); mapa(); painelUF(); regioes(); avisos(); segFogo(); fogo(); reservatorios(); setores(); boletins(); fontes(); statusVivo();
+destaque(); leitura(); kpis(); pacifico(); oceano(); camadas(); mapa(); painelUF(); regioes(); avisos(); segFogo(); fogo(); reservatorios(); setores(); boletins(); fontes(); statusVivo();
 vivoAvisos(); vivoCapitais(); iniciarKepler();
 const poupar = navigator.connection && navigator.connection.saveData;
 if (!poupar) setTimeout(vivoFocos, 2500);

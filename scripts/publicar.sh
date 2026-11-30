@@ -9,6 +9,7 @@ NOME="$(git config user.name || echo monitor-el-nino)"
 EMAIL="$(git config user.email || echo actions@users.noreply.github.com)"
 rm -rf _pub && mkdir -p _pub/historico
 cp site/index.html site/dados.json _pub/
+[ -f site/pacifico.png ] && cp site/pacifico.png _pub/
 cp dados/historico/*.json _pub/historico/
 touch _pub/.nojekyll
 cd _pub

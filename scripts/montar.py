@@ -10,6 +10,7 @@ Uso: python3 scripts/montar.py
 """
 import base64
 import json
+import shutil
 import sys
 from pathlib import Path
 
@@ -61,6 +62,9 @@ def main() -> int:
         html = html.replace(marca, valor)
     (site / "index.html").write_text(html, "utf-8")
     (site / "dados.json").write_text(bruto, "utf-8")
+    pacifico = RAIZ / "dados" / "pacifico.png"   # imagem diária da NOAA (fora do git)
+    if pacifico.exists():
+        shutil.copyfile(pacifico, site / "pacifico.png")
     kb = (site / "index.html").stat().st_size / 1024
     print(f"site/index.html gravado ({kb:.0f} kB) — dados de {dados['atual']['gerado_em']}, análise de {dados['analise']['data']}")
     return 0

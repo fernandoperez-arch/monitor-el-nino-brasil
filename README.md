@@ -10,7 +10,8 @@ Painel público, em um único arquivo HTML, que acompanha os impactos e riscos d
 
 | Bloco | Fonte | Atualização |
 |---|---|---|
-| Temperatura do Pacífico (ONI e Niño 3.4 semanal) | NOAA/CPC | coleta diária |
+| Temperatura do Pacífico (ONI e Niño 3.4 semanal) | NOAA/CPC | a cada coleta |
+| Mapa do Pacífico com as regiões Niño | NOAA Coral Reef Watch (imagem diária) | a cada coleta (baixa no máximo a cada 6 h) |
 | Avisos meteorológicos ativos | INMET (Alert-AS) | coleta diária e ao vivo no navegador, a cada 10 min |
 | Focos de fogo (satélite de referência AQUA) | INPE, Programa Queimadas | coleta diária e ao vivo (dia corrente, parcial) |
 | Energia armazenada nos reservatórios | ONS, Dados Abertos | coleta diária |
@@ -18,6 +19,8 @@ Painel público, em um único arquivo HTML, que acompanha os impactos e riscos d
 | Boletins do Painel El Niño 2026-2027 | Cemaden (RSS) | coleta diária |
 | Estresse hídrico estrutural por estado | AdaptaBrasil/MCTI (pasta `plataforma-hidro-brasil`) | base fixa, 2020 |
 | Impactos por região e setor, leitura do dia | curadoria dos boletins oficiais | rotina diária (análise) |
+| Camadas do mapa por setor (agropecuária, saúde, territórios) | `mapa_setores` em `dados/curadoria.json`, conforme os documentos oficiais | a cada boletim novo |
+| Camada "Água e energia" | ONS, por subsistema | a cada coleta |
 
 ## Estrutura
 

@@ -5,3 +5,6 @@ __pycache__/
 # PDFs de referência são de terceiros e pesados: ficam só na máquina local
 Referencias/*.pdf
 _pub/
+# Imagem diária da NOAA: vai só para o ramo gh-pages
+dados/pacifico.png
+site/pacifico.png

@@ -25,7 +25,7 @@ Tudo roda no GitHub. O GitHub Actions coleta de hora em hora e publica `index.ht
    - MAPA El Niño Agro: https://www.gov.br/agricultura/pt-br/campanhas/el-nino-agro/el-nino-agro/
    - OMM: https://wmo.int/news/media-centre (comunicados sobre El Niño)
    - INMET, ANA (Monitor de Secas), SGB (SACE), Defesa Civil (S2iD), Ministério da Saúde, Conab, quando houver novidade
-4. Se saiu boletim novo, atualize `dados/curadoria.json` (previsão sazonal, regiões, setores, indicadores), mantendo fonte e data em cada item e ajustando `atualizado_em`.
+4. Se saiu boletim novo, atualize `dados/curadoria.json` (previsão sazonal, regiões, setores, indicadores), mantendo fonte e data em cada item e ajustando `atualizado_em`. Revise também `mapa_setores` (classificação dos estados por setor no mapa): só classifique um estado se o documento o citar, ou citar a região dele, e mantenha a nota com a fonte.
 5. Escreva `dados/analise.json` com a leitura do dia: `data`, `titulo`, `resumo`, `pontos` (3 a 5 itens com `tema` e `texto`) e `acompanhar`. Compare com ontem e com a semana anterior; diga o que mudou. Só números que estão nos dados ou nos boletins.
 6. Salve o mesmo conteúdo em `analises/AAAA-MM-DD.md`, com uma seção "Mudanças na curadoria" e outra "Pendências".
 7. `python3 scripts/montar.py` e confira que `site/index.html` foi gravado.
