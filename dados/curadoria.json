@@ -257,17 +257,27 @@
     }
   ],
   "omm": {
-    "titulo": "OMM: El Niño deve se tornar muito forte e elevar o risco de extremos até 2027",
-    "data": "2026-09-03",
-    "url": "https://wmo.int/news/media-centre/el-nino-set-become-very-strong-raising-risks-of-extreme-weather-2027",
+    "titulo": "OMM: El Niño muito forte deve ser o mais intenso do registro até dezembro",
+    "data": "2026-11-09",
+    "url": "https://wmo.int/news/media-centre/state-of-climate-2026-gives-new-meaning-phrase-charts",
     "pontos": [
-      "Probabilidade próxima de 100% de o El Niño persistir até fevereiro de 2027",
-      "Pico esperado no fim de 2026, com impactos climáticos avançando por 2027",
-      "Temperatura abaixo da superfície do oceano chegou a mais de 8 °C acima da média em julho e agosto",
-      "A força do evento, sozinha, não determina a gravidade dos impactos em cada país ou região"
+      "El Niño vem se intensificando desde agosto e a expectativa é de que seja o mais forte do registro até dezembro",
+      "Temperatura média global de janeiro a setembro de 2026 ficou cerca de 1,47 °C (± 0,13 °C) acima da média de 1850–1900",
+      "El Niño costuma elevar a média global anual em 0,1 °C a 0,2 °C, com efeito maior no ano seguinte ao seu desenvolvimento",
+      "A Organização Mundial da Saúde classificou, pela primeira vez, os impactos esperados na saúde como emergência de saúde",
+      "Previsão de 08/10/2026: anomalia média do Niño 3.4 de cerca de +3,7 °C em out–dez (base 1993–2009), acima do recorde anterior de +2,6 °C (nov/2015–jan/2016)",
+      "O relatório usa dados até setembro de 2026 e não reflete os impactos mais recentes do El Niño"
     ]
   },
   "referencias": [
+    {
+      "nome": "OMM — State of the Climate Update 2026 (comunicado de 09/11/2026)",
+      "url": "https://wmo.int/news/media-centre/state-of-climate-2026-gives-new-meaning-phrase-charts"
+    },
+    {
+      "nome": "OMM — Global Seasonal Climate Update (comunicado de 08/10/2026)",
+      "url": "https://wmo.int/news/media-centre/sea-surface-temperatures-reflect-strengthening-el-nino"
+    },
     {
       "nome": "OMM — El Niño/La Niña Update (comunicado de 03/09/2026)",
       "url": "https://wmo.int/news/media-centre/el-nino-set-become-very-strong-raising-risks-of-extreme-weather-2027"
@@ -331,6 +341,14 @@
     {
       "nome": "NOAA/CPC — Índices ENOS",
       "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/"
+    },
+    {
+      "nome": "CPTEC/INPE, INMET e FUNCEME — Nota técnica de previsão climática sazonal DJF 2026/27 (26/11/2026)",
+      "url": "https://ftp.cptec.inpe.br/clima/nota_tecnica/2026/Nota_Tecnica_DJF2026.pdf"
+    },
+    {
+      "nome": "INMET — Dezembro: como será o clima no Brasil? (27/11/2026)",
+      "url": "https://portal.inmet.gov.br/noticias"
     }
   ],
   "mapa_setores": {
