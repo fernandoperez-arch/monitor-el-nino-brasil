@@ -1,0 +1,47 @@
+# Coleta de hora em hora e publicação no GitHub Pages (ramo gh-pages).
+#
+# O ramo main guarda o projeto; este fluxo não escreve nele. A cada hora ele
+# coleta as fontes, remonta o painel e publica index.html + dados.json no
+# gh-pages. O site do Netlify lê esse dados.json ao abrir, então fica atualizado
+# sem precisar ser republicado. A "Leitura do dia" e a curadoria vêm do main,
+# atualizadas pela rotina das 11h.
+name: Coleta horária
+
+on:
+  schedule:
+    - cron: "17 * * * *"   # todo minuto 17 (o início da hora costuma atrasar no GitHub)
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: coleta
+  cancel-in-progress: false
+
+jobs:
+  coletar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Recuperar histórico e cache de focos já publicados
+        run: |
+          if git fetch --depth 1 origin gh-pages 2>/dev/null; then
+            git archive FETCH_HEAD historico | tar -x -C dados || true
+            git archive FETCH_HEAD pacifico.png | tar -x -C dados || true
+          fi
+      - name: Coletar e montar
+        run: sh scripts/atualizar.sh
+      - name: Publicar
+        env:
+          PUB_URL: https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git
+        run: |
+          git config user.name "monitor-el-nino"
+          git config user.email "actions@users.noreply.github.com"
+          sh scripts/publicar.sh
