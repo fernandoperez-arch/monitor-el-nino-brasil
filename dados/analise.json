@@ -1,33 +1,34 @@
 {
-  "data": "2026-11-30",
-  "titulo": "El Niño segue no patamar mais alto da série semanal; previsão para o verão repete seca ao norte e chuva ao sul",
-  "resumo": "Os dados da coleta das 11h10 são os mesmos da leitura desta manhã. A novidade está nas previsões: a nota técnica do CPTEC/INPE, do INMET e da FUNCEME para dezembro a fevereiro, de 26/11, mantém o padrão típico de El Niño.",
+  "data": "2026-12-01",
+  "titulo": "Focos de fogo seguem em alta no Pará e no Maranhão; avisos de tempestade se concentram no Sul",
+  "resumo": "O oceano não teve dado novo desde ontem: a última semana publicada pela NOAA segue sendo a de 25/11. Mudaram os focos de fogo, com 10.773 em sete dias, e os avisos do INMET, que agora têm três de Perigo, todos no Sul. Nenhum boletim oficial novo sobre El Niño foi publicado desde ontem.",
   "pontos": [
     {
       "tema": "Oceano",
-      "texto": "A anomalia semanal na região Niño 3.4 está em +3,4 °C (semana de 25/11), contra +3,3 °C na semana anterior e +3,2 °C em 11/11. O índice trimestral ONI está em 2,46 (ago–out), perto do recorde trimestral de 2,59 (nov–jan de 2015-16). Fonte: NOAA/CPC."
-    },
-    {
-      "tema": "Previsão para o verão",
-      "texto": "A nota técnica de 26/11 indica, para dezembro a fevereiro, maior probabilidade de chuva acima da faixa normal no centro-sul e abaixo em grande parte do Norte, do Nordeste e de Mato Grosso, com incerteza maior em parte do Sudeste. Temperatura acima da faixa normal em grande parte do país, exceto no Rio Grande do Sul. A nota destaca a combinação de pouca chuva e calor entre Amazonas e Pará. Fonte: CPTEC/INPE, INMET e FUNCEME."
+      "texto": "Sem atualização desde ontem. A anomalia semanal na região Niño 3.4 está em +3,4 °C (semana de 25/11), e o ONI em 2,46 (ago–out), perto do recorde trimestral de 2,59 (nov–jan de 2015-16). Fonte: NOAA/CPC."
     },
     {
       "tema": "Fogo",
-      "texto": "Foram 9.783 focos pelo satélite de referência nos sete dias de 23 a 29/11, 34% acima dos sete dias anteriores (7.303). Pará (3.694) e Maranhão (2.696) somam 65% do total; a Amazônia responde por 5.595 focos. Em 29/11 foram 1.029 focos, 386 deles no Maranhão. Fonte: INPE, Programa Queimadas."
+      "texto": "Foram 10.773 focos pelo satélite de referência nos sete dias de 24 a 30/11, 42% acima dos sete dias anteriores (7.606). Ontem a soma de sete dias era 9.783. Pará (4.635) e Maranhão (2.726) somam 68% do total; a Amazônia responde por 6.719 focos. Em 30/11 foram 1.610 focos, 1.174 deles no Pará e 256 no Amapá. Fonte: INPE, Programa Queimadas."
     },
     {
       "tema": "Tempo severo",
-      "texto": "O INMET mantém seis avisos ativos. O mais grave é de Perigo para tempestade em Mato Grosso do Sul, Paraná, Santa Catarina e Rio Grande do Sul em 1º/12 (750 municípios). Já há aviso de Perigo Potencial para tempestade em 2/12 em dez estados do Centro-Sul e em Rondônia (2.675 municípios). No Nordeste, aviso de baixa umidade em oito estados (609 municípios)."
+      "texto": "O INMET mantém seis avisos ativos, agora com três de Perigo, contra um ontem. Hoje (1º/12), Perigo para tempestade no Paraná, em Santa Catarina e no Rio Grande do Sul (692 municípios). Em 2/12, Perigo para tempestade em Santa Catarina e no Rio Grande do Sul até as 8h (432 municípios) e para ventos costeiros nos mesmos estados até 3/12 (67 municípios). Há ainda avisos de Perigo Potencial para tempestade hoje e amanhã (2.130 e 2.438 municípios) e para chuvas intensas em 3/12 em 15 estados (2.335 municípios). O aviso de baixa umidade no Nordeste não consta mais da lista. Fonte: INMET."
     },
     {
       "tema": "Reservatórios",
-      "texto": "Sem dado novo: o ONS segue com a posição de 28/11. Norte em 50,8% (61,8% há 30 dias), Nordeste em 58,6% (62,4%), Sul em 81,7% (79,8%) e Sudeste/Centro-Oeste em 56,9% (54,9% há 30 dias e 41,8% há um ano)."
+      "texto": "Posição do ONS de 29/11: Norte em 50,8% (61,4% há 30 dias), Nordeste em 58,5% (62,3%), Sul em 82,0% (79,4%) e Sudeste/Centro-Oeste em 57,2% (54,9% há 30 dias e 41,7% há um ano). O SIN está em 58,8%. Em relação à posição de 28/11, as variações foram de até 0,3 ponto. Fonte: ONS."
+    },
+    {
+      "tema": "Previsão",
+      "texto": "Segue valendo a nota técnica do CPTEC/INPE, do INMET e da FUNCEME de 26/11 para dezembro a fevereiro: chuva acima da faixa normal mais provável no centro-sul e abaixo em grande parte do Norte, do Nordeste e de Mato Grosso, com calor acima do normal em grande parte do país. O Boletim nº 06 do Painel El Niño (Cemaden) ainda não saiu; o último é o nº 05, de 29/10."
     }
   ],
   "acompanhar": [
-    "Boletim nº 06 do Painel El Niño: o nº 05 saiu em 29/10 e o seguinte ainda não foi publicado",
-    "Tempestades previstas para o Centro-Sul em 1º e 2/12",
-    "Se a alta de focos no Pará e no Maranhão persiste em dezembro, com previsão de pouca chuva e calor entre Amazonas e Pará",
-    "Próxima atualização semanal do Niño 3.4 (NOAA/CPC) e posição dos reservatórios após 28/11"
+    "Tempestades e ventos costeiros no Sul em 1º e 2/12 e chuvas intensas em 15 estados em 3/12",
+    "Focos no Pará, no Maranhão e no Amapá na primeira semana de dezembro",
+    "Boletim nº 06 do Painel El Niño (Cemaden)",
+    "Nova semana do Niño 3.4 pela NOAA/CPC, que segue na de 25/11",
+    "Tempo nas capitais: o Open-Meteo falhou na coleta das 11h (HTTP 503) e o painel mantém os dados de 30/11"
   ]
 }
