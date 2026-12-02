@@ -1,17 +1,17 @@
 {
   "_nota": "Conteúdo editorial extraído dos boletins oficiais. A rotina diária revisa este arquivo sempre que sai um boletim novo. Todo número carrega fonte e data de referência.",
-  "atualizado_em": "2026-11-30",
+  "atualizado_em": "2026-12-02",
   "previsao_sazonal": {
-    "periodo": "novembro/2026 a janeiro/2027",
-    "fonte": "Painel El Niño 2026-2027, Boletim nº 05 (INMET, INPE, ANA, Cemaden, SGB, SEDEC, Censipam)",
-    "url": "https://www.gov.br/cemaden/pt-br/assuntos/monitoramento/el-nino/boletim-do-painel-el-nino-ndeg-05-outubro-de-2026-potenciais-impactos-e-orientacoes",
-    "data": "2026-10-29",
+    "periodo": "dezembro/2026 a fevereiro/2027",
+    "fonte": "Painel El Niño 2026-2027, Boletim nº 06 (INMET, INPE, ANA, Cemaden, SGB, SEDEC, Censipam), com a previsão conjunta CPTEC/INMET/FUNCEME",
+    "url": "https://dataserver.cptec.inpe.br/dataserver_diptc/web/Painel-Elnino/2026-2027/Painel-El-Ni%c3%b1o-06-novembro-2026.pdf",
+    "data": "2026-12-02",
     "aviso": "Tendência por região, como descrita no boletim. Não é previsão por estado.",
     "regioes": {
       "Norte": {
         "chuva": -2,
-        "chuva_txt": "Abaixo da média em grande parte",
-        "temp_txt": "Acima do normal, sobretudo aqui"
+        "chuva_txt": "Abaixo da média em grande parte (alta probabilidade)",
+        "temp_txt": "Acima do normal"
       },
       "Nordeste": {
         "chuva": -1,
@@ -20,18 +20,18 @@
       },
       "Centro-Oeste": {
         "chuva": 0,
-        "chuva_txt": "Mista: acima em partes, abaixo em outras",
+        "chuva_txt": "Mista: acima em parte, abaixo em outras",
         "temp_txt": "Acima do normal"
       },
       "Sudeste": {
         "chuva": 1,
-        "chuva_txt": "Acima da média em partes",
+        "chuva_txt": "Entre a normalidade e acima da média",
         "temp_txt": "Acima do normal"
       },
       "Sul": {
         "chuva": 2,
-        "chuva_txt": "Acima da média",
-        "temp_txt": "Abaixo do normal no RS"
+        "chuva_txt": "Entre a normalidade e acima da média",
+        "temp_txt": "Abaixo do normal no centro e sul do RS"
       }
     }
   },
@@ -40,23 +40,23 @@
       "nome": "Norte",
       "ameaca": "Seca, rios baixos e fogo",
       "nivel": 3,
-      "resumo": "Chuva abaixo da média e calor mantêm a seca em avanço em Roraima e no Amazonas e sustentam o risco de fogo no Pará, no Amapá e no Maranhão.",
+      "resumo": "Chuva abaixo da média e calor agravam a seca: a área com seca grave passou de 8% para 29% da região entre setembro e outubro, e a vazante se prolonga nos rios Purus, Madeira e Solimões.",
       "sinais": [
-        "Bacias dos rios Branco e Negro com níveis baixos e previsão de pouca chuva, especialmente em Roraima",
-        "70 polos de saúde indígena em Seca Severa, cerca de 86 mil pessoas potencialmente afetadas",
-        "1.821 localidades com prioridade operacional alta ou muito alta de logística; em 365 rotas o deslocamento passa de 24 horas, todas fluviais",
-        "307 municípios do país em Alerta Alto de fogo no trimestre, concentrados no Pará, no Amapá e no Maranhão"
+        "Bacias dos rios Branco e Negro com níveis baixos e previsão de pouca chuva, especialmente em Roraima (Painel El Niño nº 06)",
+        "64 polos de saúde indígena em Seca Severa ou Extrema, em RR, AM e AP, com cerca de 87 mil pessoas potencialmente afetadas (nov/2026, dados parciais)",
+        "3.270 localidades com prioridade logística alta ou muito alta em 18/11 (eram 1.821 em 23/10); 695 rotas passam de 24 horas, todas fluviais (Censipam)",
+        "Faixa do sudeste de Roraima ao leste do Amapá passou de seca fraca para grave entre setembro e outubro (Monitor de Secas/ANA)"
       ]
     },
     {
       "nome": "Nordeste",
       "ameaca": "Seca e baixa nos açudes",
       "nivel": 3,
-      "resumo": "A seca se intensifica no leste da região, com áreas pontuais em Seca Excepcional em Alagoas, Bahia, Sergipe e Pernambuco.",
+      "resumo": "Região com a seca mais grave do país: seca extrema em 4% da área em outubro e impactos de curto e longo prazo na maior parte do território.",
       "sinais": [
-        "Área com seca grave subiu de 16% para 28% da região entre agosto e setembro (Monitor de Secas/ANA)",
-        "103 açudes monitorados pela ANA abaixo de 20% do volume",
-        "Falta de chuva e calor dificultam lavouras de sequeiro, reduzem forragem e água para rebanhos",
+        "Seca grave em 16% da área da região e extrema em 4% (Monitor de Secas/ANA, outubro, via Painel El Niño nº 06)",
+        "102 de 389 açudes monitorados pela ANA abaixo de 20% em 25/11; reservatório equivalente em 43,1% (44,8% em 25/10)",
+        "10 Sistemas Hídricos Locais em Estado Hidrológico Vermelho (ANA, 25/11)",
         "Dengue: temporada 2026/27 pode ser mais intensa que 2025 na Paraíba, no Ceará e na Bahia (InfoDengue)"
       ]
     },
@@ -64,10 +64,10 @@
       "nome": "Centro-Oeste",
       "ameaca": "Calor e chuva irregular",
       "nivel": 2,
-      "resumo": "Temperaturas acima do normal e chuva mal distribuída: acima da média em partes, abaixo em outras.",
+      "resumo": "Calor acima do normal e boa umidade no solo favorecem soja, milho e pastagens; chuvas frequentes podem dificultar colheitas precoces e favorecer doenças fúngicas.",
       "sinais": [
-        "Fogo intensificado em Mato Grosso em outubro",
-        "Atraso de plantio no MATOPIBA por falta de chuva",
+        "Área com seca caiu de 28% para 12% da região entre setembro e outubro; seca moderada passou de 4% para 5% (Monitor de Secas/ANA)",
+        "Pantanal: menos água no solo limita a recuperação das pastagens nativas (Painel El Niño nº 06)",
         "Mato Grosso do Sul: semeadura da soja escalonada pela chuva mal distribuída (Conab, nov/2026)",
         "Dengue: Distrito Federal pode ter temporada mais intensa que 2025 (InfoDengue)"
       ]
@@ -76,24 +76,24 @@
       "nome": "Sudeste",
       "ameaca": "Chuva intensa e calor",
       "nivel": 2,
-      "resumo": "Chuva acima da média em partes da região e temperaturas acima do normal elevam o risco de tempestades, alagamentos e deslizamentos no verão.",
+      "resumo": "Chuva entre a normalidade e acima da média e calor acima do normal elevam o risco de tempestades, alagamentos e deslizamentos no verão.",
       "sinais": [
-        "Chuvas de setembro reduziram a área com seca moderada de 39% para 21% (Monitor de Secas/ANA)",
-        "Avisos de tempestade do INMET recorrentes nesta semana",
-        "Dengue: Minas Gerais pode ter temporada mais intensa que 2025 (InfoDengue)",
-        "Café e cana sob atenção por estresse térmico e hídrico (MAPA/Embrapa)"
+        "Área com seca moderada caiu de 21% para 14% entre setembro e outubro (Monitor de Secas/ANA)",
+        "Avisos de Perigo do INMET para tempestade em MG, RJ e SP em 2 e 3/12 (INMET, 2/12/2026)",
+        "Norte do Espírito Santo: restrição hídrica pode limitar café conilon, pimenta-do-reino e pastagens (Painel El Niño nº 06)",
+        "Dengue: Minas Gerais pode ter temporada mais intensa que 2025 (InfoDengue)"
       ]
     },
     {
       "nome": "Sul",
       "ameaca": "Chuva em excesso e cheias",
       "nivel": 3,
-      "resumo": "Chuva acima da média segue elevando os rios, com inundações em pontos das bacias do Uruguai, do Taquari e do Caí.",
+      "resumo": "Chuva acima da média segue elevando os rios, com inundações em pontos do rio Uruguai e cotas de alerta superadas no Taquari e no Jacuí.",
       "sinais": [
-        "Mais de 270 boletins de alerta hidrológico emitidos pelo SGB para a região em 2026",
-        "Umidade dificulta a colheita do trigo e a semeadura da soja no Rio Grande do Sul",
-        "Chuva intensa, alagamentos, vento forte e granizo causaram danos pontuais a lavouras (Conab, nov/2026)",
-        "Reservatórios do subsistema Sul acima de 80% da capacidade"
+        "Mais de 290 boletins de alerta hidrológico emitidos pelo SGB para a região em 2026",
+        "Rio Uruguai: acumulados acima de 350 mm no último mês e inundações em Iraí, Itapiranga, Porto Mauá, São Borja, Itaqui e Uruguaiana (SGB)",
+        "Chuva frequente pode dificultar a colheita de soja e milho precoces e aumentar doenças fúngicas (Painel El Niño nº 06)",
+        "Reservatórios de regularização do SIN na região em 80,1% em 24/11 (ANA)"
       ]
     }
   ],
@@ -102,16 +102,16 @@
       "setor": "Agropecuária",
       "itens": [
         {
-          "t": "Sul com excesso de chuva: dificuldade de colheita e secagem, risco de micotoxinas; favorece milho e pastagens.",
-          "f": "Painel El Niño nº 05; MAPA"
+          "t": "Sul e Sudeste: chuva frequente pode dificultar a colheita da soja precoce e aumentar doenças fúngicas; a boa umidade favorece as lavouras de verão.",
+          "f": "Painel El Niño nº 06"
         },
         {
-          "t": "Norte e Nordeste: sequeiro, forragem e água para rebanhos em risco; plantio atrasado no MATOPIBA.",
-          "f": "Painel El Niño nº 05"
+          "t": "Norte e Nordeste: restrição hídrica em RR, AP, partes do PA e TO e no semiárido; risco para a soja em floração no sul do MA e no sudoeste do PI.",
+          "f": "Painel El Niño nº 06"
         },
         {
-          "t": "380 municípios com algum nível de alerta de seca na agricultura familiar.",
-          "f": "Cemaden, out/2026"
+          "t": "317 municípios com algum nível de alerta de seca na agricultura familiar, 62 deles no nível Alerta.",
+          "f": "Cemaden, Alerta-ASAF, início de nov/2026"
         },
         {
           "t": "Estratégia do MAPA em três eixos: prevenção, mitigação operacional e transferência de risco (ZARC, Proagro e PSR).",
@@ -127,16 +127,16 @@
       "setor": "Água e energia",
       "itens": [
         {
-          "t": "Reservatórios do SIN em 65,9% em 23/10, segundo maior volume para a data desde 2015.",
-          "f": "Painel El Niño nº 05"
+          "t": "Reservatórios do SIN em 56% em 24/11, segundo maior volume para a data desde 2015.",
+          "f": "ANA, via Painel El Niño nº 06"
         },
         {
-          "t": "Nordeste: reservatório equivalente em 45,4% e 103 açudes abaixo de 20%.",
-          "f": "ANA, via Painel El Niño nº 05"
+          "t": "Nordeste: reservatório equivalente em 43,1% em 25/11 e 102 açudes abaixo de 20%.",
+          "f": "ANA, via Painel El Niño nº 06"
         },
         {
-          "t": "Amazônia: rios Branco e Negro em níveis baixos, com previsão de chuva abaixo da média.",
-          "f": "SGB/ANA, via Painel El Niño nº 05"
+          "t": "Amazônia: rios Branco e Negro em níveis baixos; vazante prolongada nos rios Purus, Madeira e Solimões.",
+          "f": "SGB/ANA, via Painel El Niño nº 06"
         },
         {
           "t": "Acompanhe ao lado a energia armazenada por subsistema, atualizada diariamente pelo ONS.",
@@ -169,16 +169,16 @@
       "setor": "Fogo",
       "itens": [
         {
-          "t": "Amazônia Legal: pico de eventos de fogo em setembro (12.659); outubro somou 11.662 até o dia 23.",
-          "f": "Painel El Niño nº 05"
+          "t": "Amazônia Legal: 7.726 eventos de fogo até 24/11, cerca de 33,7% abaixo do pico de outubro (11.662), mas acima da média histórica do mês.",
+          "f": "Painel El Niño nº 06"
         },
         {
-          "t": "Previsão do trimestre: 307 municípios em Alerta Alto e 464 em Alerta de risco de fogo.",
-          "f": "Cemaden, out/2026"
+          "t": "Previsão para dez–fev: 381 municípios em Alerta Alto e 379 em Alerta de risco de fogo.",
+          "f": "Cemaden, via Painel El Niño nº 06"
         },
         {
-          "t": "Tendência de redução em novembro, mas a chuva abaixo da média pode tornar a queda mais lenta.",
-          "f": "Painel El Niño nº 05"
+          "t": "Dezembro: a queda deve continuar, mas o risco segue elevado no arco leste (MA, TO e PA); em Roraima as queimadas podem aumentar de dezembro a abril.",
+          "f": "Painel El Niño nº 06"
         }
       ]
     },
@@ -186,12 +186,16 @@
       "setor": "Territórios e proteção social",
       "itens": [
         {
-          "t": "Assentamentos rurais em Seca Extrema passaram de 115 para 138.",
-          "f": "Cemaden, out/2026"
+          "t": "379 assentamentos em Seca Severa (339) ou Extrema (40), com cerca de 71 mil famílias.",
+          "f": "Cemaden, via Painel El Niño nº 06 (início de nov/2026)"
         },
         {
-          "t": "70 polos de saúde indígena em Seca Severa, principalmente em Roraima e no Amazonas.",
-          "f": "Painel El Niño nº 05"
+          "t": "64 polos de saúde indígena em Seca Severa ou Extrema: Roraima (47), Amazonas (15) e Amapá (2), cerca de 87 mil pessoas.",
+          "f": "Painel El Niño nº 06 (nov/2026, dados parciais)"
+        },
+        {
+          "t": "25 Unidades de Conservação federais em seca severa ou mais intensa; duas em Seca Extrema, em Roraima.",
+          "f": "Painel El Niño nº 06"
         },
         {
           "t": "12% dos CRAS analisados (273 de 2.277, em 806 municípios) estão dentro de áreas de risco de inundação ou deslizamento.",
@@ -209,29 +213,29 @@
       "rotulo": "Municípios em Seca Extrema",
       "valor": "68",
       "contexto": "eram 4 em agosto",
-      "fonte": "IIS-3 Cemaden, dados parciais de outubro",
+      "fonte": "IIS-3 Cemaden, dados parciais de outubro (Painel El Niño nº 05 e nº 06)",
       "data": "2026-10-29"
     },
     {
       "rotulo": "Municípios em Seca Severa",
       "valor": "232",
       "contexto": "eram 153 em agosto",
-      "fonte": "IIS-3 Cemaden, dados parciais de outubro",
+      "fonte": "IIS-3 Cemaden, dados parciais de outubro (Painel El Niño nº 05 e nº 06)",
       "data": "2026-10-29"
     },
     {
       "rotulo": "Municípios em Alerta Alto de fogo",
-      "valor": "307",
-      "contexto": "mais 464 em Alerta, para nov–jan",
-      "fonte": "Cemaden",
-      "data": "2026-10-29"
+      "valor": "381",
+      "contexto": "mais 379 em Alerta, para dez–fev",
+      "fonte": "Cemaden, via Painel El Niño nº 06",
+      "data": "2026-12-02"
     },
     {
       "rotulo": "Açudes abaixo de 20%",
-      "valor": "103",
-      "contexto": "monitorados pela ANA no Nordeste",
-      "fonte": "ANA",
-      "data": "2026-10-23"
+      "valor": "102",
+      "contexto": "de 389 monitorados pela ANA no Nordeste",
+      "fonte": "ANA, via Painel El Niño nº 06",
+      "data": "2026-11-25"
     }
   ],
   "orientacoes": [
@@ -270,6 +274,10 @@
     ]
   },
   "referencias": [
+    {
+      "nome": "Painel El Niño 2026-2027 — Boletim nº 06, novembro de 2026 (PDF, CPTEC/INPE, 02/12/2026)",
+      "url": "https://dataserver.cptec.inpe.br/dataserver_diptc/web/Painel-Elnino/2026-2027/Painel-El-Ni%c3%b1o-06-novembro-2026.pdf"
+    },
     {
       "nome": "OMM — State of the Climate Update 2026 (comunicado de 09/11/2026)",
       "url": "https://wmo.int/news/media-centre/state-of-climate-2026-gives-new-meaning-phrase-charts"
@@ -356,25 +364,25 @@
     "agro": {
       "rotulo": "Agropecuária",
       "aviso": "Estados classificados pelo que os documentos dizem da região ou do estado; não é avaliação de safra por município.",
-      "fonte": "Painel El Niño nº 05 (29/10/2026) e Conab, Boletim de Monitoramento Agrícola (nov/2026)",
+      "fonte": "Painel El Niño nº 05 (29/10/2026) e nº 06 (02/12/2026); Conab, Boletim de Monitoramento Agrícola (nov/2026)",
       "categorias": [
         {
           "id": "seca",
           "rotulo": "Falta de chuva e calor",
           "cor": "#eb6834",
-          "nota": "Dificuldade para lavouras de sequeiro, menos forragem e água para rebanhos (Painel El Niño nº 05, para Norte e Nordeste)."
+          "nota": "Restrição hídrica em RR, AP, partes do PA e TO e no semiárido; menos forragem e água para rebanhos (Painel El Niño nº 05 e nº 06, para Norte e Nordeste)."
         },
         {
           "id": "plantio",
-          "rotulo": "Atraso de plantio (MATOPIBA)",
+          "rotulo": "Risco à soja e ao plantio (MATOPIBA)",
           "cor": "#eda100",
-          "nota": "Falta de chuva e calor podem atrasar o plantio no MATOPIBA (Painel El Niño nº 05)."
+          "nota": "Risco de estresse hídrico para a soja em floração no sul do Maranhão e no sudoeste do Piauí (Painel El Niño nº 06); atraso de plantio no MATOPIBA apontado no nº 05."
         },
         {
           "id": "excesso",
           "rotulo": "Excesso de chuva e umidade",
           "cor": "#2a78d6",
-          "nota": "Umidade dificulta colheita do trigo e semeadura da soja; favorece milho e pastagens. Danos pontuais por chuva intensa e granizo (Painel El Niño nº 05; Conab, nov/2026)."
+          "nota": "Chuva frequente pode dificultar a colheita de soja e milho precoces e aumentar doenças fúngicas; no RS, menos radiação e temperaturas abaixo da média podem limitar o crescimento. Danos pontuais por chuva intensa e granizo (Painel El Niño nº 06; Conab, nov/2026)."
         },
         {
           "id": "irregular",
@@ -455,19 +463,19 @@
     "territorios": {
       "rotulo": "Territórios e proteção social",
       "aviso": "Estados citados nominalmente no boletim; a seca também avança em outras áreas do Norte e do Nordeste.",
-      "fonte": "Painel El Niño nº 05 (29/10/2026), com dados do IIS-3/Cemaden",
+      "fonte": "Painel El Niño nº 06 (02/12/2026), com dados do IIS-3/Cemaden",
       "categorias": [
         {
           "id": "excepcional",
           "rotulo": "Seca intensificada, com áreas em Seca Excepcional",
           "cor": "#b02a2a",
-          "nota": "A intensificação da seca se concentra neste estado, com áreas pontuais em Seca Excepcional, a classe mais grave do índice (Painel El Niño nº 05)."
+          "nota": "Intensificação da seca concentrada em AL, BA, SE e PE; áreas pontuais em Seca Excepcional, a classe mais grave do índice, em AL, BA e SE (Painel El Niño nº 06)."
         },
         {
           "id": "indigena",
-          "rotulo": "Aumento da seca; polos de saúde indígena em Seca Severa",
+          "rotulo": "Aumento da seca; polos de saúde indígena em Seca Severa ou Extrema",
           "cor": "#eb6834",
-          "nota": "Aumento expressivo da seca; 70 polos de saúde indígena em Seca Severa, principalmente em Roraima e no Amazonas, com cerca de 86 mil pessoas potencialmente afetadas (Painel El Niño nº 05)."
+          "nota": "64 polos de saúde indígena em Seca Severa ou Extrema: RR (47), AM (15) e AP (2), com cerca de 87 mil pessoas potencialmente afetadas (Painel El Niño nº 06, dados parciais de novembro)."
         }
       ],
       "ufs": {
@@ -476,7 +484,8 @@
         "SE": "excepcional",
         "PE": "excepcional",
         "RR": "indigena",
-        "AM": "indigena"
+        "AM": "indigena",
+        "AP": "indigena"
       }
     }
   }
