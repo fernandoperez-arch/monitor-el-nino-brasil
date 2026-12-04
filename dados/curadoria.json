@@ -1,6 +1,6 @@
 {
   "_nota": "Conteúdo editorial extraído dos boletins oficiais. A rotina diária revisa este arquivo sempre que sai um boletim novo. Todo número carrega fonte e data de referência.",
-  "atualizado_em": "2026-12-02",
+  "atualizado_em": "2026-12-04",
   "previsao_sazonal": {
     "periodo": "dezembro/2026 a fevereiro/2027",
     "fonte": "Painel El Niño 2026-2027, Boletim nº 06 (INMET, INPE, ANA, Cemaden, SGB, SEDEC, Censipam), com a previsão conjunta CPTEC/INMET/FUNCEME",
@@ -261,22 +261,26 @@
     }
   ],
   "omm": {
-    "titulo": "OMM: El Niño muito forte deve ser o mais intenso do registro até dezembro",
-    "data": "2026-11-09",
-    "url": "https://wmo.int/news/media-centre/state-of-climate-2026-gives-new-meaning-phrase-charts",
+    "titulo": "OMM: El Niño mais forte desde 1950 deve durar até pelo menos março de 2027",
+    "data": "2026-12-03",
+    "url": "https://wmo.int/news/media-centre/record-breaking-el-nino-set-continue-until-least-march-2027",
     "pontos": [
-      "El Niño vem se intensificando desde agosto e a expectativa é de que seja o mais forte do registro até dezembro",
-      "Temperatura média global de janeiro a setembro de 2026 ficou cerca de 1,47 °C (± 0,13 °C) acima da média de 1850–1900",
-      "El Niño costuma elevar a média global anual em 0,1 °C a 0,2 °C, com efeito maior no ano seguinte ao seu desenvolvimento",
-      "A Organização Mundial da Saúde classificou, pela primeira vez, os impactos esperados na saúde como emergência de saúde",
-      "Previsão de 08/10/2026: anomalia média do Niño 3.4 de cerca de +3,7 °C em out–dez (base 1993–2009), acima do recorde anterior de +2,6 °C (nov/2015–jan/2016)",
-      "O relatório usa dados até setembro de 2026 e não reflete os impactos mais recentes do El Niño"
+      "Segundo a OMM, é o El Niño mais forte desde o início dos registros modernos, em 1950; o pico é previsto para dez–jan",
+      "Probabilidade de condições de El Niño próxima de 100% até março de 2027, de 90% em fev–abr e de 80% em mar–mai de 2027",
+      "Anomalia média prevista de 3,6 °C no Pacífico equatorial central e leste em dez/2026–fev/2027 (cerca de 3,7 °C em dezembro, 3,8 °C em janeiro e 3,4 °C em fevereiro)",
+      "Para dez–fev: chuva abaixo do normal provável no norte da América do Sul, em especial na bacia amazônica, onde a OMM registra aumento do fogo; chuva acima da média provável no sudeste da América do Sul",
+      "Temperatura acima do normal provável em quase todas as áreas continentais em dez–fev",
+      "Estimativa preliminar da FAO e do PMA citada pela OMM: 49 milhões de pessoas a mais em insegurança alimentar aguda até o fim de 2027"
     ]
   },
   "referencias": [
     {
       "nome": "Painel El Niño 2026-2027 — Boletim nº 06, novembro de 2026 (PDF, CPTEC/INPE, 02/12/2026)",
       "url": "https://dataserver.cptec.inpe.br/dataserver_diptc/web/Painel-Elnino/2026-2027/Painel-El-Ni%c3%b1o-06-novembro-2026.pdf"
+    },
+    {
+      "nome": "OMM — El Niño/La Niña Update (comunicado de 03/12/2026)",
+      "url": "https://wmo.int/news/media-centre/record-breaking-el-nino-set-continue-until-least-march-2027"
     },
     {
       "nome": "OMM — State of the Climate Update 2026 (comunicado de 09/11/2026)",

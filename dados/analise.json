@@ -1,34 +1,34 @@
 {
-  "data": "2026-12-02",
-  "titulo": "Sai o Boletim nº 06 do Painel El Niño: 79% de chance de evento muito forte em dez–fev; NOAA revisa o ONI para 2,51",
-  "resumo": "O Boletim nº 06 do Painel El Niño, publicado hoje pelo CPTEC/INPE, mantém chuva entre a normalidade e acima da média no Sul e no Sudeste e abaixo da média no Norte e em áreas do Nordeste até fevereiro. A NOAA revisou o ONI de ago–out de 2,46 para 2,51. Os focos de fogo em sete dias caíram para 8.835, e os avisos de Perigo do INMET para tempestade agora incluem o Sudeste e o Mato Grosso do Sul.",
+  "data": "2026-12-04",
+  "titulo": "ONI de set–nov chega a 2,73, acima do recorde de 2015-16; OMM prevê El Niño até pelo menos março de 2027",
+  "resumo": "A NOAA publicou o ONI de set–nov: 2,73, acima do recorde trimestral anterior de 2,59 (nov–jan de 2015-16). Em comunicado de 3/12, a OMM classifica o evento como o mais forte desde 1950 e dá probabilidade próxima de 100% de El Niño até março de 2027. Os focos de fogo em sete dias caíram para 7.897, e o INMET prevê chuva em todos os estados do Norte até 7/12.",
   "pontos": [
     {
       "tema": "Oceano",
-      "texto": "A NOAA revisou o ONI de ago–out de 2,46 para 2,51, a 0,08 do recorde trimestral de 2,59 (nov–jan de 2015-16). A anomalia semanal na região Niño 3.4 segue em +3,4 °C, ainda na semana de 25/11. O Boletim nº 06 cita a previsão do CPC/NOAA: 79% de probabilidade de El Niño muito forte e 19% de forte em dez–fev, com transição para a neutralidade esperada em abr–jun de 2027. Fontes: NOAA/CPC; Painel El Niño nº 06."
+      "texto": "O ONI de set–nov ficou em 2,73, ante 2,51 em ago–out, e supera o recorde trimestral anterior de 2,59 (nov–jan de 2015-16). A anomalia semanal na região Niño 3.4 segue em +3,4 °C, ainda na semana de 25/11. A OMM (3/12) prevê pico em dez–jan, probabilidade próxima de 100% de El Niño até março de 2027, 90% em fev–abr e 80% em mar–mai, e anomalia média de 3,6 °C no Pacífico central e leste em dez–fev. O INMET (2/12) registrou recorde de anomalia na região Niño 1+2 na última semana de novembro. Fontes: NOAA/CPC; OMM; INMET."
     },
     {
       "tema": "Fogo",
-      "texto": "Foram 8.835 focos pelo satélite de referência nos sete dias de 25/11 a 1º/12, contra 10.773 na soma de ontem (24 a 30/11) e 8.932 nos sete dias anteriores (18 a 24/11). Pará (4.031) e Maranhão (1.776) somam 66% do total; a Amazônia responde por 5.642 focos. Em 1º/12 foram 633 focos, 238 deles no Maranhão. O Boletim nº 06 registra 7.726 eventos de fogo na Amazônia Legal em novembro até o dia 24, abaixo do pico de outubro (11.662) mas acima da média histórica do mês, e prevê risco elevado no arco leste (MA, TO e PA) em dezembro. Fontes: INPE, Programa Queimadas; Painel El Niño nº 06."
+      "texto": "Foram 7.897 focos pelo satélite de referência nos sete dias de 27/11 a 3/12, contra 8.835 de 25/11 a 1º/12 (análise de 2/12) e 9.788 de 20 a 26/11. Pará (3.223) e Maranhão (1.829) somam 64% do total; a Amazônia responde por 4.902 focos. Amapá (648) e Ceará (557) vêm em seguida. Em 3/12 foram 645 focos, 430 deles no Pará. O INMET prevê pancadas de chuva em todos os estados do Norte de 3/12 até pelo menos 7/12, inclusive em Roraima, no Amapá e no norte do Pará. Fontes: INPE, Programa Queimadas; INMET."
     },
     {
       "tema": "Tempo severo",
-      "texto": "O INMET tem oito avisos ativos, três de Perigo. Hoje (2/12), Perigo para tempestade em MG, MS, PR, RJ, SC e SP (1.514 municípios) e para ventos costeiros no RS e em SC até as 18h (50 municípios). Em 3/12, Perigo para tempestade em ES, MG, RJ e SP (500 municípios). Há avisos de Perigo Potencial para tempestade de hoje a 4/12, este último em 17 estados e no DF (2.284 municípios). O aviso de chuvas intensas para 3/12 não consta mais da lista. Fonte: INMET."
+      "texto": "O INMET lista 12 avisos, quatro de Perigo. Hoje (4/12), Perigo para tempestade no AC, AM, MT, PA e RO (94 municípios). Em 5/12, Perigo para tempestade em GO, MG, MS, RJ e SP (813 municípios) e para chuvas intensas no AM e em RR (46 municípios). Em 6/12, Perigo para tempestade em MG, MS, PR, RJ, SC e SP (1.256 municípios). Há aviso de baixa umidade no RS (95 municípios) até as 18h de 5/12. Fonte: INMET."
     },
     {
       "tema": "Água e reservatórios",
-      "texto": "Posição do ONS de 30/11: Norte em 50,6% (61,2% há 30 dias), Nordeste em 58,5% (62,2%), Sul em 82,3% (79,4%) e Sudeste/Centro-Oeste em 57,4% (54,9% há 30 dias e 41,6% há um ano); SIN em 59,0%. Em relação a 29/11, as variações foram de até 0,3 ponto. Segundo a ANA, citada no Boletim nº 06, o reservatório equivalente do Nordeste estava em 43,1% em 25/11 (44,8% em 25/10) e 102 de 389 açudes estavam abaixo de 20%. Fontes: ONS; ANA via Painel El Niño nº 06."
+      "texto": "Posição do ONS de 2/12: Norte em 50,0% (61,0% há 30 dias), Nordeste em 57,5% (62,0%), Sul em 83,9% (80,0%) e Sudeste/Centro-Oeste em 57,8% (55,2% há 30 dias e 41,1% há um ano); SIN em 59,1%. Desde 30/11, o Nordeste perdeu 1,0 ponto e o Norte 0,6; o Sul ganhou 1,6. Fonte: ONS."
     },
     {
-      "tema": "Seca e territórios",
-      "texto": "No Norte, a área com seca grave passou de 8% para 29% entre setembro e outubro; o Nordeste tem seca extrema em 4% da área (Monitor de Secas). Em novembro, 64 polos de saúde indígena estavam em Seca Severa ou Extrema (RR 47, AM 15, AP 2), com cerca de 87 mil pessoas, e 379 assentamentos estavam em Seca Severa ou Extrema, com cerca de 71 mil famílias. Na Amazônia, 3.270 localidades tinham prioridade logística alta ou muito alta em 18/11, ante 1.821 em 23/10. Fonte: Painel El Niño nº 06 (ANA, Cemaden, Censipam)."
+      "tema": "Cenário global",
+      "texto": "Para dez–fev, a OMM indica chuva abaixo do normal provável no norte da América do Sul, em especial na bacia amazônica, e acima da média no sudeste do continente, em linha com o Boletim nº 06 do Painel El Niño. A OMM cita estimativa preliminar da FAO e do PMA de 49 milhões de pessoas a mais em insegurança alimentar aguda no mundo até o fim de 2027. Fonte: OMM (3/12/2026)."
     }
   ],
   "acompanhar": [
-    "Tempestades no Sudeste, no Paraná, em Santa Catarina e no Mato Grosso do Sul em 2 e 3/12",
-    "Focos no Maranhão, no Tocantins e no Pará, que o Boletim nº 06 aponta como arco de risco elevado em dezembro",
-    "1ª Reunião da Sala de Crise da Região Norte da ANA, em 4/12",
-    "ONI de set–nov e nova semana do Niño 3.4 pela NOAA/CPC, que segue na de 25/11",
+    "Chuva no Norte até 7/12 e efeito sobre os focos no Pará, no Amapá e no Maranhão",
+    "Tempestades com aviso de Perigo no Sudeste, no Mato Grosso do Sul, em Goiás, no Paraná e em Santa Catarina em 5 e 6/12",
+    "Reservatórios do Norte e do Nordeste, em queda desde 30/11",
+    "Nova semana do Niño 3.4 pela NOAA/CPC, que segue na de 25/11",
     "Publicação do Boletim nº 06 na página do Painel El Niño do Cemaden"
   ]
 }
