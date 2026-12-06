@@ -1,29 +1,29 @@
 {
-  "data": "2026-12-05",
-  "titulo": "Reservatórios do Norte abaixo de 50%; avisos de Perigo para tempestade no Sudeste, no Sul e no Centro-Oeste neste fim de semana",
-  "resumo": "O ONI segue em 2,73 (set–nov) e a anomalia semanal na região Niño 3.4 continua em +3,4 °C, ainda na semana de 25/11. No ONS, o Norte ficou em 49,3% em 4/12, ante 60,0% há 30 dias. O INMET tem avisos de Perigo para tempestade em seis estados hoje e em seis amanhã, e prevê chuva persistente no Sudeste no fim de semana. Os focos de fogo de todos os satélites caíram para 7.201 em 4/12; o satélite de referência aparece com zero nesse dia, dado tratado como não consolidado.",
+  "data": "2026-12-06",
+  "titulo": "Norte segue em 49,3% nos reservatórios; avisos de Perigo para chuva hoje e tempestade amanhã em MS, PR e SP",
+  "resumo": "O ONI segue em 2,73 (set–nov) e a série semanal da NOAA continua na semana de 25/11, com +3,4 °C em Niño 3.4. No ONS, o Norte ficou em 49,3% em 5/12, mesmo valor de 4/12 e 1,5 ponto abaixo de 28/11. O INMET tem dois avisos de Perigo: chuvas intensas hoje em MS, PR e SP e tempestade amanhã em GO, MG, MS, PR e SP. No satélite de referência do INPE, 4/12 e 5/12 aparecem com zero focos e seguem tratados como não consolidados.",
   "pontos": [
     {
       "tema": "Oceano",
-      "texto": "Sem dado novo: ONI de set–nov em 2,73, acima do recorde trimestral anterior de 2,59 (nov–jan de 2015-16). A série semanal da NOAA segue na semana de 25/11, com +3,4 °C em Niño 3.4 e +5,9 °C em Niño 1+2; é a quarta coleta diária seguida sem semana nova. A OMM (3/12) mantém pico previsto em dez–jan e probabilidade próxima de 100% de El Niño até março de 2027. Fontes: NOAA/CPC; OMM."
+      "texto": "Sem dado novo: ONI de set–nov em 2,73, acima do recorde trimestral anterior de 2,59 (nov–jan de 2015-16). A série semanal da NOAA segue na semana de 25/11, com +3,4 °C em Niño 3.4 e +5,9 °C em Niño 1+2; é a quinta coleta diária seguida sem semana nova. A OMM não publicou comunicado depois do de 3/12, que prevê El Niño até pelo menos março de 2027. Fontes: NOAA/CPC; OMM."
     },
     {
       "tema": "Água e reservatórios",
-      "texto": "Posição do ONS de 4/12: Norte em 49,3% (60,0% há 30 dias e 56,9% há um ano), Nordeste em 57,9% (61,5% há 30 dias), Sul em 84,3% e Sudeste/Centro-Oeste em 58,2% (55,0% há 30 dias e 40,6% há um ano); SIN em 59,5%. De 30/11 a 4/12, o Norte perdeu 1,3 ponto e o Nordeste 0,6; o Sul ganhou 2,0 e o Sudeste/Centro-Oeste 0,8. Em 4/12, a ANA divulgou o informe Conjuntura dos Recursos Hídricos no Brasil 2026, que trata do El Niño entre os eventos de 2026. Fontes: ONS; ANA."
+      "texto": "Posição do ONS de 5/12: Norte em 49,3% (59,5% há 30 dias e 56,3% há um ano), Nordeste em 58,9% (61,3% há 30 dias e 44,5% há um ano), Sul em 85,1% e Sudeste/Centro-Oeste em 58,4% (55,1% há 30 dias e 40,4% há um ano); SIN em 59,8%. Em uma semana (28/11 a 5/12), o Norte perdeu 1,5 ponto; o Nordeste ganhou 0,4, o Sudeste/Centro-Oeste 1,5 e o Sul 3,4. O ONS revisou os valores de 4/12 do Nordeste (de 57,9% para 58,7%) e do Sul (de 84,3% para 84,5%). Fonte: ONS."
     },
     {
       "tema": "Tempo severo",
-      "texto": "O INMET lista 10 avisos, três de Perigo (eram 12 e quatro ontem). Hoje (5/12), Perigo para tempestade em GO, MG, MS, PR, RJ e SP (1.077 municípios) e para chuvas intensas no AM e em RR (46 municípios). Amanhã (6/12), Perigo para tempestade em MG, MS, PR, RJ, SC e SP (1.256 municípios). Há aviso de baixa umidade em BA, CE, PB, PE, PI e RN em 5 e 6/12 e no RS até as 18h de hoje. Em nota de 4/12, o INMET prevê chuva persistente com possibilidade de grandes acumulados no Sudeste no fim de semana e novas tempestades no Sul a partir de domingo. Fonte: INMET."
+      "texto": "O INMET lista 6 avisos, dois de Perigo (eram 10 e três ontem). Hoje (6/12), Perigo para chuvas intensas em MS, PR e SP (535 municípios), com chuva de 50 a 100 mm/dia e ventos de 60 a 100 km/h; amanhã (7/12), Perigo para tempestade em GO, MG, MS, PR e SP (623 municípios). Há Perigo Potencial para chuvas intensas hoje em 15 estados (3.083 municípios), para tempestade em 13 estados amanhã e em 18 estados e no DF na terça (8/12), e para baixa umidade hoje em BA, CE, PB, PE, PI e RN (595 municípios). Fonte: INMET."
     },
     {
       "tema": "Fogo",
-      "texto": "Somando todos os satélites, o INPE registrou 9.243 focos em 3/12 e 7.201 em 4/12, ante 19.783 em 2/12. No satélite de referência, 4/12 aparece com zero focos na coleta de hoje, o que não condiz com o total dos demais satélites; o dia é tratado como não consolidado e a soma de sete dias (5.989) não é comparada com a de ontem. Nos dias com dado (28/11 a 3/12), Pará (2.448) e Maranhão (1.226) seguem à frente, seguidos de Ceará (520) e Amapá (490). O INMET (3/12) previu chuva em todos os estados do Norte até 7/12. Fontes: INPE, Programa Queimadas; INMET."
+      "texto": "Somando todos os satélites, o INPE registrou 7.201 focos em 4/12 e 8.253 em 5/12, ante 19.844 em 28/11. No satélite de referência, 4/12 e 5/12 aparecem com zero focos, o que não condiz com o total dos demais satélites; os dois dias seguem como não consolidados e a soma de sete dias (5.312) não é comparada com a anterior. Nos dias com dado (29/11 a 3/12), Pará (2.089) e Maranhão (1.226) seguem à frente, seguidos de Amapá (479) e Ceará (389); por bioma, Amazônia (3.229), Cerrado (1.122) e Caatinga (849). Fonte: INPE, Programa Queimadas."
     }
   ],
   "acompanhar": [
-    "Reservatórios do Norte, abaixo de 50% desde 3/12, e do Nordeste",
-    "Tempestades com aviso de Perigo no Sudeste, no Sul e no Centro-Oeste em 5 e 6/12",
-    "Consolidação dos focos de 4/12 no satélite de referência do INPE",
+    "Reservatórios do Norte, abaixo de 50% desde 3/12",
+    "Chuvas intensas e tempestades com aviso de Perigo em MS, PR e SP em 6 e 7/12",
+    "Consolidação dos focos de 4/12 e 5/12 no satélite de referência do INPE",
     "Nova semana do Niño 3.4 pela NOAA/CPC, que segue na de 25/11",
     "Publicação do Boletim nº 06 na página do Painel El Niño do Cemaden"
   ]
