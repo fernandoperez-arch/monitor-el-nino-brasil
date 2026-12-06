@@ -1,0 +1,41 @@
+{
+ "data": "2026-12-05",
+ "gerado_em": "2026-12-05T23:23:53-03:00",
+ "oni": {
+  "t": "SON",
+  "ano": 2026,
+  "v": 2.73
+ },
+ "nino34_semanal": {
+  "d": "2026-11-25",
+  "n12": 5.9,
+  "n3": 4.7,
+  "n34": 3.4,
+  "n4": 1.6,
+  "sst34": 30.1
+ },
+ "avisos": {
+  "total": 8,
+  "por_severidade": {
+   "Perigo": 3,
+   "Perigo Potencial": 5
+  },
+  "por_evento": {
+   "Chuvas Intensas": 1,
+   "Tempestade": 6,
+   "Baixa Umidade": 1
+  }
+ },
+ "focos": {
+  "dia": "2026-12-04",
+  "ref": 0,
+  "soma7": 5989
+ },
+ "reservatorios": {
+  "SE": 58.2,
+  "S": 84.5,
+  "NE": 58.7,
+  "N": 49.3,
+  "SIN": 59.6
+ }
+}
