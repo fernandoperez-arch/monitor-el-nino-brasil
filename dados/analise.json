@@ -1,30 +1,34 @@
 {
-  "data": "2026-12-06",
-  "titulo": "Norte segue em 49,3% nos reservatórios; avisos de Perigo para chuva hoje e tempestade amanhã em MS, PR e SP",
-  "resumo": "O ONI segue em 2,73 (set–nov) e a série semanal da NOAA continua na semana de 25/11, com +3,4 °C em Niño 3.4. No ONS, o Norte ficou em 49,3% em 5/12, mesmo valor de 4/12 e 1,5 ponto abaixo de 28/11. O INMET tem dois avisos de Perigo: chuvas intensas hoje em MS, PR e SP e tempestade amanhã em GO, MG, MS, PR e SP. No satélite de referência do INPE, 4/12 e 5/12 aparecem com zero focos e seguem tratados como não consolidados.",
+  "data": "2026-12-07",
+  "titulo": "Niño 3.4 sobe para +3,5 °C na semana de 2/12; ANA declara escassez hídrica em rios do Acre e do Amazonas",
+  "resumo": "A NOAA publicou a semana de 2/12: Niño 3.4 em +3,5 °C (era +3,4 °C em 25/11) e Niño 1+2 em +6,4 °C (era +5,9 °C). O ONI segue em 2,73 (set–nov). No ONS, o Norte ficou em 49,3% em 6/12, 1,4 ponto abaixo de 29/11. A ANA declarou escassez hídrica nos rios Purus, Acre, Iaco e Juruá até 28/02/2027. O INMET tem três avisos de Perigo, para tempestade e acumulado de chuva no Centro-Sul hoje e tempestade no Sul e em MS na quarta (9/12).",
   "pontos": [
     {
       "tema": "Oceano",
-      "texto": "Sem dado novo: ONI de set–nov em 2,73, acima do recorde trimestral anterior de 2,59 (nov–jan de 2015-16). A série semanal da NOAA segue na semana de 25/11, com +3,4 °C em Niño 3.4 e +5,9 °C em Niño 1+2; é a quinta coleta diária seguida sem semana nova. A OMM não publicou comunicado depois do de 3/12, que prevê El Niño até pelo menos março de 2027. Fontes: NOAA/CPC; OMM."
+      "texto": "Depois de cinco coletas sem semana nova, a NOAA publicou a semana de 2/12: Niño 3.4 em +3,5 °C (+3,4 °C em 25/11), com temperatura da superfície de 30,2 °C; Niño 1+2 em +6,4 °C (+5,9 °C); Niño 3 em +4,9 °C (+4,7 °C); Niño 4 em +1,4 °C (+1,6 °C). O maior valor semanal de Niño 3.4 na série anterior a 2026 era +3,0 °C (18/11/2015). O ONI de set–nov segue em 2,73. A OMM não publicou comunicado depois do de 3/12. Fontes: NOAA/CPC; OMM."
     },
     {
       "tema": "Água e reservatórios",
-      "texto": "Posição do ONS de 5/12: Norte em 49,3% (59,5% há 30 dias e 56,3% há um ano), Nordeste em 58,9% (61,3% há 30 dias e 44,5% há um ano), Sul em 85,1% e Sudeste/Centro-Oeste em 58,4% (55,1% há 30 dias e 40,4% há um ano); SIN em 59,8%. Em uma semana (28/11 a 5/12), o Norte perdeu 1,5 ponto; o Nordeste ganhou 0,4, o Sudeste/Centro-Oeste 1,5 e o Sul 3,4. O ONS revisou os valores de 4/12 do Nordeste (de 57,9% para 58,7%) e do Sul (de 84,3% para 84,5%). Fonte: ONS."
+      "texto": "Posição do ONS de 6/12: Norte em 49,3% (59,1% há 30 dias e 55,8% há um ano), Nordeste em 58,2% (61,0% há 30 dias e 44,4% há um ano), Sudeste/Centro-Oeste em 58,8% (55,1% e 40,3%) e Sul em 85,5% (82,7% e 82,8%); SIN em 60,0%. De 29/11 a 6/12, o Norte perdeu 1,4 ponto e o Nordeste 0,3; o Sudeste/Centro-Oeste ganhou 1,6 e o Sul 3,5. O Nordeste caiu 0,7 ponto de 5/12 para 6/12. Fonte: ONS."
+    },
+    {
+      "tema": "Rios da Amazônia",
+      "texto": "Pela Resolução nº 315/2026 (DOU de 3/12), a ANA declarou situação crítica de escassez hídrica nos rios Purus, Acre, Iaco e Juruá (AC/AM) até 28/02/2027. Na bacia do Purus, choveu 114,9 mm em outubro e novembro (até 19/11), 44% da média. Em 22/11, as 11 estações analisadas estavam abaixo da média para a época, e o rio Acre em Brasiléia, Xapuri e Rio Branco tinha as menores cotas da série para a data. A ANA não vê falta de água para abastecimento, mas aponta risco para as captações, como a de Rio Branco, e para a navegação. A Defesa Civil reconheceu emergência por seca em 22 municípios do Acre. Fonte: ANA."
     },
     {
       "tema": "Tempo severo",
-      "texto": "O INMET lista 6 avisos, dois de Perigo (eram 10 e três ontem). Hoje (6/12), Perigo para chuvas intensas em MS, PR e SP (535 municípios), com chuva de 50 a 100 mm/dia e ventos de 60 a 100 km/h; amanhã (7/12), Perigo para tempestade em GO, MG, MS, PR e SP (623 municípios). Há Perigo Potencial para chuvas intensas hoje em 15 estados (3.083 municípios), para tempestade em 13 estados amanhã e em 18 estados e no DF na terça (8/12), e para baixa umidade hoje em BA, CE, PB, PE, PI e RN (595 municípios). Fonte: INMET."
+      "texto": "O INMET lista 7 avisos, três de Perigo (eram 6 e dois ontem). Hoje (7/12), Perigo para tempestade em GO, MG, MS, MT, PR e SP (832 municípios) e para acumulado de chuva de 50 a 100 mm/dia em MG, RJ e SP (213 municípios); na quarta (9/12), Perigo para tempestade em MS, PR, RS e SC (1.064 municípios). Há Perigo Potencial para chuvas intensas hoje em 13 estados e no DF (2.030 municípios), para tempestade amanhã em 17 estados e no DF (3.087) e na quarta em 15 estados e no DF (3.183), e para baixa umidade hoje em BA, CE, MA, PB, PE, PI e RN (486 municípios). Fonte: INMET."
     },
     {
       "tema": "Fogo",
-      "texto": "Somando todos os satélites, o INPE registrou 7.201 focos em 4/12 e 8.253 em 5/12, ante 19.844 em 28/11. No satélite de referência, 4/12 e 5/12 aparecem com zero focos, o que não condiz com o total dos demais satélites; os dois dias seguem como não consolidados e a soma de sete dias (5.312) não é comparada com a anterior. Nos dias com dado (29/11 a 3/12), Pará (2.089) e Maranhão (1.226) seguem à frente, seguidos de Amapá (479) e Ceará (389); por bioma, Amazônia (3.229), Cerrado (1.122) e Caatinga (849). Fonte: INPE, Programa Queimadas."
+      "texto": "Somando todos os satélites, o INPE registrou 6.476 focos em 6/12, ante 8.253 em 5/12 e 22.260 em 1/12. No satélite de referência, 6/12 tem 286 focos, 157 deles na Caatinga e 101 no Ceará; 4/12 e 5/12 seguem com zero, na terceira coleta seguida, e continuam tratados como não consolidados, por isso a soma de sete dias (4.569) não é comparada com a anterior. Nos sete dias, Pará (1.932), Maranhão (888), Amapá (459) e Ceará (357) lideram; por bioma, Amazônia (2.891), Cerrado (847) e Caatinga (694). Fonte: INPE, Programa Queimadas."
     }
   ],
   "acompanhar": [
-    "Reservatórios do Norte, abaixo de 50% desde 3/12",
-    "Chuvas intensas e tempestades com aviso de Perigo em MS, PR e SP em 6 e 7/12",
+    "Reservatórios do Norte, abaixo de 50% desde 3/12, e queda do Nordeste em 6/12",
+    "Níveis dos rios Purus, Acre, Iaco e Juruá, com escassez declarada pela ANA até 28/02/2027",
+    "Tempestades com aviso de Perigo no Centro-Sul hoje e no Sul e em MS na quarta (9/12)",
     "Consolidação dos focos de 4/12 e 5/12 no satélite de referência do INPE",
-    "Nova semana do Niño 3.4 pela NOAA/CPC, que segue na de 25/11",
     "Publicação do Boletim nº 06 na página do Painel El Niño do Cemaden"
   ]
 }

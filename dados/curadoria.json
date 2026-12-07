@@ -1,6 +1,6 @@
 {
   "_nota": "Conteúdo editorial extraído dos boletins oficiais. A rotina diária revisa este arquivo sempre que sai um boletim novo. Todo número carrega fonte e data de referência.",
-  "atualizado_em": "2026-12-04",
+  "atualizado_em": "2026-12-07",
   "previsao_sazonal": {
     "periodo": "dezembro/2026 a fevereiro/2027",
     "fonte": "Painel El Niño 2026-2027, Boletim nº 06 (INMET, INPE, ANA, Cemaden, SGB, SEDEC, Censipam), com a previsão conjunta CPTEC/INMET/FUNCEME",
@@ -45,7 +45,8 @@
         "Bacias dos rios Branco e Negro com níveis baixos e previsão de pouca chuva, especialmente em Roraima (Painel El Niño nº 06)",
         "64 polos de saúde indígena em Seca Severa ou Extrema, em RR, AM e AP, com cerca de 87 mil pessoas potencialmente afetadas (nov/2026, dados parciais)",
         "3.270 localidades com prioridade logística alta ou muito alta em 18/11 (eram 1.821 em 23/10); 695 rotas passam de 24 horas, todas fluviais (Censipam)",
-        "Faixa do sudeste de Roraima ao leste do Amapá passou de seca fraca para grave entre setembro e outubro (Monitor de Secas/ANA)"
+        "Faixa do sudeste de Roraima ao leste do Amapá passou de seca fraca para grave entre setembro e outubro (Monitor de Secas/ANA)",
+        "Escassez hídrica declarada nos rios Purus, Acre, Iaco e Juruá (AC/AM) até 28/02/2027; em 22/11, o rio Acre em Brasiléia, Xapuri e Rio Branco tinha as menores cotas da série para a data (ANA, Resolução nº 315/2026, 3/12/2026)"
       ]
     },
     {
@@ -361,6 +362,10 @@
     {
       "nome": "INMET — Dezembro: como será o clima no Brasil? (27/11/2026)",
       "url": "https://portal.inmet.gov.br/noticias"
+    },
+    {
+      "nome": "ANA — Declaração de escassez hídrica nos rios Purus, Acre, Iaco e Juruá, Resolução nº 315/2026 (03/12/2026)",
+      "url": "https://www.gov.br/ana/pt-br/assuntos/noticias-e-eventos/noticias/ana-declara-situacao-de-escassez-hidrica-nos-rios-purus-acre-iaco-e-jurua-ac-am-ate-fevereiro-de-2027"
     }
   ],
   "mapa_setores": {
