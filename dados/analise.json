@@ -1,33 +1,33 @@
 {
-  "data": "2026-12-09",
-  "titulo": "INMET emite Grande Perigo para onda de calor em BA, GO, MG, PI e TO até 14/12 e mantém Perigo para tempestade no Sul e no Sudeste até sexta (11/12)",
-  "resumo": "Sem semana nova da NOAA: Niño 3.4 segue em +3,5 °C (semana de 2/12) e o ONI em 2,73 (set–nov). O INMET emitiu hoje aviso de Grande Perigo para onda de calor de 9 a 14/12 em 147 municípios de BA, GO, MG, PI e TO, com temperatura 5 °C acima da média por mais de cinco dias, e tem Perigo para tempestade de hoje a sexta (11/12) no Sul, em MS, SP, RJ e MG. O ONS publicou 7/12: Norte em 49,0%, Sudeste/Centro-Oeste em 59,3%. O satélite de referência do INPE registrou só 33 focos em 8/12, dado tratado como não consolidado.",
+  "data": "2026-12-10",
+  "titulo": "Onda de calor com Grande Perigo segue até 14/12 em BA, GO, MG, PI e TO; tempestades com Perigo do Sul a MG e RJ hoje e amanhã; reservatórios do Norte em 48,3%",
+  "resumo": "Sem semana nova da NOAA: Niño 3.4 segue em +3,5 °C (semana de 2/12) e o ONI em 2,73 (set–nov), classe El Niño muito forte. O aviso de Grande Perigo do INMET para onda de calor segue até 14/12 em 147 municípios de BA, GO, MG, PI e TO; em nota de 9/12, o INMET prevê até 41 °C no Nordeste nos próximos dias. Há Perigo para tempestade hoje (10/12) em MG, MS, PR, RJ, SC e SP e amanhã (11/12) em MS, PR, RS, SC e SP. O aviso de baixa umidade no Nordeste não está mais ativo. O ONS publicou 8/12: Norte em 48,3%, menor valor da série de um ano exibida no painel. O INPE registrou 884 focos em 9/12 no satélite de referência, 396 deles no Ceará.",
   "pontos": [
     {
       "tema": "Oceano",
-      "texto": "A NOAA não publicou semana nova desde a de 2/12: Niño 3.4 em +3,5 °C, Niño 1+2 em +6,4 °C, Niño 3 em +4,9 °C e Niño 4 em +1,4 °C. Há uma semana, a última disponível era a de 25/11, com Niño 3.4 em +3,4 °C. O ONI de set–nov segue em 2,73, classe El Niño muito forte. A OMM não publicou comunicado depois do de 3/12. Fontes: NOAA/CPC; OMM."
+      "texto": "A NOAA ainda não publicou a semana de 9/12. Segue a de 2/12: Niño 3.4 em +3,5 °C, Niño 1+2 em +6,4 °C, Niño 3 em +4,9 °C e Niño 4 em +1,4 °C. Há uma semana, a última disponível era a de 25/11, com Niño 3.4 em +3,4 °C. O ONI de set–nov segue em 2,73. A OMM não publicou comunicado depois do de 3/12 e a página do Painel El Niño do Cemaden segue no Boletim nº 05. Fontes: NOAA/CPC; OMM; Cemaden."
     },
     {
       "tema": "Calor",
-      "texto": "Novo hoje: o INMET emitiu aviso de Grande Perigo para onda de calor de 9/12 (10h55) a 14/12 em 147 municípios de BA, GO, MG, PI e TO, com temperatura 5 °C acima da média por período maior que cinco dias e risco à saúde. Ontem não havia aviso de onda de calor nem de Grande Perigo. Fonte: INMET."
+      "texto": "O aviso de Grande Perigo para onda de calor emitido ontem segue ativo até 14/12 em 147 municípios de BA, GO, MG, PI e TO, com temperatura 5 °C acima da média por mais de cinco dias e risco à saúde. Em nota publicada em 9/12, o INMET informa temperaturas de até 41 °C no Nordeste nos próximos dias. Fonte: INMET."
     },
     {
       "tema": "Tempo severo",
-      "texto": "O INMET tem Perigo para tempestade hoje (9/12) em MS, PR, RS, SC e SP (1.169 municípios), mais um aviso para a tarde no RS (77); amanhã (10/12) em MG, MS, PR, RJ, SC e SP (1.100) e na sexta (11/12) em MS, PR, RS, SC e SP (659), com chuva de 30 a 60 mm/h ou 50 a 100 mm/dia, ventos de 60 a 100 km/h e granizo. Há ainda Perigo para vendaval amanhã em RS e SC (244 municípios). Perigo Potencial para tempestade cobre de 2.047 a 2.447 municípios por dia de hoje a sábado (12/12). Ontem eram dois avisos de Perigo; há uma semana, três. Fonte: INMET."
+      "texto": "O INMET tem Perigo para tempestade hoje (10/12) em MG, MS, PR, RJ, SC e SP (1.100 municípios) e para vendaval em RS e SC (244), e amanhã (11/12) para tempestade em MS, PR, RS, SC e SP (659), com chuva de 30 a 60 mm/h ou 50 a 100 mm/dia, ventos de 60 a 100 km/h e granizo. Perigo Potencial para tempestade cobre 2.146 municípios hoje, 2.047 amanhã e 2.447 no sábado (12/12). No Amazonas, há Perigo Potencial para chuvas intensas hoje em 26 municípios. São 8 avisos distintos, contra 13 ontem; saíram os avisos de 9/12 e o de baixa umidade. Em nota de 9/12, o INMET prevê tempo instável no centro-sul até o início da próxima semana. Fonte: INMET."
     },
     {
       "tema": "Água e reservatórios",
-      "texto": "O ONS publicou a posição de 7/12. Norte em 49,0% (49,3% em 6/12, 50,5% em 30/11 e 58,6% há 30 dias). Sudeste/Centro-Oeste em 59,3% (58,8% em 6/12 e 57,4% em 30/11). Nordeste em 59,1%, igual a 6/12 (58,5% em 30/11, 60,8% há 30 dias). Sul em 85,5%, igual a 6/12. SIN em 60,5% (60,2% em 6/12). Fonte: ONS."
+      "texto": "O ONS publicou a posição de 8/12. Norte em 48,3% (48,9% em 7/12, 50,4% em 1/12, 58,2% há 30 dias e 55,5% há um ano). Sudeste/Centro-Oeste em 59,7% (59,3% em 7/12, 57,7% em 1/12 e 40,1% há um ano). Nordeste em 59,2% (59,1% em 7/12, 60,7% há 30 dias e 44,2% há um ano). Sul em 85,5%, igual a 7/12. SIN em 60,8% (60,5% em 7/12). Fonte: ONS."
     },
     {
-      "tema": "Fogo e umidade no Nordeste",
-      "texto": "No satélite de referência, o INPE registrou 33 focos em 8/12, todos em SE, PB, CE, RN e PE, contra 7.499 somando todos os satélites; o dia é tratado como não consolidado, assim como 4/12 e 5/12, que seguem zerados. Por isso a soma de sete dias (3.812, de 2/12 a 8/12) não é comparada com a anterior. Nos sete dias, Maranhão (1.336), Pará (1.039), Ceará (318) e Piauí (243) lideram. O aviso de baixa umidade de hoje (20% a 30%) cobre AL, BA, CE, PB, PE, PI e RN (477 municípios); ontem eram nove estados e 641 municípios. Fontes: INPE, Programa Queimadas; INMET."
+      "tema": "Fogo no Nordeste",
+      "texto": "No satélite de referência, o INPE registrou 884 focos em 9/12 (7.861 somando todos os satélites): Ceará 396, Maranhão 173, Bahia 85, Piauí 82 e Pernambuco 66; 602 na Caatinga. Os dias 4/12 e 5/12 seguem zerados e 8/12 segue com 33 focos, por isso a soma de sete dias (3.301, de 3/12 a 9/12) não é comparada com a anterior. Nos sete dias, Maranhão (1.011), Pará (775) e Ceará (643) lideram. Fonte: INPE, Programa Queimadas."
     }
   ],
   "acompanhar": [
     "Onda de calor com Grande Perigo em BA, GO, MG, PI e TO até 14/12",
-    "Tempestades com aviso de Perigo no Sul e no Sudeste até sexta (11/12) e vendaval em RS e SC na quinta",
-    "Reservatórios do Norte, em 49,0%, em queda contínua desde o fim de novembro",
+    "Tempestades com aviso de Perigo do Sul a MG e RJ hoje e amanhã (11/12) e Perigo Potencial até sábado (12/12)",
+    "Reservatórios do Norte, em 48,3%, em queda contínua desde o fim de novembro",
     "Consolidação de 4/12, 5/12 e 8/12 no satélite de referência do INPE",
     "Semana de 9/12 das regiões Niño na NOAA e publicação do Boletim nº 06 na página do Painel El Niño do Cemaden"
   ]
