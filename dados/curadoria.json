@@ -1,6 +1,6 @@
 {
   "_nota": "Conteúdo editorial extraído dos boletins oficiais. A rotina diária revisa este arquivo sempre que sai um boletim novo. Todo número carrega fonte e data de referência.",
-  "atualizado_em": "2026-12-07",
+  "atualizado_em": "2026-12-12",
   "previsao_sazonal": {
     "periodo": "dezembro/2026 a fevereiro/2027",
     "fonte": "Painel El Niño 2026-2027, Boletim nº 06 (INMET, INPE, ANA, Cemaden, SGB, SEDEC, Censipam), com a previsão conjunta CPTEC/INMET/FUNCEME",
@@ -121,6 +121,18 @@
         {
           "t": "Soja com índice de vegetação acima da média histórica em todas as regiões monitoradas, apesar da chuva irregular.",
           "f": "Conab, Boletim de Monitoramento Agrícola, nov/2026"
+        },
+        {
+          "t": "Dez–fev: chuva até 300 mm abaixo da normal no centro-norte do Pará e no norte do Amapá e até 200 mm abaixo no Maranhão, no norte e oeste do Piauí e no oeste do Ceará; acima da média em toda a Região Sul, com mais de 100 mm de anomalia no centro, oeste e norte do RS, no oeste de SC e no sudoeste do PR.",
+          "f": "INMET, Boletim Agroclimatológico Mensal, dez/2026 (11/12/2026)"
+        },
+        {
+          "t": "Água no solo abaixo de 10% da capacidade em dezembro em grande parte do Nordeste e em Roraima, Amapá e norte do Pará; no semiárido e na faixa leste do Nordeste a condição deve durar todo o trimestre.",
+          "f": "INMET, Boletim Agroclimatológico Mensal, dez/2026 (11/12/2026)"
+        },
+        {
+          "t": "A partir de 17/12, o aplicativo Meu Imóvel Rural passa a enviar ao produtor os avisos meteorológicos do INMET.",
+          "f": "INMET e MGI, nota de 11/12/2026"
         }
       ]
     },
@@ -366,6 +378,10 @@
     {
       "nome": "ANA — Declaração de escassez hídrica nos rios Purus, Acre, Iaco e Juruá, Resolução nº 315/2026 (03/12/2026)",
       "url": "https://www.gov.br/ana/pt-br/assuntos/noticias-e-eventos/noticias/ana-declara-situacao-de-escassez-hidrica-nos-rios-purus-acre-iaco-e-jurua-ac-am-ate-fevereiro-de-2027"
+    },
+    {
+      "nome": "INMET — Boletim Agroclimatológico Mensal, dezembro de 2026, com prognóstico para dez–fev (PDF, 11/12/2026)",
+      "url": "https://portal.inmet.gov.br/uploads/boletinsAgroclimatologicos/BOLETIM_AGRO_Dezembro_2026.pdf"
     }
   ],
   "mapa_setores": {
