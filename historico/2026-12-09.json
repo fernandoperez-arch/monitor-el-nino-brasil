@@ -1,0 +1,44 @@
+{
+ "data": "2026-12-09",
+ "gerado_em": "2026-12-09T11:10:15-03:00",
+ "oni": {
+  "t": "SON",
+  "ano": 2026,
+  "v": 2.73
+ },
+ "nino34_semanal": {
+  "d": "2026-12-02",
+  "n12": 6.4,
+  "n3": 4.9,
+  "n34": 3.5,
+  "n4": 1.4,
+  "sst34": 30.2
+ },
+ "avisos": {
+  "total": 14,
+  "por_severidade": {
+   "Grande Perigo": 2,
+   "Perigo": 5,
+   "Perigo Potencial": 7
+  },
+  "por_evento": {
+   "Onda de Calor": 2,
+   "Tempestade": 8,
+   "Vendaval": 2,
+   "Baixa Umidade": 1,
+   "Chuvas Intensas": 1
+  }
+ },
+ "focos": {
+  "dia": "2026-12-08",
+  "ref": 33,
+  "soma7": 3812
+ },
+ "reservatorios": {
+  "SE": 59.3,
+  "S": 85.5,
+  "NE": 59.1,
+  "N": 49.0,
+  "SIN": 60.5
+ }
+}
