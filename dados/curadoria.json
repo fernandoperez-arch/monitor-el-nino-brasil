@@ -1,6 +1,6 @@
 {
   "_nota": "Conteúdo editorial extraído dos boletins oficiais. A rotina diária revisa este arquivo sempre que sai um boletim novo. Todo número carrega fonte e data de referência.",
-  "atualizado_em": "2026-12-12",
+  "atualizado_em": "2026-12-15",
   "previsao_sazonal": {
     "periodo": "dezembro/2026 a fevereiro/2027",
     "fonte": "Painel El Niño 2026-2027, Boletim nº 06 (INMET, INPE, ANA, Cemaden, SGB, SEDEC, Censipam), com a previsão conjunta CPTEC/INMET/FUNCEME",
@@ -133,6 +133,14 @@
         {
           "t": "A partir de 17/12, o aplicativo Meu Imóvel Rural passa a enviar ao produtor os avisos meteorológicos do INMET.",
           "f": "INMET e MGI, nota de 11/12/2026"
+        },
+        {
+          "t": "Safra de grãos 2026/27 estimada em 365,3 milhões de toneladas, 4,3 milhões a mais que em 2025/26, pela ampliação da área (85,3 milhões de hectares); a produtividade média deve recuar 1,1%, para 4.281 kg/ha, em ano sob influência do El Niño. Trigo: cerca de 5 milhões de toneladas, 36,7% abaixo da safra anterior, por redução de área e clima desfavorável no Sul.",
+          "f": "Conab, 3º Levantamento da Safra de Grãos 2026/27 (15/12/2026)"
+        },
+        {
+          "t": "Oeste da Bahia e sul e sudoeste do Piauí: chuva prevista abaixo de 10 mm entre 14 e 21/12 e temperaturas máximas acima da média elevam o risco de estresse hídrico na soja e no milho de sequeiro; a área com baixo armazenamento de água no solo deve se expandir até 19/12.",
+          "f": "INMET, nota de 14/12/2026"
         }
       ]
     },
@@ -340,6 +348,10 @@
       "url": "https://www.gov.br/agricultura/pt-br/campanhas/el-nino-agro/el-nino-agro/"
     },
     {
+      "nome": "Conab — 3º Levantamento da Safra de Grãos 2026/27 (notícia de 15/12/2026)",
+      "url": "https://www.gov.br/conab/pt-br/assuntos/noticias/producao-brasileira-de-graos-deve-registrar-365-3-milhoes-de-toneladas-no-ciclo-2026-27-segundo-a-conab"
+    },
+    {
       "nome": "INPE — BDQueimadas",
       "url": "https://data.inpe.br/queimadas/bdqueimadas/"
     },
@@ -389,7 +401,7 @@
     "agro": {
       "rotulo": "Agropecuária",
       "aviso": "Estados classificados pelo que os documentos dizem da região ou do estado; não é avaliação de safra por município.",
-      "fonte": "Painel El Niño nº 05 (29/10/2026) e nº 06 (02/12/2026); Conab, Boletim de Monitoramento Agrícola (nov/2026)",
+      "fonte": "Painel El Niño nº 05 (29/10/2026) e nº 06 (02/12/2026); Conab, Boletim de Monitoramento Agrícola (nov/2026); INMET, nota de 14/12/2026",
       "categorias": [
         {
           "id": "seca",
@@ -401,7 +413,7 @@
           "id": "plantio",
           "rotulo": "Risco à soja e ao plantio (MATOPIBA)",
           "cor": "#eda100",
-          "nota": "Risco de estresse hídrico para a soja em floração no sul do Maranhão e no sudoeste do Piauí (Painel El Niño nº 06); atraso de plantio no MATOPIBA apontado no nº 05."
+          "nota": "Risco de estresse hídrico para a soja em floração no sul do Maranhão e no sudoeste do Piauí (Painel El Niño nº 06); atraso de plantio no MATOPIBA apontado no nº 05. Risco de estresse hídrico na soja e no milho de sequeiro no oeste da Bahia e no sul e sudoeste do Piauí na semana de 14 a 21/12 (INMET, nota de 14/12/2026)."
         },
         {
           "id": "excesso",

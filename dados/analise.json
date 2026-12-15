@@ -1,34 +1,38 @@
 {
-  "data": "2026-12-14",
-  "titulo": "Niño 3.4 sobe a +3,6 °C na semana de 9/12; Grande Perigo para tempestade no RS termina e onda de calor é estendida até 16/12; Norte cai a 46,0%",
-  "resumo": "A NOAA publicou a semana de 9/12: Niño 3.4 em +3,6 °C, contra +3,5 °C na semana de 2/12; o ONI segue em 2,73 (set–nov), classe El Niño muito forte. O aviso de Grande Perigo do INMET para tempestade no Rio Grande do Sul terminou às 9h de hoje; seguem avisos de Perigo para tempestade hoje e amanhã no Sul, em MS e em SP. O aviso de Grande Perigo para onda de calor em BA, GO, MG, PI e TO agora vale até 16/12 (ontem ia até 14/12), e voltou a haver aviso de baixa umidade, em oito estados do Nordeste. O ONS publicou as posições de 12/12: Norte em 46,0% (46,5% em 11/12) e Sudeste/Centro-Oeste em 61,0%. O INPE registrou 791 focos em 13/12 no satélite de referência, contra 1.253 na véspera, 594 deles no Pará. Nenhum boletim oficial novo desde ontem.",
+  "data": "2026-12-15",
+  "titulo": "Conab estima safra de grãos em 365,3 milhões de t, com produtividade 1,1% menor sob El Niño; Norte cai a 45,6% e INMET aponta risco de estresse hídrico no oeste da BA e no sul do PI",
+  "resumo": "A Conab publicou hoje o 3º Levantamento da Safra de Grãos 2026/27: 365,3 milhões de toneladas, 4,3 milhões acima da safra anterior, com produtividade média 1,1% menor em ano sob influência do El Niño. O INMET publicou ontem à tarde três notas: risco de estresse hídrico na soja e no milho no oeste da Bahia e no sul e sudoeste do Piauí, chuva mais forte no Centro-Oeste e no Sudeste entre hoje e quinta (17/12) e acumulados acima de 200 mm previstos para a Região Sul na semana. No oceano nada mudou: Niño 3.4 em +3,6 °C na semana de 9/12 e ONI em 2,73 (set–nov), classe El Niño muito forte. O ONS publicou as posições de 13/12: Norte em 45,6% (46,0% em 12/12) e Sudeste/Centro-Oeste em 61,2%. O INPE registrou 491 focos em 14/12 no satélite de referência, contra 791 na véspera. O aviso de Grande Perigo para onda de calor segue até 16/12.",
   "pontos": [
     {
+      "tema": "Agropecuária",
+      "texto": "O 3º Levantamento da Conab, publicado hoje, estima 365,3 milhões de toneladas de grãos em 2026/27, 4,3 milhões a mais que em 2025/26, por causa da área maior (85,3 milhões de hectares). A produtividade média deve recuar 1,1%, de 4.327 para 4.281 kg/ha, o que a Conab atribui às condições climáticas em ano sob influência do El Niño. Soja: 181,6 milhões de toneladas, com área 1,4% maior e produtividade 0,8% menor; a Conab registra chuva frequente no Sul, com erosão e pausas no plantio, e veranicos com replantio pontual no Centro-Oeste, no Norte e no Nordeste. Milho total: 147,6 milhões de toneladas. Arroz: 10,5 milhões de toneladas, 5,5% a menos. Trigo: cerca de 5 milhões de toneladas, 36,7% abaixo da safra anterior, por redução de área e clima desfavorável no Sul. Em nota de 14/12, o INMET prevê menos de 10 mm de chuva entre 14 e 21/12 em parte do oeste da Bahia e do sul e sudoeste do Piauí, com máximas acima da média, e risco de estresse hídrico na soja e no milho de sequeiro. Fontes: Conab (15/12); INMET (14/12)."
+    },
+    {
       "tema": "Oceano",
-      "texto": "Na semana de 9/12, a NOAA registrou Niño 3.4 em +3,6 °C (+3,5 °C em 2/12 e +3,4 °C em 25/11), Niño 1+2 em +6,4 °C (igual à semana anterior), Niño 3 em +4,8 °C (+4,9 °C) e Niño 4 em +1,4 °C (igual). É o maior valor semanal do Niño 3.4 neste evento; na série semanal coletada pelo painel, o maior valor anterior a 2026 é +3,0 °C, de 18/11/2015. O ONI de set–nov segue em 2,73. A OMM não publicou comunicado depois do de 3/12. Fontes: NOAA/CPC; OMM."
+      "texto": "Sem dado novo da NOAA desde ontem. A última semana publicada é a de 9/12: Niño 3.4 em +3,6 °C (+3,5 °C em 2/12 e +3,4 °C em 25/11), Niño 1+2 em +6,4 °C, Niño 3 em +4,8 °C e Niño 4 em +1,4 °C. O ONI de set–nov segue em 2,73. A OMM não publicou comunicado depois do de 3/12. Fontes: NOAA/CPC; OMM."
     },
     {
       "tema": "Tempo severo",
-      "texto": "O aviso de Grande Perigo para tempestade no Rio Grande do Sul terminou às 9h de hoje e não há outro desse nível para tempestade. O INMET mantém Perigo para tempestade hoje em 1.260 municípios de MS, PR, RS, SC e SP e amanhã (15/12) em 872 municípios de MS, PR, SC e SP. Em Perigo Potencial para tempestade estão hoje 1.426 municípios de MS, PR, RS, SC e SP e 637 de ES, MG e RJ; amanhã, 2.739 municípios de 12 estados (eram 2.204 no aviso de ontem para a mesma data); na quarta (16/12), 2.123 municípios de 15 estados, entre eles AC, AM e PA. Para quinta (17/12) há Perigo Potencial para chuvas intensas em 2.112 municípios de 14 estados. São 9 avisos distintos, contra 6 ontem; há uma semana (7/12) a coleta contava 7, nenhum de Grande Perigo. O INMET não publicou nota nova depois da de 11/12, que previa frente fria com chuva no Centro-Oeste e no Sudeste nesta semana. Fonte: INMET."
+      "texto": "O INMET mantém hoje aviso de Perigo para tempestade em 447 municípios de MS, PR, SC e SP (o aviso de ontem para esta data listava 872) e de Perigo Potencial em 2.739 municípios de 12 estados, além de Perigo Potencial para chuvas intensas em 25 municípios de AM, MT, PA e RO. Para os próximos dias há Perigo Potencial para tempestade em 2.121 municípios de 14 estados na quarta (16/12), 2.477 de 15 estados na quinta (17/12), 2.623 de 12 estados na sexta (18/12) e 2.146 de 7 estados no sábado (19/12). São 9 avisos distintos, mesmo número de ontem; há uma semana (8/12) a coleta contava 10 registros, nenhum de Grande Perigo. O Informativo Meteorológico nº 50/2026 do INMET (14/12) prevê para a semana de 14 a 21/12 acumulados acima de 200 mm nos três estados do Sul, podendo passar de 300 mm no noroeste do Rio Grande do Sul, e perto de 150 mm em pontos entre GO, MG, RJ e SP. Fonte: INMET."
     },
     {
       "tema": "Calor e baixa umidade",
-      "texto": "O aviso de Grande Perigo para onda de calor em 147 municípios de BA, GO, MG, PI e TO agora vale até as 23h59 de quarta (16/12); ontem a vigência ia até 14/12. O critério é temperatura 5 °C acima da média por mais de cinco dias. Há hoje um aviso de Perigo Potencial para baixa umidade (entre 30% e 20%) em 498 municípios de AL, BA, CE, PB, PE, PI, RN e SE; ontem não havia aviso de baixa umidade. Fonte: INMET."
+      "texto": "O aviso de Grande Perigo para onda de calor em 147 municípios de BA, GO, MG, PI e TO segue válido até as 23h59 de quarta (16/12), sem mudança desde ontem. O aviso de Perigo Potencial para baixa umidade (entre 30% e 20%) cobre 510 municípios de AL, BA, CE, PB, PE, PI, RN e SE até as 22h de 16/12; ontem eram 498 municípios. Na nota de 14/12 sobre a semana, o INMET informa que estações do MATOPIBA passaram de 40 °C nos últimos dias e prevê pouca chuva no interior do Nordeste e no nordeste de Roraima. Fonte: INMET."
     },
     {
       "tema": "Água e reservatórios",
-      "texto": "Posição de 12/12 do ONS. Norte em 46,0% (46,5% em 11/12, 49,4% em 5/12, 56,2% há 30 dias e 55,2% há um ano), menor valor da série de um ano exibida no painel. Sudeste/Centro-Oeste em 61,0% (60,7% em 11/12, 58,4% em 5/12, 55,1% há 30 dias e 40,0% há um ano). Nordeste em 59,4%, igual a 11/12 (58,9% em 5/12, 59,7% há 30 dias e 44,0% há um ano). Sul em 84,2% (84,3% em 11/12, 85,1% em 5/12, 81,9% há 30 dias e 79,9% há um ano). SIN em 61,5% (61,3% em 11/12). Fonte: ONS."
+      "texto": "Posição de 13/12 do ONS. Norte em 45,6% (46,0% em 12/12, 49,2% em 6/12, 55,5% há 30 dias e 54,9% há um ano), menor valor da série de um ano exibida no painel. Sudeste/Centro-Oeste em 61,2% (61,0% em 12/12, 58,8% em 6/12, 55,1% há 30 dias e 40,3% há um ano). Nordeste em 59,5% (59,4% em 12/12, 59,1% em 6/12, 59,5% há 30 dias e 44,1% há um ano). Sul em 84,2%, igual a 12/12 (85,5% em 6/12, 81,4% há 30 dias e 79,5% há um ano). SIN em 61,6% (61,5% em 12/12). Fonte: ONS."
     },
     {
       "tema": "Fogo",
-      "texto": "No satélite de referência, o INPE registrou 791 focos em 13/12 (10.016 somando todos os satélites), contra 1.253 em 12/12 e 412 em 11/12: Pará 594, Maranhão 76, Amapá 48, Amazonas 22, Mato Grosso 18 e Piauí 11. Por bioma: Amazônia 756, Cerrado 33 e Caatinga 2. Em sete dias (7/12 a 13/12) foram 5.865 focos: Maranhão 2.052, Pará 1.632, Ceará 855, Piauí 371 e Bahia 331; por bioma, Amazônia 2.954, Caatinga 1.490 e Cerrado 1.248. A soma inclui 8/12, que segue com 33 focos, e a janela anterior tem 4/12 e 5/12 zerados; por isso as duas não são comparadas. Fonte: INPE, Programa Queimadas."
+      "texto": "No satélite de referência, o INPE registrou 491 focos em 14/12 (9.599 somando todos os satélites), contra 791 em 13/12 e 1.253 em 12/12: Ceará 150, Maranhão 105, Amazonas 40, Mato Grosso 36, Piauí 30 e Roraima 30. Por bioma: Caatinga 226, Amazônia 154, Cerrado 87, Mata Atlântica 18 e Pantanal 6. Em sete dias (8/12 a 14/12) foram 4.903 focos: Maranhão 1.367, Pará 1.333, Ceará 945, Piauí 286 e Bahia 234; por bioma, Amazônia 2.339, Caatinga 1.505 e Cerrado 895. A soma inclui 8/12, que segue com 33 focos, e a janela anterior tem 4/12 e 5/12 zerados; por isso as duas não são comparadas. Fonte: INPE, Programa Queimadas."
     }
   ],
   "acompanhar": [
-    "Tempestade com Perigo em MS, PR, SC e SP até o fim de terça (15/12) e Perigo Potencial em 12 estados",
-    "Avanço dos avisos de tempestade e chuvas intensas para o Norte (AC, AM, PA, RO, TO) entre 16/12 e 17/12",
-    "Onda de calor em BA, GO, MG, PI e TO, com aviso de Grande Perigo até 16/12",
-    "Reservatórios do Norte, em 46,0% em 12/12, e posição de 13/12 no ONS",
-    "Início dos avisos do INMET no aplicativo Meu Imóvel Rural, em 17/12, e próximo ONI (out–dez) da NOAA"
+    "Chuva e tempestade no Centro-Oeste e no Sudeste até quinta (17/12) e acumulados previstos acima de 200 mm na Região Sul até 21/12",
+    "Onda de calor em BA, GO, MG, PI e TO, com aviso de Grande Perigo até 16/12, e umidade do solo no oeste da Bahia e no sul do Piauí",
+    "Reservatórios do Norte, em 45,6% em 13/12, e posição de 14/12 no ONS",
+    "Semana de 16/12 do Niño 3.4 e próximo ONI (out–dez) da NOAA",
+    "Início dos avisos do INMET no aplicativo Meu Imóvel Rural, em 17/12"
   ]
 }
