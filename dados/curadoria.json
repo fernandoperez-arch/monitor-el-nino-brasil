@@ -1,6 +1,6 @@
 {
   "_nota": "Conteúdo editorial extraído dos boletins oficiais. A rotina diária revisa este arquivo sempre que sai um boletim novo. Todo número carrega fonte e data de referência.",
-  "atualizado_em": "2026-12-16",
+  "atualizado_em": "2026-12-17",
   "previsao_sazonal": {
     "periodo": "dezembro/2026 a fevereiro/2027",
     "fonte": "Painel El Niño 2026-2027, Boletim nº 06 (INMET, INPE, ANA, Cemaden, SGB, SEDEC, Censipam), com a previsão conjunta CPTEC/INMET/FUNCEME",
@@ -398,6 +398,10 @@
     {
       "nome": "MAPA — Ministro inaugura novo centro de previsão do tempo do Inmet e reforça ações contra impactos do El Niño (15/12/2026)",
       "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/ministro-andre-de-paula-inaugura-novo-centro-de-previsao-do-tempo-do-inmet-e-reforca-acoes-contra-impactos-do-el-nino"
+    },
+    {
+      "nome": "INMET — Novo ciclo de tempestades atinge áreas da Região Sul, de Mato Grosso do Sul e de São Paulo a partir de sexta-feira (18) (16/12/2026)",
+      "url": "https://portal.inmet.gov.br/noticias/novo-ciclo-de-tempestades-atinge-%C3%A1reas-da-regi%C3%A3o-sul-de-mato-grosso-do-sul-e-de-s%C3%A3o-paulo-a-partir-de-sexta-feira-18"
     }
   ],
   "mapa_setores": {

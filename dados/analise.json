@@ -1,34 +1,34 @@
 {
-  "data": "2026-12-16",
-  "titulo": "Onda de calor com Grande Perigo é prorrogada até 17/12; focos de fogo sobem para 1.458 em 15/12 e reservatórios do Norte caem a 44,9%",
-  "resumo": "O INMET prorrogou até as 23h59 de quinta (17/12) o aviso de Grande Perigo para onda de calor em 147 municípios de BA, GO, MG, PI e TO, que vencia hoje. Para hoje e amanhã há aviso de Perigo para chuvas intensas em MG, RJ e SP (261 municípios) e em ES, MG e RJ (394 municípios). O INPE registrou 1.458 focos em 15/12 no satélite de referência, contra 491 na véspera; em sete dias (9/12 a 15/12) foram 6.328. Na posição de 14/12 do ONS, o Norte caiu a 44,9%, e o Sul subiu a 84,9%. No oceano nada mudou: Niño 3.4 em +3,6 °C na semana de 9/12 e ONI em 2,73 (set–nov), classe El Niño muito forte. Não saiu boletim novo do Painel El Niño.",
+  "data": "2026-12-17",
+  "titulo": "Onda de calor com Grande Perigo vai até 18/12; INMET prevê novo ciclo de tempestades no Centro-Sul a partir de sexta e Norte cai a 44,5% nos reservatórios",
+  "resumo": "O INMET estendeu até as 23h59 de sexta (18/12) o aviso de Grande Perigo para onda de calor em 147 municípios de BA, GO, MG, PI e TO, que vencia hoje. Há aviso de Perigo para tempestade hoje em 828 municípios de ES, MG, RJ e SP e amanhã em 900 municípios de DF, ES, GO, MG, RJ e SP. Em nota de 16/12, o INMET prevê tempestades na Região Sul, em MS e em SP de sexta (18/12) a domingo (20/12). O INPE registrou 391 focos em 16/12 no satélite de referência, contra 1.458 em 15/12; em sete dias (10/12 a 16/12) foram 5.835. Na posição de 15/12 do ONS, o Norte caiu a 44,5% e o Sul subiu a 85,9%. No oceano nada mudou: Niño 3.4 em +3,6 °C na semana de 9/12 e ONI em 2,73 (set–nov), classe El Niño muito forte. Não saiu boletim novo do Painel El Niño.",
   "pontos": [
     {
       "tema": "Calor e baixa umidade",
-      "texto": "O aviso de Grande Perigo para onda de calor (temperatura 5 °C acima da média por mais de 5 dias) foi prorrogado até as 23h59 de 17/12, com os mesmos 147 municípios de BA, GO, MG, PI e TO; ontem ele vencia em 16/12. O aviso de Perigo Potencial para baixa umidade (entre 30% e 20%) segue até as 22h de hoje em 510 municípios de AL, BA, CE, PB, PE, PI, RN e SE, e um novo aviso para amanhã (17/12) cobre 341 municípios de AL, BA, CE, PB, PE, PI e SE. Fonte: INMET."
+      "texto": "O aviso de Grande Perigo para onda de calor (temperatura 5 °C acima da média por mais de 5 dias) agora vai até as 23h59 de 18/12, com os mesmos 147 municípios de BA, GO, MG, PI e TO; ontem ele vencia em 17/12. O aviso de Perigo Potencial para baixa umidade (entre 30% e 20%) vale hoje das 10h às 17h em 470 municípios de AL, BA, CE, PB, PE, PI, RN e SE. Em nota de 16/12, o INMET diz que o tempo deve seguir predominantemente seco no sul, centro e norte da Bahia, no oeste de Pernambuco e no leste do Piauí, com máximas que podem passar de 40 °C no interior do Nordeste. Fonte: INMET."
     },
     {
       "tema": "Tempo severo",
-      "texto": "Hoje há aviso de Perigo para chuvas intensas (50 a 100 mm/dia) em 261 municípios de MG, RJ e SP, e para amanhã (17/12) em 394 municípios de ES, MG e RJ. Os avisos de Perigo Potencial para tempestade cobrem 1.886 municípios de 14 estados hoje, 2.508 de 15 estados na quinta (17/12), 3.011 de 16 estados na sexta (18/12), 2.146 de 7 estados no sábado (19/12) e 1.961 de 8 estados no domingo (20/12). São 10 avisos distintos (9 ontem); a coleta conta 11 porque o de onda de calor aparece duas vezes. Fonte: INMET."
+      "texto": "Hoje há aviso de Perigo para tempestade (30 a 60 mm/h ou 50 a 100 mm/dia, ventos de 60 a 100 km/h e granizo) em 828 municípios de ES, MG, RJ e SP; amanhã (18/12), em 900 municípios de DF, ES, GO, MG, RJ e SP. O aviso de Perigo para chuvas intensas em ES, MG e RJ previsto ontem para hoje não consta mais na coleta. Os avisos de Perigo Potencial para tempestade cobrem 2.508 municípios de 15 estados hoje; na sexta (18/12), 1.940 municípios de 14 estados e, a partir das 12h, mais 760 de MS, PR, RS, SC e SP; no sábado (19/12), 3.372 municípios de 17 estados. Há ainda Perigo Potencial para chuvas intensas na sexta em 377 municípios de AM, AP, MA, MT, PA, PI, RO e TO. Em nota de 16/12, o INMET prevê tempestades de sexta a domingo (20/12), com maiores volumes entre o noroeste do RS e o PR e em MS, e possibilidade de granizo e rajadas de vento. São 9 avisos distintos (10 ontem); a coleta conta 10 porque o de onda de calor aparece duas vezes. Fonte: INMET."
     },
     {
       "tema": "Fogo",
-      "texto": "No satélite de referência, o INPE registrou 1.458 focos em 15/12 (13.067 somando todos os satélites), contra 491 em 14/12: Maranhão 655, Pará 459, Ceará 95, Bahia 79 e Piauí 68. Por bioma: Amazônia 938, Cerrado 311, Caatinga 184 e Mata Atlântica 25. Em sete dias (9/12 a 15/12) foram 6.328 focos: Maranhão 2.022, Pará 1.792, Ceará 1.033, Piauí 354 e Bahia 313; por bioma, Amazônia 3.277, Caatinga 1.668 e Cerrado 1.206. A janela anterior (2/12 a 8/12) soma 3.812, mas tem 4/12 e 5/12 zerados e 8/12 com 33 focos no satélite de referência; por isso as duas não são comparadas. Fonte: INPE, Programa Queimadas."
+      "texto": "No satélite de referência, o INPE registrou 391 focos em 16/12 (9.844 somando todos os satélites), contra 1.458 em 15/12: Pará 274, Ceará 31, Amazonas 20, Mato Grosso 14 e Amapá 14; por bioma, Amazônia 325 e Caatinga 45. O Maranhão, com 655 focos em 15/12, não aparece em 16/12. Em sete dias (10/12 a 16/12) foram 5.835 focos: Pará 2.055, Maranhão 1.849, Ceará 668, Piauí 272 e Bahia 231; por bioma, Amazônia 3.540, Caatinga 1.111 e Cerrado 1.060. A janela anterior (3/12 a 9/12) soma 3.301, mas tem 4/12 e 5/12 zerados e 8/12 com 33 focos no satélite de referência; por isso as duas não são comparadas. Fonte: INPE, Programa Queimadas."
     },
     {
       "tema": "Água e reservatórios",
-      "texto": "Posição de 14/12 do ONS. Norte em 44,9% (45,5% em 13/12, 48,7% em 7/12, 55,0% há 30 dias e 55,0% há um ano), novo mínimo da série de um ano exibida no painel. Sudeste/Centro-Oeste em 61,3% (61,2% em 13/12, 59,3% em 7/12, 55,1% há 30 dias e 40,6% há um ano). Nordeste em 59,6%, igual a 13/12 (59,3% há 30 dias e 44,1% há um ano). Sul em 84,9% (84,2% em 13/12, 81,2% há 30 dias e 79,1% há um ano). SIN em 61,7% (61,6% em 13/12). Fonte: ONS."
+      "texto": "Posição de 15/12 do ONS. Norte em 44,5% (44,9% em 14/12, 54,5% há 30 dias e 54,6% há um ano), novo mínimo da série de um ano exibida no painel. Sudeste/Centro-Oeste em 61,3%, igual a 14/12 (55,1% há 30 dias e 40,8% há um ano). Nordeste em 59,5% (59,6% em 14/12, 59,1% há 30 dias e 44,2% há um ano). Sul em 85,9% (84,9% em 14/12, 81,8% há 30 dias e 78,7% há um ano). SIN em 61,8% (61,7% em 14/12). Fonte: ONS."
     },
     {
       "tema": "Oceano e resposta",
-      "texto": "Sem dado novo da NOAA: a última semana publicada é a de 9/12, com Niño 3.4 em +3,6 °C, Niño 1+2 em +6,4 °C, Niño 3 em +4,8 °C e Niño 4 em +1,4 °C; ONI de set–nov em 2,73. A OMM não publicou comunicado sobre El Niño depois do de 3/12. O MAPA informou em 15/12 a inauguração do novo Centro de Análise e Previsão do Tempo do INMET (cerca de R$ 4,8 milhões), primeira etapa de um projeto de R$ 60,5 milhões que prevê 220 estações automáticas a partir de 2027, 130 delas nas bacias do São Francisco e do Parnaíba. Fontes: NOAA/CPC; OMM; MAPA (15/12)."
+      "texto": "Sem dado novo da NOAA: a última semana publicada é a de 9/12, com Niño 3.4 em +3,6 °C, Niño 1+2 em +6,4 °C, Niño 3 em +4,8 °C e Niño 4 em +1,4 °C; ONI de set–nov em 2,73. A OMM não publicou comunicado sobre El Niño depois do de 3/12. O Boletim nº 06 do Painel El Niño (2/12) segue o mais recente no CPTEC; a página do Cemaden continua no nº 05. A partir de hoje (17/12), segundo o INMET, o aplicativo Meu Imóvel Rural passa a trazer avisos sobre eventos climáticos associados ao El Niño. Fontes: NOAA/CPC; OMM; CPTEC/INPE; INMET."
     }
   ],
   "acompanhar": [
-    "Onda de calor em BA, GO, MG, PI e TO, com aviso de Grande Perigo até 17/12",
-    "Chuvas intensas em ES, MG, RJ e SP até 17/12 e tempestades em até 16 estados na sexta (18/12)",
-    "Reservatórios do Norte, em 44,9% em 14/12, e posição de 15/12 no ONS",
+    "Onda de calor em BA, GO, MG, PI e TO, com aviso de Grande Perigo até 18/12",
+    "Tempestades em ES, MG, RJ e SP hoje e no DF e em GO amanhã; novo ciclo no Sul, em MS e em SP de 18/12 a 20/12",
+    "Reservatórios do Norte, em 44,5% em 15/12, e posição de 16/12 no ONS",
     "Semana de 16/12 do Niño 3.4 e próximo ONI (out–dez) da NOAA",
-    "Início dos avisos do INMET no aplicativo Meu Imóvel Rural, em 17/12"
+    "Boletim nº 07 do Painel El Niño, referente a dezembro"
   ]
 }
