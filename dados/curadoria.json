@@ -1,37 +1,37 @@
 {
   "_nota": "Conteúdo editorial extraído dos boletins oficiais. A rotina diária revisa este arquivo sempre que sai um boletim novo. Todo número carrega fonte e data de referência.",
-  "atualizado_em": "2026-12-17",
+  "atualizado_em": "2026-12-18",
   "previsao_sazonal": {
-    "periodo": "dezembro/2026 a fevereiro/2027",
-    "fonte": "Painel El Niño 2026-2027, Boletim nº 06 (INMET, INPE, ANA, Cemaden, SGB, SEDEC, Censipam), com a previsão conjunta CPTEC/INMET/FUNCEME",
-    "url": "https://dataserver.cptec.inpe.br/dataserver_diptc/web/Painel-Elnino/2026-2027/Painel-El-Ni%c3%b1o-06-novembro-2026.pdf",
-    "data": "2026-12-02",
-    "aviso": "Tendência por região, como descrita no boletim. Não é previsão por estado.",
+    "periodo": "janeiro a março/2027",
+    "fonte": "INMET e INPE, Nota Técnica Conjunta — Prognóstico Climático de Verão (18/12/2026), com a previsão conjunta CPTEC/INMET/FUNCEME",
+    "url": "https://portal.inmet.gov.br/uploads/notastecnicas/Prognostico_verao_2027_CASC.pdf",
+    "data": "2026-12-18",
+    "aviso": "Tendência por região, como descrita na nota técnica. Não é previsão por estado.",
     "regioes": {
       "Norte": {
         "chuva": -2,
-        "chuva_txt": "Abaixo da média em grande parte (alta probabilidade)",
-        "temp_txt": "Acima do normal"
+        "chuva_txt": "Abaixo da média em toda a região, com déficits severos em grande parte do Pará e no norte do Tocantins",
+        "temp_txt": "Acima da média; 3 °C ou mais em áreas de RR, AM, PA, TO, AP e AC"
       },
       "Nordeste": {
         "chuva": -1,
-        "chuva_txt": "Abaixo da média em áreas",
-        "temp_txt": "Acima do normal"
+        "chuva_txt": "Abaixo da média no norte da região (até 300 mm entre MA e CE) e acima no sul (até 200 mm no sul da BA)",
+        "temp_txt": "Acima da média; mais de 2 °C em MA, PI, CE, PE, oeste da PB e norte da BA"
       },
       "Centro-Oeste": {
         "chuva": 0,
-        "chuva_txt": "Mista: acima em parte, abaixo em outras",
-        "temp_txt": "Acima do normal"
+        "chuva_txt": "Irregular: até 100 mm acima no sudeste de MT, em GO, no DF e em MS; até 200 mm abaixo no norte de MT (confiabilidade baixa)",
+        "temp_txt": "Acima da média; mais de 2 °C em grande parte de MT, no Pantanal e no centro de MS"
       },
       "Sudeste": {
         "chuva": 1,
-        "chuva_txt": "Entre a normalidade e acima da média",
-        "temp_txt": "Acima do normal"
+        "chuva_txt": "Acima da média em todos os estados, com mais de 200 mm em MG",
+        "temp_txt": "Acima da média, até 2 °C"
       },
       "Sul": {
         "chuva": 2,
-        "chuva_txt": "Entre a normalidade e acima da média",
-        "temp_txt": "Abaixo do normal no centro e sul do RS"
+        "chuva_txt": "Acima da média em todas as áreas, até 200 mm no RS, no oeste de SC e no PR",
+        "temp_txt": "Acima da média no PR e em SC; no RS, próxima da média ou até 1 °C abaixo"
       }
     }
   },
@@ -40,12 +40,12 @@
       "nome": "Norte",
       "ameaca": "Seca, rios baixos e fogo",
       "nivel": 3,
-      "resumo": "Chuva abaixo da média e calor agravam a seca: a área com seca grave passou de 8% para 29% da região entre setembro e outubro, e a vazante se prolonga nos rios Purus, Madeira e Solimões.",
+      "resumo": "Em novembro, a região teve o quadro de seca mais severo do país, com seca extrema em 8% da área. A previsão para jan–mar é de chuva abaixo da média em toda a região.",
       "sinais": [
         "Bacias dos rios Branco e Negro com níveis baixos e previsão de pouca chuva, especialmente em Roraima (Painel El Niño nº 06)",
         "64 polos de saúde indígena em Seca Severa ou Extrema, em RR, AM e AP, com cerca de 87 mil pessoas potencialmente afetadas (nov/2026, dados parciais)",
         "3.270 localidades com prioridade logística alta ou muito alta em 18/11 (eram 1.821 em 23/10); 695 rotas passam de 24 horas, todas fluviais (Censipam)",
-        "Faixa do sudeste de Roraima ao leste do Amapá passou de seca fraca para grave entre setembro e outubro (Monitor de Secas/ANA)",
+        "Seca extrema em 26% do Acre, 10% do Pará e 8% do Amazonas; seca grave em 95% de Roraima e em 90% do Amapá (54% em outubro) (Monitor de Secas/ANA, novembro, 18/12/2026)",
         "Escassez hídrica declarada nos rios Purus, Acre, Iaco e Juruá (AC/AM) até 28/02/2027; em 22/11, o rio Acre em Brasiléia, Xapuri e Rio Branco tinha as menores cotas da série para a data (ANA, Resolução nº 315/2026, 3/12/2026)"
       ]
     },
@@ -53,9 +53,9 @@
       "nome": "Nordeste",
       "ameaca": "Seca e baixa nos açudes",
       "nivel": 3,
-      "resumo": "Região com a seca mais grave do país: seca extrema em 4% da área em outubro e impactos de curto e longo prazo na maior parte do território.",
+      "resumo": "Maior percentual de área com seca do país: 97% em novembro. A previsão para jan–mar é de chuva abaixo da média no norte da região e acima no sul.",
       "sinais": [
-        "Seca grave em 16% da área da região e extrema em 4% (Monitor de Secas/ANA, outubro, via Painel El Niño nº 06)",
+        "Seca extrema em 25% de Pernambuco, 8% do Piauí e 2% da Bahia (5% em outubro); a seca se intensificou em oito dos nove estados, com exceção da Bahia (Monitor de Secas/ANA, novembro, 18/12/2026)",
         "102 de 389 açudes monitorados pela ANA abaixo de 20% em 25/11; reservatório equivalente em 43,1% (44,8% em 25/10)",
         "10 Sistemas Hídricos Locais em Estado Hidrológico Vermelho (ANA, 25/11)",
         "Dengue: temporada 2026/27 pode ser mais intensa que 2025 na Paraíba, no Ceará e na Bahia (InfoDengue)"
@@ -67,9 +67,9 @@
       "nivel": 2,
       "resumo": "Calor acima do normal e boa umidade no solo favorecem soja, milho e pastagens; chuvas frequentes podem dificultar colheitas precoces e favorecer doenças fúngicas.",
       "sinais": [
-        "Área com seca caiu de 28% para 12% da região entre setembro e outubro; seca moderada passou de 4% para 5% (Monitor de Secas/ANA)",
+        "Mato Grosso: área com seca passou de 10% para 26% entre outubro e novembro; Goiás em 28%; DF e Mato Grosso do Sul sem seca (Monitor de Secas/ANA, novembro, 18/12/2026)",
         "Pantanal: menos água no solo limita a recuperação das pastagens nativas (Painel El Niño nº 06)",
-        "Mato Grosso do Sul: semeadura da soja escalonada pela chuva mal distribuída (Conab, nov/2026)",
+        "Mato Grosso do Sul: chuva recorrente dificultou a conclusão da semeadura da soja e o manejo fitossanitário (Conab, 1º a 15/12/2026)",
         "Dengue: Distrito Federal pode ter temporada mais intensa que 2025 (InfoDengue)"
       ]
     },
@@ -77,9 +77,9 @@
       "nome": "Sudeste",
       "ameaca": "Chuva intensa e calor",
       "nivel": 2,
-      "resumo": "Chuva entre a normalidade e acima da média e calor acima do normal elevam o risco de tempestades, alagamentos e deslizamentos no verão.",
+      "resumo": "Chuva acima da média em todos os estados e calor até 2 °C acima da média são previstos para jan–mar; episódios de ZCAS podem trazer volumes expressivos de chuva.",
       "sinais": [
-        "Área com seca moderada caiu de 21% para 14% entre setembro e outubro (Monitor de Secas/ANA)",
+        "Área com seca caiu de 42% para 30% em Minas Gerais e de 100% para 77% no Espírito Santo; Rio de Janeiro e São Paulo sem seca (Monitor de Secas/ANA, novembro, 18/12/2026)",
         "Avisos de Perigo do INMET para tempestade em MG, RJ e SP em 2 e 3/12 (INMET, 2/12/2026)",
         "Norte do Espírito Santo: restrição hídrica pode limitar café conilon, pimenta-do-reino e pastagens (Painel El Niño nº 06)",
         "Dengue: Minas Gerais pode ter temporada mais intensa que 2025 (InfoDengue)"
@@ -94,7 +94,8 @@
         "Mais de 290 boletins de alerta hidrológico emitidos pelo SGB para a região em 2026",
         "Rio Uruguai: acumulados acima de 350 mm no último mês e inundações em Iraí, Itapiranga, Porto Mauá, São Borja, Itaqui e Uruguaiana (SGB)",
         "Chuva frequente pode dificultar a colheita de soja e milho precoces e aumentar doenças fúngicas (Painel El Niño nº 06)",
-        "Reservatórios de regularização do SIN na região em 80,1% em 24/11 (ANA)"
+        "Reservatórios de regularização do SIN na região em 80,1% em 24/11 (ANA)",
+        "Rio Grande do Sul: área com seca fraca passou de 9% para 45% entre outubro e novembro; Paraná e Santa Catarina sem seca (Monitor de Secas/ANA, novembro, 18/12/2026)"
       ]
     }
   ],
@@ -119,8 +120,8 @@
           "f": "MAPA, El Niño Agro"
         },
         {
-          "t": "Soja com índice de vegetação acima da média histórica em todas as regiões monitoradas, apesar da chuva irregular.",
-          "f": "Conab, Boletim de Monitoramento Agrícola, nov/2026"
+          "t": "Primeira quinzena de dezembro: pouca chuva restringiu a semeadura da soja na Bahia e levou a replantio pontual na Bahia e no Piauí; lavouras favorecidas em MT, GO, MG e RS; excesso de chuva, ventos e granizo com danos no PR, em SC e em MS.",
+          "f": "Conab, Boletim de Monitoramento Agrícola, dez/2026 (17/12/2026)"
         },
         {
           "t": "Dez–fev: chuva até 300 mm abaixo da normal no centro-norte do Pará e no norte do Amapá e até 200 mm abaixo no Maranhão, no norte e oeste do Piauí e no oeste do Ceará; acima da média em toda a Região Sul, com mais de 100 mm de anomalia no centro, oeste e norte do RS, no oeste de SC e no sudoeste do PR.",
@@ -141,6 +142,10 @@
         {
           "t": "Oeste da Bahia e sul e sudoeste do Piauí: chuva prevista abaixo de 10 mm entre 14 e 21/12 e temperaturas máximas acima da média elevam o risco de estresse hídrico na soja e no milho de sequeiro; a área com baixo armazenamento de água no solo deve se expandir até 19/12.",
           "f": "INMET, nota de 14/12/2026"
+        },
+        {
+          "t": "Jan–mar: pouca chuva e calor podem prejudicar soja, milho e mandioca de sequeiro no Norte, no Semiárido e no norte do MATOPIBA; no Centro-Oeste, no Sudeste e no Sul a chuva pode favorecer as lavouras, e o excesso, dificultar manejo e colheita e favorecer doenças fúngicas.",
+          "f": "INMET e INPE, Prognóstico Climático de Verão (18/12/2026)"
         }
       ]
     },
@@ -200,6 +205,10 @@
         {
           "t": "Dezembro: a queda deve continuar, mas o risco segue elevado no arco leste (MA, TO e PA); em Roraima as queimadas podem aumentar de dezembro a abril.",
           "f": "Painel El Niño nº 06"
+        },
+        {
+          "t": "Jan–mar: entre o Amazonas e o Pará, maior probabilidade de chuva abaixo e temperatura acima da faixa normal ao mesmo tempo, condição favorável a incêndios.",
+          "f": "CPTEC/INPE, Previsão Climática Sazonal JFM 2027 (17/12/2026)"
         }
       ]
     },
@@ -402,6 +411,30 @@
     {
       "nome": "INMET — Novo ciclo de tempestades atinge áreas da Região Sul, de Mato Grosso do Sul e de São Paulo a partir de sexta-feira (18) (16/12/2026)",
       "url": "https://portal.inmet.gov.br/noticias/novo-ciclo-de-tempestades-atinge-%C3%A1reas-da-regi%C3%A3o-sul-de-mato-grosso-do-sul-e-de-s%C3%A3o-paulo-a-partir-de-sexta-feira-18"
+    },
+    {
+      "nome": "INMET e INPE — Nota Técnica Conjunta: Prognóstico Climático de Verão 2026/2027, jan–mar (PDF, 18/12/2026)",
+      "url": "https://portal.inmet.gov.br/uploads/notastecnicas/Prognostico_verao_2027_CASC.pdf"
+    },
+    {
+      "nome": "CPTEC/INPE — Nota técnica de previsão climática sazonal JFM 2027 (17/12/2026)",
+      "url": "https://ftp.cptec.inpe.br/clima/nota_tecnica/2027/Nota_Tecnica_JFM2027.pdf"
+    },
+    {
+      "nome": "ANA — Monitor de Secas de novembro: seca se intensifica no Nordeste e no Norte (18/12/2026)",
+      "url": "https://www.gov.br/ana/pt-br/assuntos/noticias-e-eventos/noticias/seca-se-intensifica-no-nordeste-e-norte-fenomeno-se-abranda-no-sudeste-e-permanece-estavel-no-centro-oeste-e-sul-segundo-monitor-de-secas"
+    },
+    {
+      "nome": "Conab — Boletim de Monitoramento Agrícola, 1º a 15 de dezembro: contraste entre Nordeste e Centro-Sul (18/12/2026)",
+      "url": "https://www.gov.br/conab/pt-br/assuntos/noticias/distribuicao-das-chuvas-evidencia-contraste-entre-nordeste-e-centro-sul"
+    },
+    {
+      "nome": "INMET — Onda de calor é confirmada em áreas da Bahia e de Minas Gerais (18/12/2026)",
+      "url": "https://portal.inmet.gov.br/noticias/temperaturas-elevadas-no-nordeste-e-sudeste-onda-de-calor-%C3%A9-confirmada-em-%C3%A1reas-da-bahia-e-de-minas-gerais"
+    },
+    {
+      "nome": "NOAA/CPC — ENSO Diagnostic Discussion (10/12/2026)",
+      "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml"
     }
   ],
   "mapa_setores": {
@@ -409,7 +442,7 @@
     "agro": {
       "rotulo": "Agropecuária",
       "aviso": "Estados classificados pelo que os documentos dizem da região ou do estado; não é avaliação de safra por município.",
-      "fonte": "Painel El Niño nº 05 (29/10/2026) e nº 06 (02/12/2026); Conab, Boletim de Monitoramento Agrícola (nov/2026); INMET, nota de 14/12/2026",
+      "fonte": "Painel El Niño nº 05 (29/10/2026) e nº 06 (02/12/2026); Conab, Boletim de Monitoramento Agrícola (nov/2026 e 17/12/2026); INMET, nota de 14/12/2026",
       "categorias": [
         {
           "id": "seca",
@@ -421,25 +454,19 @@
           "id": "plantio",
           "rotulo": "Risco à soja e ao plantio (MATOPIBA)",
           "cor": "#eda100",
-          "nota": "Risco de estresse hídrico para a soja em floração no sul do Maranhão e no sudoeste do Piauí (Painel El Niño nº 06); atraso de plantio no MATOPIBA apontado no nº 05. Risco de estresse hídrico na soja e no milho de sequeiro no oeste da Bahia e no sul e sudoeste do Piauí na semana de 14 a 21/12 (INMET, nota de 14/12/2026)."
+          "nota": "Risco de estresse hídrico para a soja em floração no sul do Maranhão e no sudoeste do Piauí (Painel El Niño nº 06); atraso de plantio no MATOPIBA apontado no nº 05. Risco de estresse hídrico na soja e no milho de sequeiro no oeste da Bahia e no sul e sudoeste do Piauí na semana de 14 a 21/12 (INMET, nota de 14/12/2026). Na primeira quinzena de dezembro, semeadura da soja restrita na Bahia, replantio pontual na Bahia e no Piauí e chuva irregular no Maranhão (Conab, 17/12/2026)."
         },
         {
           "id": "excesso",
           "rotulo": "Excesso de chuva e umidade",
           "cor": "#2a78d6",
-          "nota": "Chuva frequente pode dificultar a colheita de soja e milho precoces e aumentar doenças fúngicas; no RS, menos radiação e temperaturas abaixo da média podem limitar o crescimento. Danos pontuais por chuva intensa e granizo (Painel El Niño nº 06; Conab, nov/2026)."
-        },
-        {
-          "id": "irregular",
-          "rotulo": "Chuva mal distribuída",
-          "cor": "#6250d6",
-          "nota": "Semeadura da soja escalonada por precipitações mal distribuídas; excesso de chuva no sudoeste do estado (Conab, nov/2026)."
+          "nota": "Chuva frequente pode dificultar a colheita de soja e milho precoces e aumentar doenças fúngicas; no RS, menos radiação e temperaturas abaixo da média podem limitar o crescimento. Danos pontuais por chuva intensa e granizo (Painel El Niño nº 06; Conab, nov/2026). Em MS, a chuva recorrente dificultou a conclusão da semeadura da soja; danos por chuva, vento ou granizo no PR e ressemeadura pontual da soja em SC (Conab, 17/12/2026)."
         },
         {
           "id": "boas",
           "rotulo": "Lavouras em boas condições",
           "cor": "#1baf7a",
-          "nota": "Soja em boas condições ou com semeadura concluída, segundo o monitoramento de novembro (Conab, nov/2026)."
+          "nota": "Soja com bom desenvolvimento em MT, GO, MG e SP na primeira quinzena de dezembro (Conab, 17/12/2026)."
         }
       ],
       "ufs": {
@@ -462,7 +489,7 @@
         "PR": "excesso",
         "SC": "excesso",
         "RS": "excesso",
-        "MS": "irregular",
+        "MS": "excesso",
         "MT": "boas",
         "GO": "boas",
         "MG": "boas",
