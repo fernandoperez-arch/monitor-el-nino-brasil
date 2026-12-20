@@ -1,33 +1,33 @@
 {
-  "data": "2026-12-18",
-  "titulo": "Verão deve ter chuva abaixo da média em todo o Norte e acima no Sul e no Sudeste; seca se intensificou em 13 estados em novembro",
-  "resumo": "INMET e INPE publicaram hoje o prognóstico de janeiro a março de 2027: chuva abaixo da média em toda a Região Norte e entre o Maranhão e o Ceará, e acima da média no Sul e no Sudeste. O Monitor de Secas de novembro, também de hoje, mostra seca em 67% do país (66% em outubro), com intensificação em 13 estados. O aviso de Grande Perigo para onda de calor foi estendido até sábado (19/12) em 147 municípios de BA, GO, MG, PI e TO; na quinta (17/12), 16 localidades registraram 40 °C ou mais. Na posição de 17/12 do ONS, o Norte caiu a 43,6%. No oceano não há dado novo: Niño 3.4 em +3,6 °C na semana de 9/12 e ONI em 2,73 (set–nov), classe El Niño muito forte.",
+  "data": "2026-12-20",
+  "titulo": "Avisos de onda de calor saem do ar; Norte tem novo mínimo nos reservatórios, com 43,2%",
+  "resumo": "Pela primeira vez na semana não há aviso de onda de calor nem aviso de Perigo ou Grande Perigo no INMET: os seis avisos ativos são de Perigo Potencial, para tempestade, chuvas intensas e baixa umidade. Na posição de 19/12 do ONS, o Norte caiu a 43,2% (43,6% em 17/12) e o Nordeste a 58,4% (59,4% em 17/12). O INPE registrou 370 focos em 19/12 no satélite de referência; o dia 18/12 aparece zerado. Não saiu boletim oficial novo desde 18/12, e a NOAA ainda não publicou a semana de 16/12: Niño 3.4 em +3,6 °C na semana de 9/12 e ONI em 2,73 (set–nov), classe El Niño muito forte. Não houve análise em 19/12; a comparação é com 18/12.",
   "pontos": [
     {
-      "tema": "Previsão para o verão",
-      "texto": "Para janeiro a março de 2027, a nota conjunta de INMET e INPE prevê déficit de chuva em toda a Região Norte, severo em grande parte do Pará e no norte do Tocantins, com temperaturas 3 °C ou mais acima da média em áreas de RR, AM, PA, TO, AP e AC. No Nordeste, a chuva pode ficar até 300 mm abaixo da média entre o Maranhão e o Ceará e até 200 mm acima no sul da Bahia. Sudeste e Sul devem ter chuva acima da média: mais de 200 mm em Minas Gerais e até 200 mm no RS, no oeste de SC e no PR. No Centro-Oeste a previsão é irregular e de confiabilidade baixa, segundo a nota. O CPTEC aponta, entre o Amazonas e o Pará, maior probabilidade de pouca chuva e calor ao mesmo tempo, condição favorável a incêndios. Fontes: INMET e INPE (18/12); CPTEC/INPE (17/12)."
-    },
-    {
-      "tema": "Seca e agricultura",
-      "texto": "Em novembro, o Norte teve o quadro mais severo do país, com seca extrema em 8% da região: 26% do Acre, 10% do Pará e 8% do Amazonas. No Amapá, a seca grave passou de 54% para 90% do estado. O Nordeste tem o maior percentual de área com seca, 97%; em Pernambuco, a seca extrema cobre 25% do estado. A seca se abrandou na Bahia, no Espírito Santo e em Minas Gerais, e o Rio de Janeiro ficou livre dela. Na primeira quinzena de dezembro, a Conab registrou semeadura da soja restrita pela falta de umidade na Bahia, com replantio pontual na Bahia e no Piauí, e danos por excesso de chuva, vento ou granizo no PR, em SC e em MS. Fontes: ANA, Monitor de Secas (18/12); Conab, Boletim de Monitoramento Agrícola (17/12)."
-    },
-    {
       "tema": "Calor e tempo severo",
-      "texto": "O aviso de Grande Perigo para onda de calor, que vencia hoje, vai até as 23h59 de 19/12. O INMET confirmou a onda de calor em cinco estações; em Barreiras (BA) ela durava 11 dias até 17/12. A maior máxima de quinta foi 41,5 °C, em Oeiras (PI); na quarta, seis localidades tinham chegado a 40 °C, e na quinta foram 16. A baixa umidade (30% a 20%) tem Perigo Potencial até 19/12 em 796 municípios de dez estados. Para tempestade, há aviso de Perigo hoje em 546 municípios de ES, MG, RJ e SP e em 178 do RS; amanhã, em 675 municípios de MS, PR, RS, SC e SP. No domingo (20/12) há Perigo Potencial em 1.604 municípios de oito estados. São 11 avisos distintos (9 ontem); a coleta conta 13 porque os de onda de calor e de baixa umidade aparecem duas vezes. Fonte: INMET."
+      "texto": "O aviso de Grande Perigo para onda de calor em BA, GO, MG, PI e TO venceu em 19/12 e não há outro ativo. Em 18/12 eram 11 avisos distintos, com um de Grande Perigo e três de Perigo; hoje são seis, todos de Perigo Potencial (em 13/12 eram nove na coleta, quatro de Grande Perigo). Para tempestade, há aviso hoje em 1.490 municípios de GO, MG, MS, PR, RJ e SP; amanhã (21/12) em 1.352 municípios de AC, AM, ES, GO, MG, MS, MT, RJ, RO e SP; e na terça (22/12) em 401 do RS e de SC. Para chuvas intensas, hoje, em 50 municípios do AC e do AM e em 140 de MA, PA e TO. A baixa umidade (30% a 20%) segue com aviso até 21/12 em 796 municípios de dez estados do Nordeste e de Minas Gerais. A coleta conta sete avisos porque o de baixa umidade aparece duas vezes. Fonte: INMET (20/12)."
     },
     {
-      "tema": "Fogo e reservatórios",
-      "texto": "No satélite de referência, o INPE registrou 712 focos em 17/12 (391 em 16/12): Maranhão 260, Ceará 163 e Bahia 102. Em sete dias (11/12 a 17/12) foram 5.508, com Pará (1.704) e Maranhão (1.697) à frente. A janela anterior (4/12 a 10/12) soma 3.695, mas tem 4/12 e 5/12 zerados e 8/12 com 33 focos; por isso as duas não são comparadas. Na posição de 17/12 do ONS, o Norte está em 43,6% (44,5% em 15/12, 53,6% há 30 dias e 54,2% há um ano), novo mínimo da série de um ano exibida no painel. Sudeste/Centro-Oeste em 61,6%, Nordeste em 59,4%, Sul em 86,2% e SIN em 61,9%. Fontes: INPE, Programa Queimadas; ONS."
+      "tema": "Reservatórios",
+      "texto": "Na posição de 19/12 do ONS, o Norte está em 43,2%: eram 43,6% em 17/12, 46,0% em 12/12, 52,6% há 30 dias e 53,9% há um ano. É o menor valor da série de um ano exibida no painel. O Nordeste caiu de 59,3% em 18/12 para 58,4% em 19/12 (58,7% há 30 dias e 44,6% há um ano). Sudeste/Centro-Oeste em 61,7% (61,0% em 12/12), Sul em 86,1% (84,2% em 12/12) e SIN em 61,8%. Fonte: ONS (19/12)."
+    },
+    {
+      "tema": "Fogo",
+      "texto": "No satélite de referência, o INPE registrou 370 focos em 19/12: Ceará 141, Roraima 50, Maranhão 36 e Pará 33. O dia 18/12 aparece com zero foco nesse satélite, embora a soma de todos os satélites tenha 5.015 detecções; o dado é tratado como ausente. Por isso a soma de sete dias (13/12 a 19/12), de 4.213 focos, não é comparada com as anteriores. Nessa janela, Pará (1.423), Maranhão (1.132) e Ceará (580) concentram os focos; por bioma, Amazônia 2.458, Caatinga 980 e Cerrado 621. Fonte: INPE, Programa Queimadas (20/12)."
     },
     {
       "tema": "Oceano",
-      "texto": "Sem dado novo da NOAA: a última semana publicada é a de 9/12, com Niño 3.4 em +3,6 °C, Niño 1+2 em +6,4 °C, Niño 3 em +4,8 °C e Niño 4 em +1,4 °C. Pelo índice relativo (RONI), que desconta o aquecimento médio dos trópicos e dá valores menores, a anomalia de novembro foi de 2,29 °C. Na previsão da NOAA de 10/12, citada na nota de INMET e INPE, há 49% de chance de El Niño forte e 32% de muito forte em janeiro a março, com enfraquecimento ao longo do outono no Brasil. O Boletim nº 06 do Painel El Niño (2/12) segue o mais recente. Fontes: NOAA/CPC; INMET e INPE; CPTEC/INPE."
+      "texto": "Sem dado novo da NOAA: a última semana publicada é a de 9/12, com Niño 3.4 em +3,6 °C, Niño 1+2 em +6,4 °C, Niño 3 em +4,8 °C e Niño 4 em +1,4 °C. O ONI segue em 2,73 (set–nov), classe El Niño muito forte. Fonte: NOAA/CPC (coleta de 20/12)."
+    },
+    {
+      "tema": "Publicações",
+      "texto": "Nenhum documento oficial novo sobre o El Niño desde 18/12 nas páginas de Cemaden, CPTEC/INPE, MAPA, OMM, INMET e ANA. Seguem como referência o prognóstico de janeiro a março de 2027 de INMET e INPE (18/12), que prevê chuva abaixo da média em toda a Região Norte e entre o Maranhão e o Ceará e acima da média no Sul e no Sudeste, o Monitor de Secas de novembro (ANA, 18/12) e o Boletim nº 06 do Painel El Niño (2/12). O verão começa amanhã, 21/12, às 17h50, segundo o INMET."
     }
   ],
   "acompanhar": [
-    "Onda de calor em BA, GO, MG, PI e TO, com aviso de Grande Perigo até 19/12; o INMET prevê menos chuva no MATOPIBA de 20/12 a 23/12",
-    "Tempestades em MS, PR, RS, SC e SP em 19/12, com avisos até 20/12",
-    "Reservatórios do Norte, em 43,6% em 17/12",
+    "Tempestades em 21/12 (Sudeste, Centro-Oeste, AC, AM e RO) e em 22/12 (RS e SC), com avisos de Perigo Potencial",
+    "Reservatórios do Norte, em 43,2% em 19/12, e do Nordeste, em 58,4%",
+    "Focos de 18/12 no satélite de referência, zerados na coleta de hoje",
     "Semana de 16/12 do Niño 3.4 e próximo ONI (out–dez) da NOAA; próxima discussão mensal da NOAA em 14/01/2027",
     "Boletim nº 07 do Painel El Niño, referente a dezembro"
   ]
