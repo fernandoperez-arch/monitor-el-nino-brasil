@@ -1,6 +1,6 @@
 {
   "_nota": "Conteúdo editorial extraído dos boletins oficiais. A rotina diária revisa este arquivo sempre que sai um boletim novo. Todo número carrega fonte e data de referência.",
-  "atualizado_em": "2026-12-22",
+  "atualizado_em": "2026-12-23",
   "previsao_sazonal": {
     "periodo": "janeiro a março/2027",
     "fonte": "INMET e INPE, Nota Técnica Conjunta — Prognóstico Climático de Verão (18/12/2026), com a previsão conjunta CPTEC/INMET/FUNCEME",
@@ -80,7 +80,7 @@
       "resumo": "Chuva acima da média em todos os estados e calor até 2 °C acima da média são previstos para jan–mar; episódios de ZCAS podem trazer volumes expressivos de chuva.",
       "sinais": [
         "Área com seca caiu de 42% para 30% em Minas Gerais e de 100% para 77% no Espírito Santo; Rio de Janeiro e São Paulo sem seca (Monitor de Secas/ANA, novembro, 18/12/2026)",
-        "Avisos de Perigo do INMET para tempestade em MG, RJ e SP em 2 e 3/12 (INMET, 2/12/2026)",
+        "Onda de calor: aviso de Grande Perigo em municípios de ES, MG, RJ e SP de 23 a 28/12 (INMET, 23/12/2026)",
         "Norte do Espírito Santo: restrição hídrica pode limitar café conilon, pimenta-do-reino e pastagens (Painel El Niño nº 06)",
         "Dengue: Minas Gerais pode ter temporada mais intensa que 2025 (InfoDengue)"
       ]
@@ -95,7 +95,8 @@
         "Rio Uruguai: acumulados acima de 350 mm no último mês e inundações em Iraí, Itapiranga, Porto Mauá, São Borja, Itaqui e Uruguaiana (SGB)",
         "Chuva frequente pode dificultar a colheita de soja e milho precoces e aumentar doenças fúngicas (Painel El Niño nº 06)",
         "Reservatórios de regularização do SIN na região em 80,1% em 24/11 (ANA)",
-        "Rio Grande do Sul: área com seca fraca passou de 9% para 45% entre outubro e novembro; Paraná e Santa Catarina sem seca (Monitor de Secas/ANA, novembro, 18/12/2026)"
+        "Rio Grande do Sul: área com seca fraca passou de 9% para 45% entre outubro e novembro; Paraná e Santa Catarina sem seca (Monitor de Secas/ANA, novembro, 18/12/2026)",
+        "21 a 28/12: previsão de 100 a 200 mm no centro-sul do Rio Grande do Sul, até 300 mm em pontos isolados do sudeste gaúcho (INMET, 21/12/2026)"
       ]
     }
   ],
@@ -140,12 +141,16 @@
           "f": "Conab, 3º Levantamento da Safra de Grãos 2026/27 (15/12/2026)"
         },
         {
-          "t": "Oeste da Bahia e sul e sudoeste do Piauí: chuva prevista abaixo de 10 mm entre 14 e 21/12 e temperaturas máximas acima da média elevam o risco de estresse hídrico na soja e no milho de sequeiro; a área com baixo armazenamento de água no solo deve se expandir até 19/12.",
-          "f": "INMET, nota de 14/12/2026"
-        },
-        {
           "t": "Jan–mar: pouca chuva e calor podem prejudicar soja, milho e mandioca de sequeiro no Norte, no Semiárido e no norte do MATOPIBA; no Centro-Oeste, no Sudeste e no Sul a chuva pode favorecer as lavouras, e o excesso, dificultar manejo e colheita e favorecer doenças fúngicas.",
           "f": "INMET e INPE, Prognóstico Climático de Verão (18/12/2026)"
+        },
+        {
+          "t": "Paraná e Santa Catarina: chuva acima de 60 mm prevista entre 22 e 29/12 no sul do PR e na serra e no oeste de SC, com possibilidade de mais de 100 mm em pontos de SC, pode dificultar o manejo e a colheita do feijão de primeira safra e favorecer doenças.",
+          "f": "INMET, nota de 22/12/2026"
+        },
+        {
+          "t": "Cana 2026/27 estimada em 694,2 milhões de toneladas, 3,1% acima da safra anterior; chuvas prolongadas interromperam a colheita no Centro-Sul, e a restrição hídrica ou a má distribuição das chuvas limitou áreas não irrigadas em AL, PE, PB, SE e AM.",
+          "f": "Conab, 3º Levantamento da Cana-de-Açúcar 2026/27 (22/12/2026)"
         }
       ]
     },
@@ -234,6 +239,10 @@
         {
           "t": "Sala de Situação do El Niño, coordenada pela Casa Civil, reúne 24 ministérios e órgãos federais.",
           "f": "MAPA"
+        },
+        {
+          "t": "Situação de emergência reconhecida em 51 cidades em 21/12 e em 27 em 22/12, por chuvas, vendaval, granizo, estiagem, seca e incêndio florestal, entre outros desastres.",
+          "f": "Defesa Civil Nacional/MIDR (21 e 22/12/2026)"
         }
       ]
     }
@@ -439,6 +448,30 @@
     {
       "nome": "NOAA/CPC — ENSO Diagnostic Discussion (10/12/2026)",
       "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml"
+    },
+    {
+      "nome": "INMET — Semana do Natal: calor acima da média, chuva no RS e no Norte (22/12/2026)",
+      "url": "https://portal.inmet.gov.br/noticias/semana-de-natal-ter%C3%A1-chuvas-concentradas-no-extremo-sul-do-rs-e-no-oeste-da-amaz%C3%B4nia-enquanto-calor-aumenta-no-brasil"
+    },
+    {
+      "nome": "INMET — Previsão para a semana de 21 a 28 de dezembro, Informativo nº 51/2026 (21/12/2026)",
+      "url": "https://portal.inmet.gov.br/noticias/inmet-divulga-previs%C3%A3o-para-semana-de-21-a-28-de-dezembro-de-2026"
+    },
+    {
+      "nome": "INMET — Previsão de chuvas e lavouras de feijão no Paraná e em Santa Catarina (22/12/2026)",
+      "url": "https://portal.inmet.gov.br/noticias/previs%C3%A3o-de-chuvas-mant%C3%AAm-aten%C3%A7%C3%A3o-%C3%A0s-lavouras-de-feij%C3%A3o-no-paran%C3%A1-e-em-santa-catarina"
+    },
+    {
+      "nome": "Conab — 3º Levantamento da Safra de Cana-de-Açúcar 2026/27 (22/12/2026)",
+      "url": "https://www.gov.br/conab/pt-br/assuntos/noticias/producao-de-cana-deve-chegar-a-694-2-milhoes-de-toneladas-na-safra-2026-27-aponta-conab"
+    },
+    {
+      "nome": "MIDR — Reconhecida emergência em 51 cidades (21/12/2026)",
+      "url": "https://www.gov.br/mdr/pt-br/noticias/reconhecida-emergencia-em-51-cidades-afetadas-por-desastres"
+    },
+    {
+      "nome": "MIDR — Reconhecida emergência em 27 cidades (22/12/2026)",
+      "url": "https://www.gov.br/mdr/pt-br/noticias/reconhecida-emergencia-em-27-cidades-afetadas-por-desastres"
     }
   ],
   "mapa_setores": {
