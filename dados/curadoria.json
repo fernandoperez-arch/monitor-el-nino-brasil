@@ -1,6 +1,6 @@
 {
   "_nota": "Conteúdo editorial extraído dos boletins oficiais. A rotina diária revisa este arquivo sempre que sai um boletim novo. Todo número carrega fonte e data de referência.",
-  "atualizado_em": "2026-12-23",
+  "atualizado_em": "2026-12-24",
   "previsao_sazonal": {
     "periodo": "janeiro a março/2027",
     "fonte": "INMET e INPE, Nota Técnica Conjunta — Prognóstico Climático de Verão (18/12/2026), com a previsão conjunta CPTEC/INMET/FUNCEME",
@@ -46,7 +46,8 @@
         "64 polos de saúde indígena em Seca Severa ou Extrema, em RR, AM e AP, com cerca de 87 mil pessoas potencialmente afetadas (nov/2026, dados parciais)",
         "3.270 localidades com prioridade logística alta ou muito alta em 18/11 (eram 1.821 em 23/10); 695 rotas passam de 24 horas, todas fluviais (Censipam)",
         "Seca extrema em 26% do Acre, 10% do Pará e 8% do Amazonas; seca grave em 95% de Roraima e em 90% do Amapá (54% em outubro) (Monitor de Secas/ANA, novembro, 18/12/2026)",
-        "Escassez hídrica declarada nos rios Purus, Acre, Iaco e Juruá (AC/AM) até 28/02/2027; em 22/11, o rio Acre em Brasiléia, Xapuri e Rio Branco tinha as menores cotas da série para a data (ANA, Resolução nº 315/2026, 3/12/2026)"
+        "Escassez hídrica declarada nos rios Purus, Acre, Iaco e Juruá (AC/AM) até 28/02/2027; em 22/11, o rio Acre em Brasiléia, Xapuri e Rio Branco tinha as menores cotas da série para a data (ANA, Resolução nº 315/2026, 3/12/2026)",
+        "Pará: Ministério da Saúde enviou orientações sobre fumaça de queimadas a cerca de 500 mil pessoas de municípios do Baixo Amazonas, do Tapajós e do Xingu (23/12/2026)"
       ]
     },
     {
@@ -80,7 +81,7 @@
       "resumo": "Chuva acima da média em todos os estados e calor até 2 °C acima da média são previstos para jan–mar; episódios de ZCAS podem trazer volumes expressivos de chuva.",
       "sinais": [
         "Área com seca caiu de 42% para 30% em Minas Gerais e de 100% para 77% no Espírito Santo; Rio de Janeiro e São Paulo sem seca (Monitor de Secas/ANA, novembro, 18/12/2026)",
-        "Onda de calor: aviso de Grande Perigo em municípios de ES, MG, RJ e SP de 23 a 28/12 (INMET, 23/12/2026)",
+        "Onda de calor: aviso de Grande Perigo em municípios de ES, MG, RJ e SP até 28/12 (INMET, 24/12/2026)",
         "Norte do Espírito Santo: restrição hídrica pode limitar café conilon, pimenta-do-reino e pastagens (Painel El Niño nº 06)",
         "Dengue: Minas Gerais pode ter temporada mais intensa que 2025 (InfoDengue)"
       ]
@@ -193,6 +194,10 @@
         {
           "t": "Planos de contingência nacionais para chuvas intensas e para seca e estiagem orientam a resposta do SUS.",
           "f": "Ministério da Saúde, SVSA"
+        },
+        {
+          "t": "Fumaça de queimadas no Pará: mensagens com orientações de proteção a cerca de 500 mil pessoas de municípios do Baixo Amazonas, do Tapajós e do Xingu; crianças, idosos, gestantes e pessoas com doenças respiratórias ou cardíacas pedem atenção redobrada.",
+          "f": "Ministério da Saúde (23/12/2026)"
         }
       ]
     },
@@ -241,8 +246,8 @@
           "f": "MAPA"
         },
         {
-          "t": "Situação de emergência reconhecida em 51 cidades em 21/12 e em 27 em 22/12, por chuvas, vendaval, granizo, estiagem, seca e incêndio florestal, entre outros desastres.",
-          "f": "Defesa Civil Nacional/MIDR (21 e 22/12/2026)"
+          "t": "Situação de emergência reconhecida em 51 cidades em 21/12, 27 em 22/12, 20 em 23/12 e 11 em 24/12, por chuvas, vendaval, granizo, estiagem, seca e incêndio florestal, entre outros desastres.",
+          "f": "Defesa Civil Nacional/MIDR (21 a 24/12/2026)"
         }
       ]
     }
@@ -472,6 +477,18 @@
     {
       "nome": "MIDR — Reconhecida emergência em 27 cidades (22/12/2026)",
       "url": "https://www.gov.br/mdr/pt-br/noticias/reconhecida-emergencia-em-27-cidades-afetadas-por-desastres"
+    },
+    {
+      "nome": "MIDR — Reconhecida emergência em 20 cidades (23/12/2026)",
+      "url": "https://www.gov.br/mdr/pt-br/noticias/reconhecida-emergencia-em-20-cidades-afetadas-por-desastres-3"
+    },
+    {
+      "nome": "MIDR — Reconhecida emergência em 11 cidades (24/12/2026)",
+      "url": "https://www.gov.br/mdr/pt-br/noticias/reconhecida-emergencia-em-11-cidades-afetadas-por-desastres-3"
+    },
+    {
+      "nome": "Ministério da Saúde — Orientações por aplicativo de mensagens em regiões afetadas por queimadas no Norte (23/12/2026)",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-saude-envia-orientacoes-por-aplicativo-de-mensagens-para-pessoas-em-regioes-afetadas-por-queimadas-no-norte"
     }
   ],
   "mapa_setores": {

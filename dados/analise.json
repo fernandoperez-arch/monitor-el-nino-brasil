@@ -1,34 +1,34 @@
 {
-  "data": "2026-12-23",
-  "titulo": "Onda de calor com aviso de Grande Perigo em 17 estados até 28/12; Norte cai a 42,9% nos reservatórios",
-  "resumo": "O INMET emitiu aviso de Grande Perigo para onda de calor em 2.237 municípios de 17 estados, de hoje até 28/12; ontem não havia aviso desse nível. No Sul, seguem avisos de Perigo para tempestade hoje, em 24/12 e em 26/12, e há aviso de Perigo para acumulado de chuva no RS em 25/12. O Norte caiu a 42,9% de energia armazenada (ONS, 21/12). O Pacífico não tem dado novo: Niño 3.4 em +3,6 °C na semana de 16/12 e ONI de 2,73 (set–nov), classe El Niño muito forte. A Defesa Civil Nacional reconheceu emergência em 51 cidades em 21/12 e em 27 em 22/12.",
+  "data": "2026-12-24",
+  "titulo": "Aviso de onda de calor segue em 16 estados e no DF até 28/12; área com aviso de Perigo para tempestade diminui no Sul",
+  "resumo": "O aviso de Grande Perigo para onda de calor foi atualizado pelo INMET e cobre 2.257 municípios de 16 estados e do Distrito Federal até 28/12. No Sul, os avisos de Perigo para tempestade ficaram restritos a municípios do RS hoje, em 25/12 e na manhã de 26/12. O Norte está com 42,7% de energia armazenada (ONS, 22/12). O Ministério da Saúde enviou orientações sobre fumaça de queimadas a cerca de 500 mil pessoas em municípios do Pará. O Pacífico não tem dado novo: Niño 3.4 em +3,6 °C na semana de 16/12 e ONI de 2,73 (set–nov), classe El Niño muito forte.",
   "pontos": [
     {
       "tema": "Calor",
-      "texto": "O aviso de Grande Perigo para onda de calor (temperatura 5 °C acima da média por mais de 5 dias) vale das 9h de hoje às 23h59 de 28/12 em 2.237 municípios de AL, BA, CE, ES, GO, MA, MG, MS, MT, PB, PE, PI, RJ, RN, SE, SP e TO. O anterior, encerrado em 19/12, cobria 147 municípios de cinco estados. Em nota de 22/12, o INMET prevê máximas próximas ou acima de 40 °C em alguns municípios do interior do Nordeste e do norte de Minas Gerais e calor acima da média em grande parte do país até domingo (27/12). O aviso de baixa umidade (30% a 20%), de Perigo Potencial, cobre 927 municípios de 12 estados até 25/12. Fonte: INMET (22 e 23/12)."
+      "texto": "O aviso de Grande Perigo para onda de calor (temperatura 5 °C acima da média por mais de 5 dias) vale até as 18h de 28/12 em 2.257 municípios de AL, BA, CE, DF, ES, GO, MA, MG, MS, MT, PB, PE, PI, RJ, RN, SP e TO. Na versão de ontem eram 2.237 municípios; o DF entrou e Sergipe saiu. O aviso de baixa umidade (30% a 20%), de Perigo Potencial, foi estendido de 25/12 para 28/12 e segue em 927 municípios de 12 estados. Para 23 a 25/12, o INMET prevê máximas de até 40 °C no Rio de Janeiro, 39 °C em Cuiabá e Teresina e 38 °C em Porto Alegre e São Paulo. Fonte: INMET (22 e 24/12)."
     },
     {
       "tema": "Tempo severo no Sul",
-      "texto": "Há aviso de Perigo para tempestade (30 a 60 mm/h ou 50 a 100 mm/dia, ventos de 60 a 100 km/h e granizo) hoje em 405 municípios do PR, do RS e de SC, em 24/12 em 262 do RS e de SC e em 26/12 em 882 do PR, do RS e de SC. Em 25/12, o aviso de Perigo é para acumulado de chuva, em 200 municípios do RS. Na previsão para 21 a 28/12, o INMET indica 100 a 200 mm no centro-sul do RS, com até 300 mm em pontos isolados do sudeste gaúcho. São 14 avisos distintos no país (oito ontem). Fonte: INMET (21 e 23/12)."
+      "texto": "Os avisos de Perigo para tempestade (30 a 60 mm/h ou 50 a 100 mm/dia, ventos de 60 a 100 km/h e granizo) cobrem só municípios do RS: 26 hoje, até as 15h; 80 em 25/12; e 66 em 26/12, até o meio-dia. Ontem, os avisos desse nível previam 262 municípios do RS e de SC para hoje e 882 do PR, do RS e de SC para 26/12, e havia aviso de Perigo para acumulado de chuva em 200 municípios do RS em 25/12, que não consta mais da lista. Avisos de Perigo Potencial para tempestade seguem no Sul até 28/12. São 21 avisos distintos no país (14 ontem), 17 deles de Perigo Potencial. Fonte: INMET (23 e 24/12)."
     },
     {
       "tema": "Reservatórios",
-      "texto": "Na posição de 21/12 do ONS, o Norte está em 42,9%: eram 43,2% em 20/12, 45,0% em 14/12, 52,2% há 30 dias e 54,0% há um ano. O Nordeste está em 58,8%, igual a 20/12 (59,6% em 14/12 e 45,3% há um ano). Sudeste/Centro-Oeste em 61,7%, Sul em 86,4% e SIN em 61,9%. Fonte: ONS (21/12)."
+      "texto": "Na posição de 22/12 do ONS, o Norte está em 42,7%: eram 42,9% em 21/12, 44,4% em 15/12, 51,9% há 30 dias e 53,9% há um ano. O Nordeste está em 58,7% (58,8% em 21/12, 59,6% em 15/12 e 45,3% há um ano). Sudeste/Centro-Oeste em 61,6%, Sul em 86,5% e SIN em 61,8%. Fonte: ONS (22/12)."
     },
     {
-      "tema": "Fogo",
-      "texto": "No satélite de referência, o INPE registrou 739 focos em 22/12, contra 496 em 21/12: Ceará 264, Maranhão 188, Piauí 63 e Bahia 52. A Caatinga teve 399 focos e a Amazônia, 170; em 21/12, a Amazônia tinha 440 e o Pará, 336 (23 em 22/12). A soma de sete dias (16/12 a 22/12) é de 2.708 focos, mas 18/12 e 20/12 seguem com zero nesse satélite, o que tratamos como dado ausente; por isso ela não é comparada com as semanas anteriores. Fonte: INPE, Programa Queimadas (23/12)."
+      "tema": "Fogo e fumaça",
+      "texto": "No satélite de referência, o INPE registrou 828 focos em 23/12, contra 739 em 22/12: Maranhão 361, Pará 308, Minas Gerais 34, Bahia 24 e Tocantins 24. A Amazônia teve 569 focos (170 em 22/12) e a Caatinga, 39 (399 em 22/12). A soma de sete dias (17/12 a 23/12) é de 3.145 focos, mas 18/12 e 20/12 seguem com zero nesse satélite, o que tratamos como dado ausente; por isso ela não é comparada com as semanas anteriores. Em 23/12, o Ministério da Saúde enviou mensagens com orientações de proteção contra a fumaça a cerca de 500 mil pessoas de municípios do Baixo Amazonas, do Tapajós e do Xingu, no Pará. Fontes: INPE, Programa Queimadas (24/12) e Ministério da Saúde (23/12)."
     },
     {
-      "tema": "Desastres e safra",
-      "texto": "A Defesa Civil Nacional reconheceu situação de emergência em 51 cidades em 21/12 e em 27 em 22/12, por chuva, enxurrada, vendaval, granizo, estiagem, seca e incêndio florestal, entre outros. Na lista de 22/12 há quatro por estiagem (AM, BA, MA e PB) e uma por incêndio florestal (Quatipuru, PA). A Conab estima a safra de cana 2026/27 em 694,2 milhões de toneladas, 3,1% acima da anterior; chuvas prolongadas interromperam a colheita no Centro-Sul, e a restrição hídrica ou a má distribuição das chuvas limitou áreas não irrigadas em AL, PE, PB, SE e AM. A nota da Conab trata do clima da safra e não cita o El Niño. Fontes: MIDR (21 e 22/12) e Conab (22/12)."
+      "tema": "Desastres",
+      "texto": "A Defesa Civil Nacional reconheceu situação de emergência em 20 cidades em 23/12 e em 11 em 24/12. Por estiagem, são oito: Barcelos (AM), Bom Jesus da Serra e Ibipitanga (BA), Turilândia (MA) e Quatipuru, Santarém Novo, Jacundá e Santo Antônio do Tauá (PA). Madalena (CE) foi reconhecida por seca, e Barcelos também por incêndio florestal. As demais são por chuva, enxurrada, inundação, vendaval, granizo e erosão, em municípios do Sul, do Sudeste e de MS. As notas não atribuem os desastres ao El Niño. Fonte: MIDR (23 e 24/12)."
     }
   ],
   "acompanhar": [
-    "Onda de calor em 17 estados, com aviso de Grande Perigo até 28/12",
-    "Tempestades no Sul em 24/12 e 26/12 e acumulado de chuva no RS em 25/12",
-    "Reservatórios do Norte, em 42,9% em 21/12",
-    "Focos de 18/12 e 20/12 no satélite de referência, ainda zerados",
+    "Onda de calor em 16 estados e no DF, com aviso de Grande Perigo até 28/12",
+    "Tempestades no RS em 25/12 e na manhã de 26/12",
+    "Reservatórios do Norte, em 42,7% em 22/12",
+    "Focos no Maranhão e no Pará e fumaça no Pará; dados de 18/12 e 20/12 ainda zerados no satélite de referência",
     "Próximo ONI (out–dez) da NOAA e discussão mensal em 14/01/2027; números consolidados de 2026 da OMM em 14/01/2027",
     "Boletim nº 07 do Painel El Niño, referente a dezembro"
   ]
