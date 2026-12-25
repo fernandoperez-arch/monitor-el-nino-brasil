@@ -1,6 +1,6 @@
 {
   "_nota": "Conteúdo editorial extraído dos boletins oficiais. A rotina diária revisa este arquivo sempre que sai um boletim novo. Todo número carrega fonte e data de referência.",
-  "atualizado_em": "2026-12-24",
+  "atualizado_em": "2026-12-25",
   "previsao_sazonal": {
     "periodo": "janeiro a março/2027",
     "fonte": "INMET e INPE, Nota Técnica Conjunta — Prognóstico Climático de Verão (18/12/2026), com a previsão conjunta CPTEC/INMET/FUNCEME",
@@ -81,7 +81,7 @@
       "resumo": "Chuva acima da média em todos os estados e calor até 2 °C acima da média são previstos para jan–mar; episódios de ZCAS podem trazer volumes expressivos de chuva.",
       "sinais": [
         "Área com seca caiu de 42% para 30% em Minas Gerais e de 100% para 77% no Espírito Santo; Rio de Janeiro e São Paulo sem seca (Monitor de Secas/ANA, novembro, 18/12/2026)",
-        "Onda de calor: aviso de Grande Perigo em municípios de ES, MG, RJ e SP até 28/12 (INMET, 24/12/2026)",
+        "Onda de calor: aviso de Grande Perigo em municípios de ES, MG, RJ e SP até 28/12 (INMET, 25/12/2026)",
         "Norte do Espírito Santo: restrição hídrica pode limitar café conilon, pimenta-do-reino e pastagens (Painel El Niño nº 06)",
         "Dengue: Minas Gerais pode ter temporada mais intensa que 2025 (InfoDengue)"
       ]
@@ -248,6 +248,10 @@
         {
           "t": "Situação de emergência reconhecida em 51 cidades em 21/12, 27 em 22/12, 20 em 23/12 e 11 em 24/12, por chuvas, vendaval, granizo, estiagem, seca e incêndio florestal, entre outros desastres.",
           "f": "Defesa Civil Nacional/MIDR (21 a 24/12/2026)"
+        },
+        {
+          "t": "Incêndios e estiagem na Amazônia em 2026: emergência reconhecida em dezenas de municípios e R$ 69 milhões aprovados em planos de trabalho até o início de dezembro.",
+          "f": "MIDR, balanço 2023-2026 (24/12/2026)"
         }
       ]
     }
@@ -485,6 +489,10 @@
     {
       "nome": "MIDR — Reconhecida emergência em 11 cidades (24/12/2026)",
       "url": "https://www.gov.br/mdr/pt-br/noticias/reconhecida-emergencia-em-11-cidades-afetadas-por-desastres-3"
+    },
+    {
+      "nome": "MIDR — Balanço 2023-2026 da resposta a desastres (24/12/2026)",
+      "url": "https://www.gov.br/mdr/pt-br/noticias/midr-repassa-mais-de-r-5-bi-para-resposta-a-desastres-e-reconstrucao-no-pais"
     },
     {
       "nome": "Ministério da Saúde — Orientações por aplicativo de mensagens em regiões afetadas por queimadas no Norte (23/12/2026)",
