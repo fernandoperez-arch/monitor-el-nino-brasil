@@ -1,6 +1,6 @@
 {
   "_nota": "Conteúdo editorial extraído dos boletins oficiais. A rotina diária revisa este arquivo sempre que sai um boletim novo. Todo número carrega fonte e data de referência.",
-  "atualizado_em": "2026-12-25",
+  "atualizado_em": "2026-12-26",
   "previsao_sazonal": {
     "periodo": "janeiro a março/2027",
     "fonte": "INMET e INPE, Nota Técnica Conjunta — Prognóstico Climático de Verão (18/12/2026), com a previsão conjunta CPTEC/INMET/FUNCEME",
@@ -59,7 +59,8 @@
         "Seca extrema em 25% de Pernambuco, 8% do Piauí e 2% da Bahia (5% em outubro); a seca se intensificou em oito dos nove estados, com exceção da Bahia (Monitor de Secas/ANA, novembro, 18/12/2026)",
         "102 de 389 açudes monitorados pela ANA abaixo de 20% em 25/11; reservatório equivalente em 43,1% (44,8% em 25/10)",
         "10 Sistemas Hídricos Locais em Estado Hidrológico Vermelho (ANA, 25/11)",
-        "Dengue: temporada 2026/27 pode ser mais intensa que 2025 na Paraíba, no Ceará e na Bahia (InfoDengue)"
+        "Dengue: temporada 2026/27 pode ser mais intensa que 2025 na Paraíba, no Ceará e na Bahia (InfoDengue)",
+        "Norte da região: estação chuvosa começa em fevereiro com sinal de possível déficit de chuva; a influência do Atlântico ainda é incerta (INPE, 22/12/2026)"
       ]
     },
     {
@@ -81,7 +82,7 @@
       "resumo": "Chuva acima da média em todos os estados e calor até 2 °C acima da média são previstos para jan–mar; episódios de ZCAS podem trazer volumes expressivos de chuva.",
       "sinais": [
         "Área com seca caiu de 42% para 30% em Minas Gerais e de 100% para 77% no Espírito Santo; Rio de Janeiro e São Paulo sem seca (Monitor de Secas/ANA, novembro, 18/12/2026)",
-        "Onda de calor: aviso de Grande Perigo em municípios de ES, MG, RJ e SP até 28/12 (INMET, 25/12/2026)",
+        "Onda de calor: aviso de Grande Perigo em municípios de ES, MG, RJ e SP até 28/12 (INMET, 26/12/2026)",
         "Norte do Espírito Santo: restrição hídrica pode limitar café conilon, pimenta-do-reino e pastagens (Painel El Niño nº 06)",
         "Dengue: Minas Gerais pode ter temporada mais intensa que 2025 (InfoDengue)"
       ]
@@ -493,6 +494,14 @@
     {
       "nome": "MIDR — Balanço 2023-2026 da resposta a desastres (24/12/2026)",
       "url": "https://www.gov.br/mdr/pt-br/noticias/midr-repassa-mais-de-r-5-bi-para-resposta-a-desastres-e-reconstrucao-no-pais"
+    },
+    {
+      "nome": "MIDR — Dicas de proteção contra calor e chuva intensa no verão de El Niño (25/12/2026)",
+      "url": "https://www.gov.br/mdr/pt-br/noticias/confira-dicas-para-se-proteger-dos-efeitos-extremos-do-el-nino-neste-verao"
+    },
+    {
+      "nome": "INPE — Sob El Niño, Brasil terá verão com múltiplos focos de atenção (22/12/2026)",
+      "url": "https://www.gov.br/inpe/pt-br/assuntos/ultimas-noticias/sob-el-nino-brasil-tera-verao-com-multiplos-focos-de-atencao"
     },
     {
       "nome": "Ministério da Saúde — Orientações por aplicativo de mensagens em regiões afetadas por queimadas no Norte (23/12/2026)",
