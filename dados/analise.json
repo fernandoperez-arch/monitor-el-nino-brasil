@@ -1,34 +1,31 @@
 {
-  "data": "2026-12-26",
-  "titulo": "Aviso de Perigo para tempestade alcança 553 municípios do Sul, de MS e de SP em 27/12; onda de calor segue até 28/12",
-  "resumo": "O INMET prevê para amanhã, 27/12, tempestades de nível Perigo em 553 municípios de PR, RS, SC, MS e SP. O aviso de Grande Perigo para acumulado de chuva no Rio Grande do Sul, válido até a noite de 25/12, não consta mais da lista. A onda de calor segue com aviso de Grande Perigo em 2.257 municípios de 16 estados e do Distrito Federal, até 28/12. O Norte recuou para 42,0% de energia armazenada (ONS, 24/12), o menor valor da série de um ano exibida no painel. O Pacífico não tem dado novo: Niño 3.4 em +3,6 °C na semana de 16/12 e ONI de 2,73 (set–nov), classe El Niño muito forte.",
+  "data": "2026-12-27",
+  "titulo": "Onda de calor é prorrogada até 29/12 e passa a cobrir 10 estados e o DF; aviso para tempestade no Sul baixa de nível",
+  "resumo": "O INMET substituiu o aviso de Grande Perigo para onda de calor: o novo vale até 29/12, em 1.940 municípios de 10 estados e do Distrito Federal (eram 2.257, em 16 estados e no DF). O aviso de Perigo para tempestade previsto para hoje em 553 municípios não consta mais da lista; o que está em vigor no Sul, em MS, MT e SP é de Perigo Potencial. O Norte recuou para 41,8% de energia armazenada (ONS, 25/12), o menor valor da série de um ano exibida no painel. O Pacífico não tem dado novo: Niño 3.4 em +3,6 °C na semana de 16/12 e ONI de 2,73 (set–nov), classe El Niño muito forte.",
   "pontos": [
     {
-      "tema": "Tempestades",
-      "texto": "O aviso de Perigo para tempestade (30 a 60 mm/h ou 50 a 100 mm/dia, ventos de 60 a 100 km/h e granizo) cobre 66 municípios do RS hoje, até o meio-dia, e 553 municípios de MS, PR, RS, SC e SP em 27/12, das 11h às 23h59; este último não constava da lista de ontem. Avisos de Perigo Potencial para tempestade alcançam PR, SC, SP e MS até 29/12 e o RS até 30/12. São 21 avisos distintos no país, o mesmo número de ontem. Fonte: INMET (25 e 26/12)."
+      "tema": "Calor",
+      "texto": "O novo aviso de Grande Perigo para onda de calor (temperatura 5 °C acima da média por mais de 5 dias) vale até as 23h59 de 29/12, em 1.940 municípios de BA, DF, GO, MG, MS, MT, PI, PR, RJ, SP e TO. Em relação ao de ontem, que ia até 28/12, entrou o PR e saíram AL, CE, ES, MA, PB, PE e RN. O aviso de baixa umidade (30% a 20%), de Perigo Potencial, passou de 927 para 2.061 municípios, em 14 estados e no DF, até as 18h de 29/12. Fonte: INMET (26 e 27/12)."
     },
     {
-      "tema": "Calor",
-      "texto": "O aviso de Grande Perigo para onda de calor (temperatura 5 °C acima da média por mais de 5 dias) segue sem alteração até as 18h de 28/12, em 2.257 municípios de AL, BA, CE, DF, ES, GO, MA, MG, MS, MT, PB, PE, PI, RJ, RN, SP e TO. O aviso de baixa umidade (30% a 20%), de Perigo Potencial, também foi mantido até 28/12, em 927 municípios de 12 estados. Fonte: INMET (26/12)."
+      "tema": "Tempestades",
+      "texto": "Não há aviso de nível Perigo para tempestade na lista de hoje. O de Perigo Potencial (20 a 30 mm/h ou até 50 mm/dia, ventos de 40 a 60 km/h e granizo) cobre 823 municípios de MS, MT, PR, RS, SC e SP hoje e 1.245 de MS, PR, RS, SC e SP em 28 e 29/12; no RS há aviso também para 30/12. No Norte, o de chuvas intensas alcança 109 municípios de AC, AM, MT e RO até 29/12. São 9 avisos distintos no país, contra 21 ontem; parte da queda vem de avisos diários reunidos em um só de vários dias. Fonte: INMET (26 e 27/12)."
     },
     {
       "tema": "Reservatórios",
-      "texto": "Na posição de 24/12 do ONS, o Norte está em 42,0%: eram 42,4% em 23/12, 43,6% em 17/12, 51,3% há 30 dias e 53,8% há um ano. O Nordeste está em 58,4% (58,6% em 23/12, 59,3% em 17/12 e 45,6% há um ano). O Sudeste/Centro-Oeste ficou em 61,4%, o Sul está em 86,7% e o SIN, em 61,6%. Fonte: ONS (24/12)."
+      "texto": "Na posição de 25/12 do ONS, o Norte está em 41,8%: eram 42,0% em 24/12, 43,4% em 18/12, 51,2% há 30 dias e 53,8% há um ano. O Nordeste está em 58,5% (58,4% em 24/12, 59,2% em 18/12 e 45,7% há um ano). O Sudeste/Centro-Oeste está em 61,3%, o Sul em 86,8% e o SIN em 61,5%. Fonte: ONS (25/12)."
     },
     {
       "tema": "Fogo",
-      "texto": "No satélite de referência, o INPE registrou 611 focos em 25/12, contra 395 em 24/12: Maranhão 164, Ceará 146, Pará 120, Bahia 60 e Rondônia 26. A Amazônia teve 262 focos e a Caatinga, 213. O número de um único dia varia com a passagem do satélite e com as nuvens e não indica, sozinho, uma tendência. A soma de sete dias (19/12 a 25/12) é de 3.439 focos, com Pará (1.022), Maranhão (755) e Ceará (615) à frente, mas 20/12 segue com zero nesse satélite, o que tratamos como dado ausente; por isso ela não é comparada com a semana anterior. Fonte: INPE, Programa Queimadas (26/12)."
-    },
-    {
-      "tema": "Verão e proteção",
-      "texto": "A Defesa Civil Nacional publicou em 25/12 orientações para o verão sob El Niño: beber água mesmo sem sede, evitar sol e atividade física ao ar livre das 10h às 17h e nunca atravessar ruas alagadas. Em nota de 22/12, o INPE informa que o pico do El Niño é previsto entre o fim de 2026 e janeiro de 2027. No norte do Nordeste, que entra na estação chuvosa em fevereiro, há sinal de possível déficit de chuva, e o efeito do Atlântico ainda é incerto. Fontes: MIDR (25/12) e INPE (22/12)."
+      "texto": "No satélite de referência, o INPE registrou 843 focos em 26/12, contra 611 em 25/12. O Pará teve 652, ante 120 na véspera; em seguida vêm Amapá (87), Mato Grosso (35) e Maranhão (27). O Ceará, com 146 focos em 25/12, não teve registro. A Amazônia somou 786. O número de um único dia varia com a passagem do satélite e com as nuvens e não indica, sozinho, uma tendência. A soma de sete dias (20/12 a 26/12) é de 3.912 focos, com Pará (1.641), Maranhão (746) e Ceará (474) à frente, mas 20/12 segue com zero nesse satélite, o que tratamos como dado ausente; por isso ela não é comparada com a semana anterior. Fonte: INPE, Programa Queimadas (27/12)."
     }
   ],
   "acompanhar": [
-    "Tempestades em PR, RS, SC, MS e SP em 27/12",
-    "Onda de calor em 16 estados e no DF, com aviso de Grande Perigo até 28/12",
-    "Reservatórios do Norte, em 42,0% em 24/12",
-    "Focos no Maranhão, no Ceará e no Pará; dados de 18/12 e 20/12 ainda zerados no satélite de referência",
+    "Onda de calor em 10 estados e no DF, com aviso de Grande Perigo até 29/12",
+    "Tempestades em PR, RS, SC, MS e SP em 28 e 29/12",
+    "Reservatórios do Norte, em 41,8% em 25/12",
+    "Focos no Pará e no Amapá; dados de 18/12 e 20/12 ainda zerados no satélite de referência",
+    "Próximo valor semanal do Niño 3.4 (NOAA); o último é da semana de 16/12",
     "Próximo ONI (out–dez) da NOAA e discussão mensal em 14/01/2027; números consolidados de 2026 da OMM em 14/01/2027",
     "Boletim nº 07 do Painel El Niño, referente a dezembro"
   ]
