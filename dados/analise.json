@@ -1,32 +1,35 @@
 {
-  "data": "2026-12-27",
-  "titulo": "Onda de calor é prorrogada até 29/12 e passa a cobrir 10 estados e o DF; aviso para tempestade no Sul baixa de nível",
-  "resumo": "O INMET substituiu o aviso de Grande Perigo para onda de calor: o novo vale até 29/12, em 1.940 municípios de 10 estados e do Distrito Federal (eram 2.257, em 16 estados e no DF). O aviso de Perigo para tempestade previsto para hoje em 553 municípios não consta mais da lista; o que está em vigor no Sul, em MS, MT e SP é de Perigo Potencial. O Norte recuou para 41,8% de energia armazenada (ONS, 25/12), o menor valor da série de um ano exibida no painel. O Pacífico não tem dado novo: Niño 3.4 em +3,6 °C na semana de 16/12 e ONI de 2,73 (set–nov), classe El Niño muito forte.",
+  "data": "2026-12-28",
+  "titulo": "INMET prevê janeiro com mais chuva no Nordeste e menos no Norte; onda de calor segue até 30/12 e o Sul volta a ter aviso de Perigo para tempestade",
+  "resumo": "A previsão do INMET para janeiro, publicada hoje, indica chuva acima da média na maior parte do Nordeste, abaixo em grande parte do Norte e irregular no Sul. O aviso de Grande Perigo para onda de calor vale até 29/12 em 1.940 municípios, e um novo cobre 2.387 em 30/12, em 15 estados e no DF. No Sul, há aviso de Perigo para tempestade em 29 e 30/12. No Pacífico, o Niño 3.4 ficou em +3,6 °C na semana de 23/12, o mesmo valor das duas anteriores; o ONI é de 2,73 (set–nov), classe El Niño muito forte.",
   "pontos": [
     {
-      "tema": "Calor",
-      "texto": "O novo aviso de Grande Perigo para onda de calor (temperatura 5 °C acima da média por mais de 5 dias) vale até as 23h59 de 29/12, em 1.940 municípios de BA, DF, GO, MG, MS, MT, PI, PR, RJ, SP e TO. Em relação ao de ontem, que ia até 28/12, entrou o PR e saíram AL, CE, ES, MA, PB, PE e RN. O aviso de baixa umidade (30% a 20%), de Perigo Potencial, passou de 927 para 2.061 municípios, em 14 estados e no DF, até as 18h de 29/12. Fonte: INMET (26 e 27/12)."
+      "tema": "Pacífico",
+      "texto": "O Niño 3.4 marcou +3,6 °C na semana de 23/12, pela terceira semana seguida. Junto à costa da América do Sul, o Niño 1+2 caiu para +5,2 °C: eram +6,0 °C na semana de 16/12 e +6,4 °C na de 9/12. É o menor valor desde a semana de 14/10. O Niño 3 (+4,9 °C) e o Niño 4 (+1,4 °C) não mudaram. Fonte: NOAA/CPC (semana de 23/12)."
     },
     {
-      "tema": "Tempestades",
-      "texto": "Não há aviso de nível Perigo para tempestade na lista de hoje. O de Perigo Potencial (20 a 30 mm/h ou até 50 mm/dia, ventos de 40 a 60 km/h e granizo) cobre 823 municípios de MS, MT, PR, RS, SC e SP hoje e 1.245 de MS, PR, RS, SC e SP em 28 e 29/12; no RS há aviso também para 30/12. No Norte, o de chuvas intensas alcança 109 municípios de AC, AM, MT e RO até 29/12. São 9 avisos distintos no país, contra 21 ontem; parte da queda vem de avisos diários reunidos em um só de vários dias. Fonte: INMET (26 e 27/12)."
+      "tema": "Previsão para janeiro",
+      "texto": "O INMET prevê chuva acima da média na maior parte do Nordeste, no Tocantins, em GO, no DF e em MS, com possibilidade também em MG, RJ e ES. Prevê chuva abaixo da média em grande parte do Norte e irregular no Sul e em MT. É a previsão do modelo do INMET para um só mês. O prognóstico conjunto para janeiro a março, de 18/12, indica chuva abaixo da média no norte do Nordeste e acima em todo o Sul; ele continua sendo a referência do mapa do painel. Em janeiro, a temperatura deve ficar acima da média em grande parte do país. Fonte: INMET (28/12); INMET e INPE (18/12)."
+    },
+    {
+      "tema": "Calor e tempestades",
+      "texto": "O aviso de Grande Perigo para onda de calor até 29/12 não mudou. O de 30/12 inclui CE, ES, MA, PB e PE, que não estão no atual. No Sul, o aviso de Perigo para tempestade (50 a 100 mm/dia, ventos de 60 a 100 km/h e granizo) cobre 501 municípios de PR, SC e RS em 29/12 e 275 do RS em 30/12; ontem, os avisos para essas datas eram de Perigo Potencial. O de baixa umidade cobre 746 municípios hoje e 1.226 em 29/12. São 15 avisos distintos no país, contra 9 ontem. Fonte: INMET (27 e 28/12)."
     },
     {
       "tema": "Reservatórios",
-      "texto": "Na posição de 25/12 do ONS, o Norte está em 41,8%: eram 42,0% em 24/12, 43,4% em 18/12, 51,2% há 30 dias e 53,8% há um ano. O Nordeste está em 58,5% (58,4% em 24/12, 59,2% em 18/12 e 45,7% há um ano). O Sudeste/Centro-Oeste está em 61,3%, o Sul em 86,8% e o SIN em 61,5%. Fonte: ONS (25/12)."
+      "texto": "Na posição de 27/12 do ONS, o Norte está em 41,5%, novo menor valor da série de um ano exibida no painel: eram 41,8% em 25/12, 43,2% em 20/12, 50,8% há 30 dias e 54,1% há um ano. O Nordeste recuou para 58,0% (58,5% em 25/12 e 46,0% há um ano). O Sudeste/Centro-Oeste segue em 61,3% e o Sul em 86,8%; o SIN está em 61,4%. Fonte: ONS (27/12)."
     },
     {
       "tema": "Fogo",
-      "texto": "No satélite de referência, o INPE registrou 843 focos em 26/12, contra 611 em 25/12. O Pará teve 652, ante 120 na véspera; em seguida vêm Amapá (87), Mato Grosso (35) e Maranhão (27). O Ceará, com 146 focos em 25/12, não teve registro. A Amazônia somou 786. O número de um único dia varia com a passagem do satélite e com as nuvens e não indica, sozinho, uma tendência. A soma de sete dias (20/12 a 26/12) é de 3.912 focos, com Pará (1.641), Maranhão (746) e Ceará (474) à frente, mas 20/12 segue com zero nesse satélite, o que tratamos como dado ausente; por isso ela não é comparada com a semana anterior. Fonte: INPE, Programa Queimadas (27/12)."
+      "texto": "No satélite de referência, o INPE registrou 194 focos em 27/12, contra 843 em 26/12. O Pará passou de 652 para 9. O Ceará teve 80, depois de um dia sem registro; em seguida vêm Piauí (24) e Bahia (16). O número de um único dia varia com a passagem do satélite e com as nuvens e não indica, sozinho, uma tendência. A soma de sete dias (21 a 27/12) é de 4.106 focos, com Pará (1.650), Maranhão (759) e Ceará (554) à frente. Ela não é comparada com a semana anterior, que tem dois dias zerados nesse satélite (18 e 20/12), tratados como dado ausente. Fonte: INPE, Programa Queimadas (28/12)."
     }
   ],
   "acompanhar": [
-    "Onda de calor em 10 estados e no DF, com aviso de Grande Perigo até 29/12",
-    "Tempestades em PR, RS, SC, MS e SP em 28 e 29/12",
-    "Reservatórios do Norte, em 41,8% em 25/12",
-    "Focos no Pará e no Amapá; dados de 18/12 e 20/12 ainda zerados no satélite de referência",
-    "Próximo valor semanal do Niño 3.4 (NOAA); o último é da semana de 16/12",
+    "Tempestades no PR, em SC e no RS em 29/12 e no RS em 30/12, com aviso de Perigo",
+    "Onda de calor: aviso de Grande Perigo até 29/12 e, em área maior, em 30/12",
+    "Reservatórios do Norte, em 41,5% em 27/12",
+    "Niño 1+2, em queda há duas semanas, e próximo valor semanal do Niño 3.4 (NOAA)",
     "Próximo ONI (out–dez) da NOAA e discussão mensal em 14/01/2027; números consolidados de 2026 da OMM em 14/01/2027",
-    "Boletim nº 07 do Painel El Niño, referente a dezembro"
+    "Boletim nº 07 do Painel El Niño, referente a dezembro, e próximo informativo semanal do INMET"
   ]
 }

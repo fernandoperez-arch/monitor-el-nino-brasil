@@ -1,6 +1,6 @@
 {
   "_nota": "Conteúdo editorial extraído dos boletins oficiais. A rotina diária revisa este arquivo sempre que sai um boletim novo. Todo número carrega fonte e data de referência.",
-  "atualizado_em": "2026-12-27",
+  "atualizado_em": "2026-12-28",
   "previsao_sazonal": {
     "periodo": "janeiro a março/2027",
     "fonte": "INMET e INPE, Nota Técnica Conjunta — Prognóstico Climático de Verão (18/12/2026), com a previsão conjunta CPTEC/INMET/FUNCEME",
@@ -47,7 +47,8 @@
         "3.270 localidades com prioridade logística alta ou muito alta em 18/11 (eram 1.821 em 23/10); 695 rotas passam de 24 horas, todas fluviais (Censipam)",
         "Seca extrema em 26% do Acre, 10% do Pará e 8% do Amazonas; seca grave em 95% de Roraima e em 90% do Amapá (54% em outubro) (Monitor de Secas/ANA, novembro, 18/12/2026)",
         "Escassez hídrica declarada nos rios Purus, Acre, Iaco e Juruá (AC/AM) até 28/02/2027; em 22/11, o rio Acre em Brasiléia, Xapuri e Rio Branco tinha as menores cotas da série para a data (ANA, Resolução nº 315/2026, 3/12/2026)",
-        "Pará: Ministério da Saúde enviou orientações sobre fumaça de queimadas a cerca de 500 mil pessoas de municípios do Baixo Amazonas, do Tapajós e do Xingu (23/12/2026)"
+        "Pará: Ministério da Saúde enviou orientações sobre fumaça de queimadas a cerca de 500 mil pessoas de municípios do Baixo Amazonas, do Tapajós e do Xingu (23/12/2026)",
+        "Janeiro: chuva abaixo da média na maior parte da região e acima no Tocantins, no oeste do Acre e em áreas do Amazonas (INMET, 28/12/2026)"
       ]
     },
     {
@@ -60,7 +61,8 @@
         "102 de 389 açudes monitorados pela ANA abaixo de 20% em 25/11; reservatório equivalente em 43,1% (44,8% em 25/10)",
         "10 Sistemas Hídricos Locais em Estado Hidrológico Vermelho (ANA, 25/11)",
         "Dengue: temporada 2026/27 pode ser mais intensa que 2025 na Paraíba, no Ceará e na Bahia (InfoDengue)",
-        "Norte da região: estação chuvosa começa em fevereiro com sinal de possível déficit de chuva; a influência do Atlântico ainda é incerta (INPE, 22/12/2026)"
+        "Norte da região: estação chuvosa começa em fevereiro com sinal de possível déficit de chuva; a influência do Atlântico ainda é incerta (INPE, 22/12/2026)",
+        "Janeiro: chuva acima da média na maior parte da região, com os maiores acumulados no centro do MATOPIBA e no centro-sul da Bahia (INMET, 28/12/2026)"
       ]
     },
     {
@@ -72,7 +74,8 @@
         "Mato Grosso: área com seca passou de 10% para 26% entre outubro e novembro; Goiás em 28%; DF e Mato Grosso do Sul sem seca (Monitor de Secas/ANA, novembro, 18/12/2026)",
         "Pantanal: menos água no solo limita a recuperação das pastagens nativas (Painel El Niño nº 06)",
         "Mato Grosso do Sul: chuva recorrente dificultou a conclusão da semeadura da soja e o manejo fitossanitário (Conab, 1º a 15/12/2026)",
-        "Dengue: Distrito Federal pode ter temporada mais intensa que 2025 (InfoDengue)"
+        "Dengue: Distrito Federal pode ter temporada mais intensa que 2025 (InfoDengue)",
+        "Janeiro: chuva acima da média em MS, GO e DF e mal distribuída em MT; no sudoeste de MS, a temperatura média pode superar a normal em 2 °C (INMET, 28/12/2026)"
       ]
     },
     {
@@ -82,9 +85,10 @@
       "resumo": "Chuva acima da média em todos os estados e calor até 2 °C acima da média são previstos para jan–mar; episódios de ZCAS podem trazer volumes expressivos de chuva.",
       "sinais": [
         "Área com seca caiu de 42% para 30% em Minas Gerais e de 100% para 77% no Espírito Santo; Rio de Janeiro e São Paulo sem seca (Monitor de Secas/ANA, novembro, 18/12/2026)",
-        "Onda de calor: aviso de Grande Perigo em municípios de MG, RJ e SP até 29/12 (INMET, 27/12/2026)",
+        "Onda de calor: aviso de Grande Perigo em municípios de MG, RJ e SP até 29/12 e, em 30/12, também do ES (INMET, 28/12/2026)",
         "Norte do Espírito Santo: restrição hídrica pode limitar café conilon, pimenta-do-reino e pastagens (Painel El Niño nº 06)",
-        "Dengue: Minas Gerais pode ter temporada mais intensa que 2025 (InfoDengue)"
+        "Dengue: Minas Gerais pode ter temporada mais intensa que 2025 (InfoDengue)",
+        "Janeiro: possibilidade de chuva acima da média em MG, RJ e ES; em SP, próxima ou acima no centro-oeste do estado e próxima ou abaixo nas demais áreas (INMET, 28/12/2026)"
       ]
     },
     {
@@ -98,7 +102,8 @@
         "Chuva frequente pode dificultar a colheita de soja e milho precoces e aumentar doenças fúngicas (Painel El Niño nº 06)",
         "Reservatórios de regularização do SIN na região em 80,1% em 24/11 (ANA)",
         "Rio Grande do Sul: área com seca fraca passou de 9% para 45% entre outubro e novembro; Paraná e Santa Catarina sem seca (Monitor de Secas/ANA, novembro, 18/12/2026)",
-        "21 a 28/12: previsão de 100 a 200 mm no centro-sul do Rio Grande do Sul, até 300 mm em pontos isolados do sudeste gaúcho (INMET, 21/12/2026)"
+        "Tempestade: aviso de Perigo em 501 municípios do PR, de SC e do RS em 29/12 e em 275 do RS em 30/12, com chuva de 50 a 100 mm/dia, ventos de 60 a 100 km/h e granizo (INMET, 28/12/2026)",
+        "Janeiro: chuva irregular, acima da média no norte do PR e no extremo sul do RS e próxima ou abaixo em grande parte do PR, de SC e no centro e nordeste do RS (INMET, 28/12/2026)"
       ]
     }
   ],
@@ -153,6 +158,10 @@
         {
           "t": "Cana 2026/27 estimada em 694,2 milhões de toneladas, 3,1% acima da safra anterior; chuvas prolongadas interromperam a colheita no Centro-Sul, e a restrição hídrica ou a má distribuição das chuvas limitou áreas não irrigadas em AL, PE, PB, SE e AM.",
           "f": "Conab, 3º Levantamento da Cana-de-Açúcar 2026/27 (22/12/2026)"
+        },
+        {
+          "t": "Janeiro: chuva acima da média pode favorecer soja, milho e feijão no MATOPIBA, em GO, no DF e em MG, e também doenças fúngicas; no norte de MT e no sudoeste do PA há risco de estresse hídrico; no Oeste do PR e de SC, menos chuva pode favorecer a colheita da soja precoce; na Campanha e no sudeste do RS, a falta de umidade pode prejudicar a soja semeada mais tarde.",
+          "f": "INMET, previsão climática para janeiro (28/12/2026)"
         }
       ]
     },
@@ -370,6 +379,10 @@
     {
       "nome": "INMET — Prognóstico climático de verão 2026-27",
       "url": "https://portal.inmet.gov.br/uploads/notastecnicas/Prognostico_Verao_2026-2.pdf"
+    },
+    {
+      "nome": "INMET — Previsão climática para janeiro de 2027 (notícia de 28/12/2026)",
+      "url": "https://portal.inmet.gov.br/noticias/janeiro-como-ser%C3%A1-o-clima-no-brasil-5"
     },
     {
       "nome": "INMET — Avisos meteorológicos (Alert-AS)",
