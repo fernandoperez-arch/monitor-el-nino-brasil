@@ -1,6 +1,6 @@
 {
   "_nota": "Conteúdo editorial extraído dos boletins oficiais. A rotina diária revisa este arquivo sempre que sai um boletim novo. Todo número carrega fonte e data de referência.",
-  "atualizado_em": "2026-12-28",
+  "atualizado_em": "2027-01-01",
   "previsao_sazonal": {
     "periodo": "janeiro a março/2027",
     "fonte": "INMET e INPE, Nota Técnica Conjunta — Prognóstico Climático de Verão (18/12/2026), com a previsão conjunta CPTEC/INMET/FUNCEME",
@@ -42,13 +42,14 @@
       "nivel": 3,
       "resumo": "Em novembro, a região teve o quadro de seca mais severo do país, com seca extrema em 8% da área. A previsão para jan–mar é de chuva abaixo da média em toda a região.",
       "sinais": [
-        "Bacias dos rios Branco e Negro com níveis baixos e previsão de pouca chuva, especialmente em Roraima (Painel El Niño nº 06)",
-        "64 polos de saúde indígena em Seca Severa ou Extrema, em RR, AM e AP, com cerca de 87 mil pessoas potencialmente afetadas (nov/2026, dados parciais)",
-        "3.270 localidades com prioridade logística alta ou muito alta em 18/11 (eram 1.821 em 23/10); 695 rotas passam de 24 horas, todas fluviais (Censipam)",
+        "Rio Branco em vazante constante, que deve durar pelo menos até março, e rio Negro com vazante irregular; risco de estiagem do rio Branco em Boa Vista de cerca de 90% nos próximos três meses (Painel El Niño nº 07, 30/12/2026)",
+        "76 polos de saúde indígena em Seca Severa (68) ou Extrema (8), em RR (49), AM (25) e PA (2), com cerca de 105 mil pessoas que podem ser afetadas; eram 64 em novembro (Painel El Niño nº 07, dados parciais de dezembro)",
+        "1.870 localidades com prioridade logística alta ou muito alta em 22/12 (eram 3.270 em 18/11); 202 rotas passam de 24 horas (eram 695) (Censipam, via Painel El Niño nº 07)",
         "Seca extrema em 26% do Acre, 10% do Pará e 8% do Amazonas; seca grave em 95% de Roraima e em 90% do Amapá (54% em outubro) (Monitor de Secas/ANA, novembro, 18/12/2026)",
-        "Escassez hídrica declarada nos rios Purus, Acre, Iaco e Juruá (AC/AM) até 28/02/2027; em 22/11, o rio Acre em Brasiléia, Xapuri e Rio Branco tinha as menores cotas da série para a data (ANA, Resolução nº 315/2026, 3/12/2026)",
-        "Pará: Ministério da Saúde enviou orientações sobre fumaça de queimadas a cerca de 500 mil pessoas de municípios do Baixo Amazonas, do Tapajós e do Xingu (23/12/2026)",
-        "Janeiro: chuva abaixo da média na maior parte da região e acima no Tocantins, no oeste do Acre e em áreas do Amazonas (INMET, 28/12/2026)"
+        "Escassez hídrica declarada nos rios Purus, Acre, Iaco e Juruá até 28/02/2027 e nos rios Tacutu e Maú (RR) até 30/04/2027 (ANA, Resoluções nº 315 e nº 311/2026)",
+        "Pará: seis aeronaves lançaram água em 29/12 na Resex Verde para Sempre, em Porto de Moz, apontada como uma das principais origens da fumaça que atinge Santarém; R$ 103,1 milhões em crédito extraordinário para Ibama e ICMBio (MIDR, 31/12/2026)",
+        "Janeiro: chuva abaixo da média na maior parte da região e acima no Tocantins, no oeste do Acre e em áreas do Amazonas (INMET, 28/12/2026)",
+        "Onda de calor: aviso de Grande Perigo até 5/1 em 24 municípios do AM, do AP, do PA e de RR (INMET, 1º/1/2027)"
       ]
     },
     {
@@ -58,11 +59,14 @@
       "resumo": "Maior percentual de área com seca do país: 97% em novembro. A previsão para jan–mar é de chuva abaixo da média no norte da região e acima no sul.",
       "sinais": [
         "Seca extrema em 25% de Pernambuco, 8% do Piauí e 2% da Bahia (5% em outubro); a seca se intensificou em oito dos nove estados, com exceção da Bahia (Monitor de Secas/ANA, novembro, 18/12/2026)",
-        "102 de 389 açudes monitorados pela ANA abaixo de 20% em 25/11; reservatório equivalente em 43,1% (44,8% em 25/10)",
-        "10 Sistemas Hídricos Locais em Estado Hidrológico Vermelho (ANA, 25/11)",
+        "114 de 415 açudes monitorados pela ANA abaixo de 20%; reservatório equivalente em 41,0% em 24/12 (43,0% em 24/11) (Painel El Niño nº 07)",
+        "14 de 41 Sistemas Hídricos Locais em Estado Hidrológico Vermelho (ANA, via Painel El Niño nº 07)",
         "Dengue: temporada 2026/27 pode ser mais intensa que 2025 na Paraíba, no Ceará e na Bahia (InfoDengue)",
         "Norte da região: estação chuvosa começa em fevereiro com sinal de possível déficit de chuva; a influência do Atlântico ainda é incerta (INPE, 22/12/2026)",
-        "Janeiro: chuva acima da média na maior parte da região, com os maiores acumulados no centro do MATOPIBA e no centro-sul da Bahia (INMET, 28/12/2026)"
+        "Janeiro: chuva acima da média na maior parte da região, com os maiores acumulados no centro do MATOPIBA e no centro-sul da Bahia (INMET, 28/12/2026)",
+        "Alagoas e Sergipe: Seca Severa ou pior há três meses ou mais em cerca de 40% do território de cada estado (Cemaden, via Painel El Niño nº 07)",
+        "Estiagem: emergência reconhecida em 83 municípios de Pernambuco em 31/12 (MIDR, 1º/1/2027)",
+        "Nos rios, o sinal clássico do El Niño na região, de chuva abaixo da média, ainda não se configurou (Painel El Niño nº 07, 30/12/2026)"
       ]
     },
     {
@@ -71,6 +75,7 @@
       "nivel": 2,
       "resumo": "Calor acima do normal e boa umidade no solo favorecem soja, milho e pastagens; chuvas frequentes podem dificultar colheitas precoces e favorecer doenças fúngicas.",
       "sinais": [
+        "Goiás e Mato Grosso do Sul: chuva acima da média em jan–mar pode beneficiar a soja e o plantio do milho de segunda safra; em Mato Grosso, calor em períodos de estiagem pode afetar algodão e cana (Painel El Niño nº 07, 30/12/2026)",
         "Mato Grosso: área com seca passou de 10% para 26% entre outubro e novembro; Goiás em 28%; DF e Mato Grosso do Sul sem seca (Monitor de Secas/ANA, novembro, 18/12/2026)",
         "Pantanal: menos água no solo limita a recuperação das pastagens nativas (Painel El Niño nº 06)",
         "Mato Grosso do Sul: chuva recorrente dificultou a conclusão da semeadura da soja e o manejo fitossanitário (Conab, 1º a 15/12/2026)",
@@ -85,25 +90,28 @@
       "resumo": "Chuva acima da média em todos os estados e calor até 2 °C acima da média são previstos para jan–mar; episódios de ZCAS podem trazer volumes expressivos de chuva.",
       "sinais": [
         "Área com seca caiu de 42% para 30% em Minas Gerais e de 100% para 77% no Espírito Santo; Rio de Janeiro e São Paulo sem seca (Monitor de Secas/ANA, novembro, 18/12/2026)",
-        "Onda de calor: aviso de Grande Perigo em municípios de MG, RJ e SP até 29/12 e, em 30/12, também do ES (INMET, 28/12/2026)",
+        "Onda de calor: o aviso que em 30/12 abrangia 1.840 municípios, do sul do PI a MG, RJ, SP, GO, DF e MS, não consta entre os ativos em 1º/1/2027",
         "Norte do Espírito Santo: restrição hídrica pode limitar café conilon, pimenta-do-reino e pastagens (Painel El Niño nº 06)",
         "Dengue: Minas Gerais pode ter temporada mais intensa que 2025 (InfoDengue)",
-        "Janeiro: possibilidade de chuva acima da média em MG, RJ e ES; em SP, próxima ou acima no centro-oeste do estado e próxima ou abaixo nas demais áreas (INMET, 28/12/2026)"
+        "Janeiro: possibilidade de chuva acima da média em MG, RJ e ES; em SP, próxima ou acima no centro-oeste do estado e próxima ou abaixo nas demais áreas (INMET, 28/12/2026)",
+        "Rio de Janeiro: Força Nacional do SUS atua desde 30/12 no apoio à rede de saúde por causa do calor; R$ 21,9 milhões para o cuidado de idosos na capital (Ministério da Saúde, 30 e 31/12/2026)",
+        "Bacia do Paraíba do Sul em condição de cheia intensa; risco de cheia aumenta aos poucos de janeiro a março, sobretudo na bacia do Paraná (Painel El Niño nº 07)"
       ]
     },
     {
       "nome": "Sul",
       "ameaca": "Chuva em excesso e cheias",
       "nivel": 3,
-      "resumo": "Chuva acima da média segue elevando os rios, com inundações em pontos do rio Uruguai e cotas de alerta superadas no Taquari e no Jacuí.",
+      "resumo": "Chuva acima da média segue elevando os rios: em dezembro houve inundações no rio Uruguai e na Fronteira Oeste do RS. A previsão para jan–mar é de chuva acima da média.",
       "sinais": [
-        "Mais de 290 boletins de alerta hidrológico emitidos pelo SGB para a região em 2026",
-        "Rio Uruguai: acumulados acima de 350 mm no último mês e inundações em Iraí, Itapiranga, Porto Mauá, São Borja, Itaqui e Uruguaiana (SGB)",
-        "Chuva frequente pode dificultar a colheita de soja e milho precoces e aumentar doenças fúngicas (Painel El Niño nº 06)",
-        "Reservatórios de regularização do SIN na região em 80,1% em 24/11 (ANA)",
+        "Mais de 330 boletins de alerta hidrológico emitidos pelo SGB para a região em 2026 (Painel El Niño nº 07)",
+        "Rio Uruguai: mais de 400 mm de 1º a 28/12 em áreas de Porto Mauá e Quaraí e inundações em São Borja, Itaqui e Uruguaiana; em Quaraí, o rio Quaraí teve a 5ª maior cota da série de 1941 a 2026 (SGB, via Painel El Niño nº 07)",
+        "Chuva acima da média pode favorecer soja, milho e feijão; o excesso pode encharcar o solo, dificultar as operações e aumentar doenças fúngicas (Painel El Niño nº 07)",
+        "Reservatórios do SIN na região em 85,0% do volume útil em 23/12, 6 pontos percentuais acima de novembro (ANA, via Painel El Niño nº 07)",
         "Rio Grande do Sul: área com seca fraca passou de 9% para 45% entre outubro e novembro; Paraná e Santa Catarina sem seca (Monitor de Secas/ANA, novembro, 18/12/2026)",
-        "Tempestade: aviso de Perigo em 501 municípios do PR, de SC e do RS em 29/12 e em 275 do RS em 30/12, com chuva de 50 a 100 mm/dia, ventos de 60 a 100 km/h e granizo (INMET, 28/12/2026)",
-        "Janeiro: chuva irregular, acima da média no norte do PR e no extremo sul do RS e próxima ou abaixo em grande parte do PR, de SC e no centro e nordeste do RS (INMET, 28/12/2026)"
+        "Temporais no RS: 157 municípios com danos desde 28/12, 192.638 pessoas atingidas, 198 desalojados, 9 desabrigados e duas mortes (Cenad/Defesa Civil Nacional, 31/12/2026)",
+        "Janeiro: chuva irregular, acima da média no norte do PR e no extremo sul do RS e próxima ou abaixo em grande parte do PR, de SC e no centro e nordeste do RS (INMET, 28/12/2026)",
+        "Acumulado de chuva: aviso de Perigo em 77 municípios do PR, de SC e de SP em 2/1, com 50 a 100 mm/dia (INMET, 1º/1/2027)"
       ]
     }
   ],
@@ -112,16 +120,16 @@
       "setor": "Agropecuária",
       "itens": [
         {
-          "t": "Sul e Sudeste: chuva frequente pode dificultar a colheita da soja precoce e aumentar doenças fúngicas; a boa umidade favorece as lavouras de verão.",
-          "f": "Painel El Niño nº 06"
+          "t": "Jan–mar, Sul e Sudeste: chuva acima da média pode favorecer soja, milho, feijão e café; o excesso pode dificultar manejo e colheita e favorecer doenças fúngicas.",
+          "f": "Painel El Niño nº 07 (30/12/2026)"
         },
         {
-          "t": "Norte e Nordeste: restrição hídrica em RR, AP, partes do PA e TO e no semiárido; risco para a soja em floração no sul do MA e no sudoeste do PI.",
-          "f": "Painel El Niño nº 06"
+          "t": "Jan–mar, Norte, Semiárido e norte do MATOPIBA: pouca chuva e calor podem comprometer a floração e o enchimento de grãos de soja, milho, arroz e feijão, além da mandioca; na Bahia, chuva próxima ou acima da média pode favorecer a recuperação das lavouras.",
+          "f": "Painel El Niño nº 07 (30/12/2026)"
         },
         {
-          "t": "317 municípios com algum nível de alerta de seca na agricultura familiar, 62 deles no nível Alerta.",
-          "f": "Cemaden, Alerta-ASAF, início de nov/2026"
+          "t": "165 municípios com algum nível de alerta de seca na agricultura familiar, 55 deles no nível Alerta, concentrados no Norte (eram 317 e 62 no início de novembro).",
+          "f": "Cemaden, Alerta-ASAF, início de dez/2026, via Painel El Niño nº 07"
         },
         {
           "t": "Estratégia do MAPA em três eixos: prevenção, mitigação operacional e transferência de risco (ZARC, Proagro e PSR).",
@@ -152,10 +160,6 @@
           "f": "INMET e INPE, Prognóstico Climático de Verão (18/12/2026)"
         },
         {
-          "t": "Paraná e Santa Catarina: chuva acima de 60 mm prevista entre 22 e 29/12 no sul do PR e na serra e no oeste de SC, com possibilidade de mais de 100 mm em pontos de SC, pode dificultar o manejo e a colheita do feijão de primeira safra e favorecer doenças.",
-          "f": "INMET, nota de 22/12/2026"
-        },
-        {
           "t": "Cana 2026/27 estimada em 694,2 milhões de toneladas, 3,1% acima da safra anterior; chuvas prolongadas interromperam a colheita no Centro-Sul, e a restrição hídrica ou a má distribuição das chuvas limitou áreas não irrigadas em AL, PE, PB, SE e AM.",
           "f": "Conab, 3º Levantamento da Cana-de-Açúcar 2026/27 (22/12/2026)"
         },
@@ -169,16 +173,20 @@
       "setor": "Água e energia",
       "itens": [
         {
-          "t": "Reservatórios do SIN em 56% em 24/11, segundo maior volume para a data desde 2015.",
-          "f": "ANA, via Painel El Niño nº 06"
+          "t": "Reservatórios do SIN em 56,4% do volume útil em 23/12, o maior nível para a data desde 2015.",
+          "f": "ANA, via Painel El Niño nº 07"
         },
         {
-          "t": "Nordeste: reservatório equivalente em 43,1% em 25/11 e 102 açudes abaixo de 20%.",
-          "f": "ANA, via Painel El Niño nº 06"
+          "t": "Nordeste: reservatório equivalente em 41,0% em 24/12 e 114 de 415 açudes abaixo de 20%.",
+          "f": "ANA, via Painel El Niño nº 07"
         },
         {
-          "t": "Amazônia: rios Branco e Negro em níveis baixos; vazante prolongada nos rios Purus, Madeira e Solimões.",
-          "f": "SGB/ANA, via Painel El Niño nº 06"
+          "t": "Amazônia: níveis baixos nos rios Negro, Branco, Purus e Madeira; no Alto Solimões, a recuperação é significativa.",
+          "f": "SGB, via Painel El Niño nº 07"
+        },
+        {
+          "t": "Sobradinho (São Francisco), com 53,4% em 23/12, opera na Faixa de Atenção, com defluência média mensal limitada a 1.400 m³/s.",
+          "f": "ANA, via Painel El Niño nº 07"
         },
         {
           "t": "Acompanhe ao lado a energia armazenada por subsistema, atualizada diariamente pelo ONS.",
@@ -208,6 +216,10 @@
         {
           "t": "Fumaça de queimadas no Pará: mensagens com orientações de proteção a cerca de 500 mil pessoas de municípios do Baixo Amazonas, do Tapajós e do Xingu; crianças, idosos, gestantes e pessoas com doenças respiratórias ou cardíacas pedem atenção redobrada.",
           "f": "Ministério da Saúde (23/12/2026)"
+        },
+        {
+          "t": "Calor extremo no Rio de Janeiro: Força Nacional do SUS acionada, 30 mil sachês de soro de reidratação oral entregues à capital e R$ 21,9 milhões para o cuidado de idosos. No país, 424 municípios tinham previsão de excesso de calor em 31/12, cinco em nível extremo.",
+          "f": "Ministério da Saúde (30 e 31/12/2026)"
         }
       ]
     },
@@ -215,16 +227,16 @@
       "setor": "Fogo",
       "itens": [
         {
-          "t": "Amazônia Legal: 7.726 eventos de fogo até 24/11, cerca de 33,7% abaixo do pico de outubro (11.662), mas acima da média histórica do mês.",
-          "f": "Painel El Niño nº 06"
+          "t": "Brasil: 96.722 eventos de fogo de 1º/1 a 23/12/2026, o menor número para o período desde 2021; nos primeiros 23 dias de dezembro foram 8.005, cerca de 25% acima da média, com destaque para o oeste do PA, o AP e áreas de RR.",
+          "f": "Censipam, via Painel El Niño nº 07"
         },
         {
-          "t": "Previsão para dez–fev: 381 municípios em Alerta Alto e 379 em Alerta de risco de fogo.",
-          "f": "Cemaden, via Painel El Niño nº 06"
+          "t": "Previsão para jan–mar: 250 municípios em Alerta Alto e 286 em Alerta de risco de fogo (eram 381 e 379 em dez–fev).",
+          "f": "Cemaden, via Painel El Niño nº 07"
         },
         {
-          "t": "Dezembro: a queda deve continuar, mas o risco segue elevado no arco leste (MA, TO e PA); em Roraima as queimadas podem aumentar de dezembro a abril.",
-          "f": "Painel El Niño nº 06"
+          "t": "Amapá: a potência radiativa do fogo acumulada em 2026 é a maior da série iniciada em 2014, cerca de 30% acima do recorde anterior, de 2023.",
+          "f": "Censipam, via Painel El Niño nº 07"
         },
         {
           "t": "Jan–mar: entre o Amazonas e o Pará, maior probabilidade de chuva abaixo e temperatura acima da faixa normal ao mesmo tempo, condição favorável a incêndios.",
@@ -236,16 +248,16 @@
       "setor": "Territórios e proteção social",
       "itens": [
         {
-          "t": "379 assentamentos em Seca Severa (339) ou Extrema (40), com cerca de 71 mil famílias.",
-          "f": "Cemaden, via Painel El Niño nº 06 (início de nov/2026)"
+          "t": "273 assentamentos em Seca Severa (239) ou Extrema (34), com cerca de 69 mil famílias, a maior parte no PA (103), em RR (52) e em RO (44).",
+          "f": "Cemaden, via Painel El Niño nº 07 (dados parciais de dez/2026)"
         },
         {
-          "t": "64 polos de saúde indígena em Seca Severa ou Extrema: Roraima (47), Amazonas (15) e Amapá (2), cerca de 87 mil pessoas.",
-          "f": "Painel El Niño nº 06 (nov/2026, dados parciais)"
+          "t": "76 polos de saúde indígena em Seca Severa ou Extrema: Roraima (49), Amazonas (25) e Pará (2), cerca de 105 mil pessoas.",
+          "f": "Painel El Niño nº 07 (dados parciais de dez/2026)"
         },
         {
-          "t": "25 Unidades de Conservação federais em seca severa ou mais intensa; duas em Seca Extrema, em Roraima.",
-          "f": "Painel El Niño nº 06"
+          "t": "23 Unidades de Conservação federais em Seca Severa ou Extrema; as cinco em Seca Extrema ficam em Roraima.",
+          "f": "Painel El Niño nº 07 (dados parciais de dez/2026)"
         },
         {
           "t": "12% dos CRAS analisados (273 de 2.277, em 806 municípios) estão dentro de áreas de risco de inundação ou deslizamento.",
@@ -256,8 +268,8 @@
           "f": "MAPA"
         },
         {
-          "t": "Situação de emergência reconhecida em 51 cidades em 21/12, 27 em 22/12, 20 em 23/12 e 11 em 24/12, por chuvas, vendaval, granizo, estiagem, seca e incêndio florestal, entre outros desastres.",
-          "f": "Defesa Civil Nacional/MIDR (21 a 24/12/2026)"
+          "t": "Situação de emergência reconhecida em 25 cidades em 30/12 e em 90 em 31/12, 83 delas em Pernambuco, por estiagem; antes, 109 entre 21 e 24/12.",
+          "f": "Defesa Civil Nacional/MIDR (21/12/2026 a 1º/1/2027)"
         },
         {
           "t": "Incêndios e estiagem na Amazônia em 2026: emergência reconhecida em dezenas de municípios e R$ 69 milhões aprovados em planos de trabalho até o início de dezembro.",
@@ -268,32 +280,32 @@
   ],
   "indicadores_boletim": [
     {
-      "rotulo": "Municípios em Seca Extrema",
-      "valor": "68",
-      "contexto": "eram 4 em agosto",
-      "fonte": "IIS-3 Cemaden, dados parciais de outubro (Painel El Niño nº 05 e nº 06)",
-      "data": "2026-10-29"
+      "rotulo": "Polos de saúde indígena em seca",
+      "valor": "76",
+      "contexto": "em Seca Severa (68) ou Extrema (8); eram 64 em novembro",
+      "fonte": "Cemaden, dados parciais de dezembro (Painel El Niño nº 07)",
+      "data": "2026-12-30"
     },
     {
-      "rotulo": "Municípios em Seca Severa",
-      "valor": "232",
-      "contexto": "eram 153 em agosto",
-      "fonte": "IIS-3 Cemaden, dados parciais de outubro (Painel El Niño nº 05 e nº 06)",
-      "data": "2026-10-29"
+      "rotulo": "Assentamentos em seca",
+      "valor": "273",
+      "contexto": "em Seca Severa (239) ou Extrema (34); eram 379 no início de novembro",
+      "fonte": "Cemaden, dados parciais de dezembro (Painel El Niño nº 07)",
+      "data": "2026-12-30"
     },
     {
       "rotulo": "Municípios em Alerta Alto de fogo",
-      "valor": "381",
-      "contexto": "mais 379 em Alerta, para dez–fev",
-      "fonte": "Cemaden, via Painel El Niño nº 06",
-      "data": "2026-12-02"
+      "valor": "250",
+      "contexto": "mais 286 em Alerta, para jan–mar; eram 381 em dez–fev",
+      "fonte": "Cemaden, via Painel El Niño nº 07",
+      "data": "2026-12-30"
     },
     {
       "rotulo": "Açudes abaixo de 20%",
-      "valor": "102",
-      "contexto": "de 389 monitorados pela ANA no Nordeste",
-      "fonte": "ANA, via Painel El Niño nº 06",
-      "data": "2026-11-25"
+      "valor": "114",
+      "contexto": "de 415 monitorados pela ANA no Nordeste",
+      "fonte": "ANA, via Painel El Niño nº 07",
+      "data": "2026-12-24"
     }
   ],
   "orientacoes": [
@@ -332,6 +344,10 @@
     ]
   },
   "referencias": [
+    {
+      "nome": "Painel El Niño 2026-2027 — Boletim nº 07, dezembro de 2026 (PDF, divulgado em 30/12/2026)",
+      "url": "https://dataserver.cptec.inpe.br/dataserver_diptc/web/Painel-Elnino/2026-2027/Painel-El-Ni%c3%b1o-07-dezembro-2026.pdf"
+    },
     {
       "nome": "Painel El Niño 2026-2027 — Boletim nº 06, novembro de 2026 (PDF, CPTEC/INPE, 02/12/2026)",
       "url": "https://dataserver.cptec.inpe.br/dataserver_diptc/web/Painel-Elnino/2026-2027/Painel-El-Ni%c3%b1o-06-novembro-2026.pdf"
@@ -519,6 +535,42 @@
     {
       "nome": "Ministério da Saúde — Orientações por aplicativo de mensagens em regiões afetadas por queimadas no Norte (23/12/2026)",
       "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-saude-envia-orientacoes-por-aplicativo-de-mensagens-para-pessoas-em-regioes-afetadas-por-queimadas-no-norte"
+    },
+    {
+      "nome": "ANA — Painel El Niño de dezembro: redução gradual na força do fenômeno e reservatórios do SIN (31/12/2026)",
+      "url": "https://www.gov.br/ana/pt-br/assuntos/noticias-e-eventos/noticias/painel-el-nino-de-dezembro-indica-reducao-gradual-na-forca-do-fenomeno-no-comeco-de-2027-e-reservatorios-do-sin-no-m"
+    },
+    {
+      "nome": "INMET — Condições do tempo para o Réveillon e o Ano-Novo, com avisos de onda de calor (30/12/2026)",
+      "url": "https://portal.inmet.gov.br/noticias/inmet-divulga-condi%C3%A7%C3%B5es-do-tempo-para-o-r%C3%A9veillon-e-o-feriado-de-ano-novo"
+    },
+    {
+      "nome": "INMET — Previsão para a semana de 28/12 a 4/1, Informativo nº 52/2026 (28/12/2026)",
+      "url": "https://portal.inmet.gov.br/noticias/inmet-divulga-previs%C3%A3o-para-semana-de-28-de-dezembro-de-2026-a-4-de-janeiro-de-2027"
+    },
+    {
+      "nome": "MIDR — Técnicos monitoram 157 municípios gaúchos afetados por temporais (31/12/2026)",
+      "url": "https://www.gov.br/mdr/pt-br/noticias/tecnicos-monitoram-157-municipios-gauchos-afetados-por-temporais"
+    },
+    {
+      "nome": "MIDR — Missão interministerial em Santarém e recursos contra incêndios (31/12/2026)",
+      "url": "https://www.gov.br/mdr/pt-br/noticias/waldez-integra-missao-interministerial-em-santarem-para-anunciar-mais-brigadistas-e-recursos"
+    },
+    {
+      "nome": "MIDR — Reconhecida emergência em 25 cidades (30/12/2026)",
+      "url": "https://www.gov.br/mdr/pt-br/noticias/reconhecida-a-situacao-de-emergencia-em-25-cidades-afetadas-por-desastres"
+    },
+    {
+      "nome": "MIDR — Reconhecida emergência em 90 cidades (1º/1/2027)",
+      "url": "https://www.gov.br/mdr/pt-br/noticias/reconhecida-a-situacao-de-emergencia-em-90-cidades-afetadas-por-desastres"
+    },
+    {
+      "nome": "Ministério da Saúde — Força Nacional do SUS no Rio de Janeiro (30/12/2026)",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/forca-nacional-do-sus-inicia-acao-no-rio-de-janeiro-para-reforcar-a-resposta-da-rede-de-saude-ao-calor-extremo"
+    },
+    {
+      "nome": "Ministério da Saúde — R$ 21,9 milhões para o cuidado de idosos no calor extremo (31/12/2026)",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-saude-destina-r-21-9-milhoes-para-reforcar-cuidado-com-idosos-durante-calor-extremo-no-rio-de-janeiro"
     }
   ],
   "mapa_setores": {
@@ -526,31 +578,31 @@
     "agro": {
       "rotulo": "Agropecuária",
       "aviso": "Estados classificados pelo que os documentos dizem da região ou do estado; não é avaliação de safra por município.",
-      "fonte": "Painel El Niño nº 05 (29/10/2026) e nº 06 (02/12/2026); Conab, Boletim de Monitoramento Agrícola (nov/2026 e 17/12/2026); INMET, nota de 14/12/2026",
+      "fonte": "Painel El Niño nº 05 (29/10/2026), nº 06 (02/12/2026) e nº 07 (30/12/2026); Conab, Boletim de Monitoramento Agrícola (nov/2026 e 17/12/2026); INMET, nota de 14/12/2026",
       "categorias": [
         {
           "id": "seca",
           "rotulo": "Falta de chuva e calor",
           "cor": "#eb6834",
-          "nota": "Restrição hídrica em RR, AP, partes do PA e TO e no semiárido; menos forragem e água para rebanhos (Painel El Niño nº 05 e nº 06, para Norte e Nordeste)."
+          "nota": "Restrição hídrica em RR, AP, partes do PA e TO e no semiárido; menos forragem e água para rebanhos (Painel El Niño nº 05 e nº 06, para Norte e Nordeste). Para jan–mar, o nº 07 mantém o risco de deficiência hídrica no Norte e no Semiárido."
         },
         {
           "id": "plantio",
           "rotulo": "Risco à soja e ao plantio (MATOPIBA)",
           "cor": "#eda100",
-          "nota": "Risco de estresse hídrico para a soja em floração no sul do Maranhão e no sudoeste do Piauí (Painel El Niño nº 06); atraso de plantio no MATOPIBA apontado no nº 05. Risco de estresse hídrico na soja e no milho de sequeiro no oeste da Bahia e no sul e sudoeste do Piauí na semana de 14 a 21/12 (INMET, nota de 14/12/2026). Na primeira quinzena de dezembro, semeadura da soja restrita na Bahia, replantio pontual na Bahia e no Piauí e chuva irregular no Maranhão (Conab, 17/12/2026)."
+          "nota": "Risco de estresse hídrico para a soja em floração no sul do Maranhão e no sudoeste do Piauí (Painel El Niño nº 06); atraso de plantio no MATOPIBA apontado no nº 05. Risco de estresse hídrico na soja e no milho de sequeiro no oeste da Bahia e no sul e sudoeste do Piauí na semana de 14 a 21/12 (INMET, nota de 14/12/2026). Na primeira quinzena de dezembro, semeadura da soja restrita na Bahia, replantio pontual na Bahia e no Piauí e chuva irregular no Maranhão (Conab, 17/12/2026). Para jan–mar, o nº 07 aponta risco no norte do MATOPIBA e, na Bahia, chuva próxima ou acima da média que pode favorecer a recuperação das lavouras."
         },
         {
           "id": "excesso",
           "rotulo": "Excesso de chuva e umidade",
           "cor": "#2a78d6",
-          "nota": "Chuva frequente pode dificultar a colheita de soja e milho precoces e aumentar doenças fúngicas; no RS, menos radiação e temperaturas abaixo da média podem limitar o crescimento. Danos pontuais por chuva intensa e granizo (Painel El Niño nº 06; Conab, nov/2026). Em MS, a chuva recorrente dificultou a conclusão da semeadura da soja; danos por chuva, vento ou granizo no PR e ressemeadura pontual da soja em SC (Conab, 17/12/2026)."
+          "nota": "Chuva frequente pode dificultar a colheita de soja e milho precoces e aumentar doenças fúngicas; no RS, menos radiação e temperaturas abaixo da média podem limitar o crescimento. Danos pontuais por chuva intensa e granizo (Painel El Niño nº 06; Conab, nov/2026). Em MS, a chuva recorrente dificultou a conclusão da semeadura da soja; danos por chuva, vento ou granizo no PR e ressemeadura pontual da soja em SC (Conab, 17/12/2026). Para jan–mar, o nº 07 aponta risco de encharcamento e doenças fúngicas no Sul; em MS, a chuva pode beneficiar a soja e o milho de segunda safra."
         },
         {
           "id": "boas",
           "rotulo": "Lavouras em boas condições",
           "cor": "#1baf7a",
-          "nota": "Soja com bom desenvolvimento em MT, GO, MG e SP na primeira quinzena de dezembro (Conab, 17/12/2026)."
+          "nota": "Soja com bom desenvolvimento em MT, GO, MG e SP na primeira quinzena de dezembro (Conab, 17/12/2026). Para jan–mar, o nº 07 vê chuva favorável em GO e no Sudeste e, em MT, risco de estresse térmico e hídrico em períodos de estiagem."
         }
       ],
       "ufs": {
@@ -619,19 +671,19 @@
     "territorios": {
       "rotulo": "Territórios e proteção social",
       "aviso": "Estados citados nominalmente no boletim; a seca também avança em outras áreas do Norte e do Nordeste.",
-      "fonte": "Painel El Niño nº 06 (02/12/2026), com dados do IIS-3/Cemaden",
+      "fonte": "Painel El Niño nº 06 (02/12/2026) e nº 07 (30/12/2026), com dados do Cemaden",
       "categorias": [
         {
           "id": "excepcional",
           "rotulo": "Seca intensificada, com áreas em Seca Excepcional",
           "cor": "#b02a2a",
-          "nota": "Intensificação da seca concentrada em AL, BA, SE e PE; áreas pontuais em Seca Excepcional, a classe mais grave do índice, em AL, BA e SE (Painel El Niño nº 06)."
+          "nota": "Intensificação da seca concentrada em AL, BA, SE e PE; áreas pontuais em Seca Excepcional, a classe mais grave do índice, em AL, BA e SE (Painel El Niño nº 06). Em AL e SE, Seca Severa ou pior há três meses ou mais em cerca de 40% do território de cada estado (nº 07)."
         },
         {
           "id": "indigena",
-          "rotulo": "Aumento da seca; polos de saúde indígena em Seca Severa ou Extrema",
+          "rotulo": "Polos de saúde indígena em Seca Severa ou Extrema",
           "cor": "#eb6834",
-          "nota": "64 polos de saúde indígena em Seca Severa ou Extrema: RR (47), AM (15) e AP (2), com cerca de 87 mil pessoas potencialmente afetadas (Painel El Niño nº 06, dados parciais de novembro)."
+          "nota": "76 polos de saúde indígena em Seca Severa ou Extrema: RR (49), AM (25) e PA (2), com cerca de 105 mil pessoas que podem ser afetadas (Painel El Niño nº 07, dados parciais de dezembro)."
         }
       ],
       "ufs": {
@@ -641,7 +693,7 @@
         "PE": "excepcional",
         "RR": "indigena",
         "AM": "indigena",
-        "AP": "indigena"
+        "PA": "indigena"
       }
     }
   }

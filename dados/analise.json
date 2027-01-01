@@ -1,35 +1,35 @@
 {
-  "data": "2026-12-28",
-  "titulo": "INMET prevê janeiro com mais chuva no Nordeste e menos no Norte; onda de calor segue até 30/12 e o Sul volta a ter aviso de Perigo para tempestade",
-  "resumo": "A previsão do INMET para janeiro, publicada hoje, indica chuva acima da média na maior parte do Nordeste, abaixo em grande parte do Norte e irregular no Sul. O aviso de Grande Perigo para onda de calor vale até 29/12 em 1.940 municípios, e um novo cobre 2.387 em 30/12, em 15 estados e no DF. No Sul, há aviso de Perigo para tempestade em 29 e 30/12. No Pacífico, o Niño 3.4 ficou em +3,6 °C na semana de 23/12, o mesmo valor das duas anteriores; o ONI é de 2,73 (set–nov), classe El Niño muito forte.",
+  "data": "2027-01-01",
+  "titulo": "Painel El Niño nº 07 vê 81% de chance de evento forte ou muito forte até março e enfraquecimento gradual depois; temporais atingem 157 municípios do RS",
+  "resumo": "O boletim de dezembro do Painel El Niño, divulgado em 30/12, dá 81% de probabilidade de o fenômeno seguir forte (49%) ou muito forte (32%) em janeiro–março, com possível volta à neutralidade a partir de abril–junho. No Rio Grande do Sul, 157 municípios relataram danos por temporais desde 28/12, com duas mortes. O aviso de onda de calor de Grande Perigo ativo hoje cobre 24 municípios do Norte, até 5/1. O Niño 3.4 segue em +3,6 °C (semana de 23/12) e o ONI em 2,73 (set–nov). A coleta dos reservatórios no ONS falhou hoje.",
   "pontos": [
     {
-      "tema": "Pacífico",
-      "texto": "O Niño 3.4 marcou +3,6 °C na semana de 23/12, pela terceira semana seguida. Junto à costa da América do Sul, o Niño 1+2 caiu para +5,2 °C: eram +6,0 °C na semana de 16/12 e +6,4 °C na de 9/12. É o menor valor desde a semana de 14/10. O Niño 3 (+4,9 °C) e o Niño 4 (+1,4 °C) não mudaram. Fonte: NOAA/CPC (semana de 23/12)."
+      "tema": "Pacífico e previsão",
+      "texto": "A NOAA não publicou valor semanal novo: o Niño 3.4 segue em +3,6 °C e o Niño 1+2 em +5,2 °C (semana de 23/12). O Painel El Niño nº 07 prevê enfraquecimento gradual e estima em 32% a chance de categoria muito forte em jan–mar; o nº 06 dava 79% para dez–fev. São trimestres diferentes. A OMM, em 22/12, previa El Niño ainda muito forte em jan–mar. A previsão de chuva não mudou: acima da média no Sul, em grande parte do Sudeste e no sul e leste do Centro-Oeste; abaixo em grande parte do Norte e do Nordeste. Fonte: NOAA/CPC (23/12); Painel El Niño nº 07 (30/12); OMM (22/12)."
     },
     {
-      "tema": "Previsão para janeiro",
-      "texto": "O INMET prevê chuva acima da média na maior parte do Nordeste, no Tocantins, em GO, no DF e em MS, com possibilidade também em MG, RJ e ES. Prevê chuva abaixo da média em grande parte do Norte e irregular no Sul e em MT. É a previsão do modelo do INMET para um só mês. O prognóstico conjunto para janeiro a março, de 18/12, indica chuva abaixo da média no norte do Nordeste e acima em todo o Sul; ele continua sendo a referência do mapa do painel. Em janeiro, a temperatura deve ficar acima da média em grande parte do país. Fonte: INMET (28/12); INMET e INPE (18/12)."
+      "tema": "Chuva e temporais no Sul",
+      "texto": "A Defesa Civil Nacional contou, até 31/12, 157 municípios gaúchos com danos por vendavais, chuvas intensas e inundações desde 28/12: 192.638 pessoas atingidas, 198 desalojados, 9 desabrigados, 16 feridos e duas mortes, em Erechim e Cachoeira do Sul. De 1º a 28/12 choveu mais de 400 mm em áreas de Porto Mauá e Quaraí, com inundações no rio Uruguai. Para 2/1, o INMET tem aviso de Perigo para acumulado de chuva em 77 municípios do PR, de SC e de SP. Fonte: MIDR (31/12); SGB, no Painel El Niño nº 07 (30/12); INMET (1º/1)."
     },
     {
-      "tema": "Calor e tempestades",
-      "texto": "O aviso de Grande Perigo para onda de calor até 29/12 não mudou. O de 30/12 inclui CE, ES, MA, PB e PE, que não estão no atual. No Sul, o aviso de Perigo para tempestade (50 a 100 mm/dia, ventos de 60 a 100 km/h e granizo) cobre 501 municípios de PR, SC e RS em 29/12 e 275 do RS em 30/12; ontem, os avisos para essas datas eram de Perigo Potencial. O de baixa umidade cobre 746 municípios hoje e 1.226 em 29/12. São 15 avisos distintos no país, contra 9 ontem. Fonte: INMET (27 e 28/12)."
+      "tema": "Calor",
+      "texto": "O aviso de Grande Perigo ativo hoje cobre 24 municípios do AM, do AP, do PA e de RR e vale até 5/1. O aviso maior, que em 30/12 abrangia 1.840 municípios do sul do Piauí ao Sudeste e ao Centro-Oeste, não consta entre os ativos na coleta de hoje. No Rio de Janeiro, a Força Nacional do SUS apoia a rede de saúde desde 30/12. São 10 avisos distintos no país, contra 15 em 28/12. Fonte: INMET (30/12 e 1º/1); Ministério da Saúde (30 e 31/12)."
     },
     {
-      "tema": "Reservatórios",
-      "texto": "Na posição de 27/12 do ONS, o Norte está em 41,5%, novo menor valor da série de um ano exibida no painel: eram 41,8% em 25/12, 43,2% em 20/12, 50,8% há 30 dias e 54,1% há um ano. O Nordeste recuou para 58,0% (58,5% em 25/12 e 46,0% há um ano). O Sudeste/Centro-Oeste segue em 61,3% e o Sul em 86,8%; o SIN está em 61,4%. Fonte: ONS (27/12)."
+      "tema": "Seca e reservatórios",
+      "texto": "No Norte, 76 polos de saúde indígena estão em Seca Severa ou Extrema, contra 64 em novembro. Já as localidades com prioridade logística alta ou muito alta caíram de 3.270 para 1.870 entre 18/11 e 22/12. No Nordeste, 114 de 415 açudes estão abaixo de 20%, e Pernambuco teve 83 municípios com emergência reconhecida por estiagem em 31/12. A coleta do ONS falhou e o gráfico do painel segue em 27/12. No arquivo de 2026 do ONS, lido à parte, a posição de 30/12 é de 40,9% no Norte (41,5% em 27/12), 57,5% no Nordeste, 61,2% no Sudeste/Centro-Oeste e 88,3% no Sul. Fonte: Painel El Niño nº 07 (30/12); MIDR (1º/1); ONS (30/12)."
     },
     {
       "tema": "Fogo",
-      "texto": "No satélite de referência, o INPE registrou 194 focos em 27/12, contra 843 em 26/12. O Pará passou de 652 para 9. O Ceará teve 80, depois de um dia sem registro; em seguida vêm Piauí (24) e Bahia (16). O número de um único dia varia com a passagem do satélite e com as nuvens e não indica, sozinho, uma tendência. A soma de sete dias (21 a 27/12) é de 4.106 focos, com Pará (1.650), Maranhão (759) e Ceará (554) à frente. Ela não é comparada com a semana anterior, que tem dois dias zerados nesse satélite (18 e 20/12), tratados como dado ausente. Fonte: INPE, Programa Queimadas (28/12)."
+      "texto": "O INPE registrou 265 focos no satélite de referência em 31/12, com Pará (101) e Amapá (94) à frente. De 25 a 31/12 foram 3.892, contra 3.732 nos sete dias anteriores; o Pará soma 1.641. Correção: os zeros de 18 e 20/12 citados nas análises anteriores eram leituras parciais guardadas pelo nosso coletor; os valores do INPE são 563 e 341. O Painel nº 07 informa que a potência radiativa do fogo acumulada no Amapá em 2026 é a maior da série iniciada em 2014. Para jan–mar, o Cemaden vê 250 municípios em Alerta Alto de fogo, contra 381 em dez–fev. Fonte: INPE, Programa Queimadas (1º/1); Painel El Niño nº 07 (30/12)."
     }
   ],
   "acompanhar": [
-    "Tempestades no PR, em SC e no RS em 29/12 e no RS em 30/12, com aviso de Perigo",
-    "Onda de calor: aviso de Grande Perigo até 29/12 e, em área maior, em 30/12",
-    "Reservatórios do Norte, em 41,5% em 27/12",
-    "Niño 1+2, em queda há duas semanas, e próximo valor semanal do Niño 3.4 (NOAA)",
-    "Próximo ONI (out–dez) da NOAA e discussão mensal em 14/01/2027; números consolidados de 2026 da OMM em 14/01/2027",
-    "Boletim nº 07 do Painel El Niño, referente a dezembro, e próximo informativo semanal do INMET"
+    "Acumulado de chuva no PR, em SC e em SP em 2/1, com aviso de Perigo, e situação dos municípios do RS",
+    "Onda de calor no extremo norte do país: aviso de Grande Perigo até 5/1",
+    "Retorno da coleta do ONS e reservatórios do Norte, em 40,9% em 30/12",
+    "Próximo valor semanal do Niño 3.4 (NOAA)",
+    "ONI de out–dez, discussão mensal da NOAA e números consolidados de 2026 da OMM, em 14/01/2027",
+    "Sala de Crise da Região Norte (ANA), em 15/01/2027, e próximo informativo semanal do INMET"
   ]
 }
